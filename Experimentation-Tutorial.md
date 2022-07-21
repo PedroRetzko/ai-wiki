@@ -28,3 +28,19 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
 
 - Create a simple table by adding a new Cube with Scale (1.2, 1.1, 0.3) at (0, 0.42, 0.39) and assign the the material at "Assets/ExPresS XR/Materials/Plain Colors/PlainBrown.mat" to it.
 - Add Button Quiz like the "Uni Triva Quiz" via the GameObject-Menu at "ExPresS XR/Button Quiz/...". If you want to create your own quiz execute the menu item "ExPresS XR/Button Quiz Setup" and follow the setup instructions.
+
+## Add Data Gatherer
+
+- Add a `DataGatherer` via the GameObject-Menu "ExPresS XR/Data Gatherer".
+- Select `Local` as the `Data Export Type` and change the `Local Export Path` if desired.
+- As we want to export value after each answer we won't need to set Input Action Triggers or setup a periodic Export in the DataGatherer.
+    Instead select the `Button Quiz` and connect the `OnAnswerGiven`-Event with the `DataGatherer`'s function `ExportNewCsvLine()`.
+    This will create export a value every time an answer was given.
+- What is left is choosing the data to be exported. As an example two sets of values will be exported: The position of the head using the value of an `InputAction` and all information about the quiz by calling a function using `DataGatheringBindings`:
+
+  - While inspecting the `DataGatherer` add a new entry to the `Input Action Data Bindings` by pressing the "+".
+   Select the Input Action with name "XRI Head/Position" by pressing the circle with a dot and searching it in the list that pops up.
+   The value will automatically be exported as it's string representation and the column name will be derived from the name of the input action.
+  - While inspecting the `DataGatherer` add a new entry to the `Data Bindings` by pressing the "+".
+    Drag the `Button Quiz` into the `Target Object`-Slot. Then select "Button Quiz > string GetFullCSVValues" from the now enabled "Value To Save"-Dropdown.
+    Choosing this function will automatically fill in a value for the `exportColumnName` as it returns values for multiple column at once as described in the [Data Gatherer Documentation](TODO:REF:DATAGATHERER).
