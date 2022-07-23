@@ -18,7 +18,7 @@ Go to the [download section of Unity](https://unity3d.com/get-unity/download) an
 Choosing Unity Hub and not an extra version allows you to switch between Unity versions and download additional modules more easily.
 In case you will be asked to choose a payment play, go to "Individual" and choose either "Personal"- or "Student"-Plan - whichever fits best.
 
-In Unity Hub download the Version recommended for this project (Currently: **2020.3.33f1**), which can be found at the main readme-file of `ExPresS XR`.
+In Unity Hub download the Version recommended for this project (Currently: **2021.3.6f1**), which can be found at the main readme-file of `ExPresS XR`.
 Choosing a different version than the recommended version might cause some components to not work.
 
 ### Visual Studio Code
@@ -153,6 +153,7 @@ You can use or copy stuff like materials or models from "/Asset/ExPressXR/" to "
 
 Depending on your project aim you might want to check out:
 
+- If you do not know where to start, try out the "Initial Setup"-Dialog in the Unity Editor at "ExPresS XR/Initial Setup" to create your own custom XR Rig and launch a custom scene for you to try out `ExPress XR`'s features.
 - The ready to play Sample Scenes located at "/Assets/ExPressXR/Scenes/..." of your project.
 - Read the [Best Practices And Tipps](TODO:REF:BestPracticesAndTipps.md).
 - The [Setup Dialogs](TODO:REF:SetupDialogs.md) to get a head start with your project.
