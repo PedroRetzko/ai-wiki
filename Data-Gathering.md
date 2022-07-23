@@ -5,6 +5,15 @@
 The Data Gatherer is a component to extract and save data in a Unity Scene.
 All values that are specified in the Data Gatherer will be stored in a CSV-formatted file which will be saved at the path and/or be send via http POST to a server.
 
+## Exporting Options
+
+The Data Gatherer supports exports to the local filesystem and HTTP Posts.
+Depending on the selection input field for the local and/or http path will be shown, allowing the input of the paths.
+
+If the local filepath does not end with one of the following file extensions `.txt`, `.log` or `.csv`, they `.csv` wil be added per default. The values will usually be stored in a subfolder of the AppData-Folder to ensure writing privilege. To open it hit Window-Key + R, then enter %APPDATA%.
+
+To test the print or export(only at runtime) values the corresponding button in the editor can be pressed.
+
 ## Triggers
 
 The export can either be performed periodically and/or when an InputAction is performed.
@@ -46,9 +55,3 @@ class ExportWrapperClass
 To export [InputActions](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.InputAction.html) values the separate InputActionBinding-Property can be used, searching for the correct InputAction via the ObjectPicker(Circle with a dot).
 Usually there two are separate values for an action (e.g. `Select` and `Select Value`). The non-value action will return a simple Boolean (true/false) if that action is performed while the second one will return a value (e.g. the grip strength).
 All InputActions can be inspected at `Assets/Settings/Input Mappings/XRI Default Input Actions.inputactions`.
-
-## Inspecting Values
-
-If the file does not end with one of the following file extensions `.txt`, `.log` or `.csv`, they `.csv` wil be added per default. The values will usually be stored in a subfolder of the AppData-Folder to ensure writing privilege. To open it hit Window-Key + R, then enter %APPDATA%.
-
-To test the print or export(only at runtime) values the corresponding button in the editor can be pressed.
