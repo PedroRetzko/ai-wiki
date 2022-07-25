@@ -14,7 +14,7 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
 
 ## Room Creation
 
-- Open the Room Creator via the menu option "ExPresS XR > Rooms... > Room Creator". Create a room with the extents 3, 1.5, 2.5 and Material Preset "Experimentation". This will create an experimentation room with dimensions 6m x 3m x 5m (width x height x depth). This dimension is the default so it can optionally be created via "ExPresS XR > Rooms... > Create Default Experimentation Room".
+- Open the Room Creator via the menu option "ExPresS XR > Rooms... > Room Creator". Create a room with the extents (3, 1.5, 2.5) and Material Preset "Experimentation". This will create an experimentation room with dimensions 6m x 3m x 5m (width x height x depth). These dimensions are the default so it can optionally be created via "ExPresS XR > Rooms... > Create Default Experimentation Room".
 - Add two windows at "Assets/ExPresS XR/Tutorial Assets/Room/Window Sixer Plain.prefab" and set it's position to (2, 1.1, 2.4) and (-2, 1.1, 2.4) intersecting the wall.
 - Open the ProBuilder Window if not already open via the menu option "Tools > ProBuilder > ProBuilder Window". If it is open for symbols should be present in the top-center of the "Scene"-View window as well as another dock-able "ProBuilder"-Window containing operations.
 - Select the ProBuilder's **Edge**Selection-Mode (triangle top-center of the "Scene"-View window).
