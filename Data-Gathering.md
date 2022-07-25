@@ -10,7 +10,7 @@ All values that are specified in the Data Gatherer will be stored in a CSV-forma
 The Data Gatherer supports exports to the local filesystem and HTTP Posts.
 Depending on the selection input field for the local and/or http path will be shown, allowing the input of the paths.
 
-If the local filepath does not end with one of the following file extensions `.txt`, `.log` or `.csv`, they `.csv` will be added per default. The values will usually be stored in a subfolder of the AppData-Folder to ensure writing privilege. To open it hit Window-Key + R, then enter %APPDATA%.
+If the local filepath does not end with one of the following file extensions `.txt`, `.log` or `.csv`, the extension `.csv` will be added per default. When used in editor the file will be saved at the specified path relative to the project location. Using the built version, the values will usually be stored in a subfolder of the AppData-Folder to ensure writing privilege. To open it hit Windows-Key + R, then enter %APPDATA%. And locate the folder named after like the application.
 
 To test the print or export(only at runtime) values the corresponding button in the editor can be pressed.
 
