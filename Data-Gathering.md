@@ -31,7 +31,7 @@ If `includeTimestamp` is checked an UNIX timestamp will be added as first column
 ### Export Variables and Function Return Values
 
 Adding new columns to be exported is handled via Drag&Drop similar to Unity's Event System:
-When **+**-Button in the editor for the `dataBindings`-array a new entry is generated where a column name and a GameObject can be specified.
+When **+**-Button in the editor for the `dataBindings`-array is pressed, a new entry is generated where a column name and a GameObject can be specified.
 Once a GameObject is given a public non-void method or public member can be be set. This value will be read /method will be called every time a new CSV-line is exported.
 
 Some special values of the `TutorialButtonQuiz` return multiple values. Selecting these values will automatically add all the correct column names.
