@@ -22,7 +22,7 @@
     - [[Play Area Bounding Box]]
     - [[Player Head Controller]]
   - UI
-    - [[Head Reticle]]
+    - [[Head Gaze Reticle]]
     - [[Screen Collision Indicator]]
     - [[World Space Canvas]]
     - [[World Space Canvas (Always On Top)]]
