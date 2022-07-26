@@ -1,8 +1,6 @@
 Welcome to the ExPresS-XR wiki!
 
 ## Documentation Pages
-
-# ExPresS XR Wiki
 - Experimentation
   - [[Data Gatherer]]
     - [[Data Gathering Binding]]
