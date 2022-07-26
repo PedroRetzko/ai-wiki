@@ -22,8 +22,8 @@
     - [[Play Area Bounding Box]]
     - [[Player Head Controller]]
   - UI
-    - [[Hand Reticle]]
-    - [[Screen Colision Indicator]]
+    - [[Head Reticle]]
+    - [[Screen Collision Indicator]]
     - [[World Space Canvas]]
     - [[World Space Canvas (Always On Top)]]
     - [[World Space Canvas (Not Interactable)]]
@@ -40,7 +40,7 @@
   - [[Teleportation Area]]
 - Workflows
   - [[Building the Project]]
-  - [[Converting Real World Object to 3D Models]]
+  - [[Converting Real World Objects to 3D-Models]]
   - [[Customize the Skybox]]
   - [[Setup Dialogs]]
     - [[Data Gathering]]
