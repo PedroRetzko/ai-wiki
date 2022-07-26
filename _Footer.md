@@ -1,2 +1,1 @@
-Autor: Luca 'eisclimber' Dreiling  
-License: MIT
+Autor: Luca 'eisclimber' Dreiling; License: MIT
