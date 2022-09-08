@@ -41,12 +41,14 @@ Should other values be exported a function converting a value into a string can 
 This also applies for value from static fields that do not have a GameObject associated with them (e.g. `Application.version`).
 
 ```C#
-class ExportWrapperClass
+class ExportWrapperComponent
 {
-    public static string getApplicationVersion() => Application.version;
-
-    // Assuming myObject is defined and has a function "getExportValue()"
-    public static string getMyObjectExportValue() => myObject.getExportValue();
+	class MyObject myObject;
+	
+	public string getApplicationVersion() => Application.version;
+	
+	// the class "MyObject" exists and has a function "getExportValue()"
+	public string getMyObjectExportValue() => myObject.getExportValue();
 }
 ```
 
