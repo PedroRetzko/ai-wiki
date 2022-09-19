@@ -1,5 +1,22 @@
 Welcome to the ExPresS-XR wiki!
 
+## Tutorial Pages
+- [[Building the Project]]
+- [[Converting Real World Objects to 3D-Models]]
+- [[Customize the Skybox]]
+- [[Setup Dialogs]]
+  - [[Data Gathering]]
+  - [[Exhibition Tutorial]]
+  - [[Experimentation Tutorial]]
+  - [[Room Creation]]
+- [[Importing 3D Models to Unity]]
+- [[Movement and Controls]]
+- [[Namespaces]]
+- [[Project Setup and Structure]]
+- [[Setup Data Gathering Http Endpoint]]
+- [[Tipps And Best Practices]]
+- [[Using CSV with Excel]]
+
 ## Documentation Pages
 - Experimentation
   - [[Data Gatherer]]
@@ -42,20 +59,3 @@ Welcome to the ExPresS-XR wiki!
   - [[World Space Canvas (Always On Top)]]
   - [[World Space Canvas (Not Interactable)]]
   - [[World Space Keyboard]]
-
-## Tutorial Pages
-- [[Building the Project]]
-- [[Converting Real World Objects to 3D-Models]]
-- [[Customize the Skybox]]
-- [[Setup Dialogs]]
-  - [[Data Gathering]]
-  - [[Exhibition Tutorial]]
-  - [[Experimentation Tutorial]]
-  - [[Room Creation]]
-- [[Importing 3D Models to Unity]]
-- [[Movement and Controls]]
-- [[Namespaces]]
-- [[Project Setup and Structure]]
-- [[Setup Data Gathering Http Endpoint]]
-- [[Tipps And Best Practices]]
-- [[Using CSV with Excel]]
