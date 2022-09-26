@@ -16,7 +16,7 @@ Scanning can be done with the following apps:
     The major downside is the restriction of scans, as they often have to be redone if the model was not scanned correctly. As for small and Medium Objects it produces good scans.
 - ([Android](https://play.google.com/store/apps/details?id=ai.polycam)) Qlone 3D Scanner: While costing 21.99€ it provides unlimited scans. it requires a printed paper guide for tracking and is great for scanning smaller objects.
 - ([iOS](https://apps.apple.com/de/app/trnio-3d-scanner/id683053382)) Trnio 3D Scanner: Costing only 4.99€ this might be a good option when using an iOS device.
-- ([PC](https://www.3dflow.net/3df-zephyr-free/)) 3DF Zephyr Free: The biggest benefit is that it is free, but with the downside that the images must be transmitted to the pc first. The benefit of doing that is that the other apps require could-computing for mesh creation. Using Zephyr this can be done offline, which is useful if sensible data should be scanned.
+- ([PC](https://www.3dflow.net/3df-zephyr-free/)) 3DF Zephyr Free: The biggest benefit is that it is free, but with the downside that the images must be transmitted to the pc first. The benefit of doing that is that the other apps require could-computing for mesh creation. Using Zephyr this can be done offline, which is useful if sensible data should be scanned. A great german tutorial can be found [here](https://www.youtube.com/watch?v=9iz0Zkl7mB8&ab_channel=Ultimartinum).
 
     The greatest limitation is that a maximum of 50 images are allowed. This might seem many but it is recommended to use more, especially with larger objects. The restriction can be lifted by using the Lite or Full version, which comes at a price point at 149€(+VAT) or 3900€(+VAT) respectively.
 
