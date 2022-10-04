@@ -117,7 +117,7 @@ When entering PlayMode in Unity and the Steam Client running in the background, 
 
 ### (Optional) Blender
 
-If you are plan on creating your own models or to [scan real-world objects](TODO:REF:ConvertRealWorldObjectsTo3DModels.md) , you might want to download and install [Blender](https://www.blender.org/download/).
+If you are plan on creating your own models or to [scan real-world objects](ConvertingRealWorldObjectsto3D-Models.md) , you might want to download and install [Blender](https://www.blender.org/download/).
 
 ## Project Setup
 
@@ -141,7 +141,7 @@ If not already done: In Unity go to "Window > Package Manager" and update all in
 
 Most GameObjects and Components of `ExPresS XR` can be created/added as normal via the GameObject-menu.
 
-Some additional features and tutorials are provided via the "ExPresS XR"-menu, including [SetupDialogs](TODO:REF:SetupDialogs.md) for a new project and the `TutorialButtonQuiz`.
+Some additional features and tutorials are provided via the "ExPresS XR"-menu, including [[Setup Dialogs]] for a new project and the `TutorialButtonQuiz`.
 
 The template project comes with a few empty folders in the "/Asset/"-folder for structuring your files and the other files nicely tucked away.
 All files of `ExPresS XR` are contained in "/Asset/ExPressXR/"-folder. In which you find a similar structure as in "/Asset/" itself. Order is key:D  
@@ -153,9 +153,9 @@ You can use or copy stuff like materials or models from "/Asset/ExPressXR/" to "
 
 Depending on your project aim you might want to check out:
 
-- If you do not know where to start, try out the "Initial Setup"-Dialog in the Unity Editor at "ExPresS XR/Initial Setup" to create your own custom XR Rig and launch a custom scene for you to try out `ExPress XR`'s features.
-- The ready to play Sample Scenes located at "/Assets/ExPressXR/Scenes/..." of your project.
-- Read the [Best Practices And Tipps](TODO:REF:BestPracticesAndTipps.md).
-- The [Setup Dialogs](TODO:REF:SetupDialogs.md) to get a head start with your project.
-- More [Workflow Tutorials](TODO:REF:WORKFLOWS), like how to [convert real-world objects to 3D-models](TODO:REF:ConvertRealWorldObjectsTo3DModels.md) and [how to import them](Importing3DModels.md).
+- If you do not know where to start, try out the "Initial Setup"-Dialog in the Unity Editor at `ExPresS XR/Initial Setup` to create your own custom XR Rig and launch a custom scene for you to try out `ExPress XR`'s features.
+- The ready to play Sample Scenes located at `/Assets/ExPressXR/Scenes/...` of your project.
+- Check out the [[Tipps And Best Practices]].
+- Check out the [[Setup Dialogs]] to get you a head start with your project.
+- More Workflow Tutorials like for [[Converting Real World Objects to 3D-Models]] and [how to import them](Importing3DModels.md).
 - The `ExPresS XR Rig` and the `Tutorial Button Quiz` Game Object and their documentation.
