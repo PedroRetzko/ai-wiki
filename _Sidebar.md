@@ -1,5 +1,6 @@
 # ExPresS XR Wiki
 ## Tutorial Pages
+  - [[Getting Started]]
   - [[Building the Project]]
   - [[Converting Real World Objects to 3D-Models]]
   - [[Customize the Skybox]]
@@ -11,7 +12,6 @@
   - [[Importing 3D Models to Unity]]
   - [[Movement and Controls]]
   - [[Namespaces]]
-  - [[Project Setup and Structure]]
   - [[Setup Data Gathering Http Endpoint]]
   - [[Tipps And Best Practices]]
   - [[Using CSV with Excel]]
