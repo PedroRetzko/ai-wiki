@@ -4,4 +4,4 @@
 - When missing imports (`using xyz;`) can be imported by pressing Ctrl + . and choosing the correct namespace.
 - All teleportation areas should be in the "Teleportation"-InteractionLayer
 - If there are some ProBuilder-Errors, select the `ProBuilder MeshFilter` with the mesh throwing the errors, then enable and disable `Lightmap Static` (also on the children). This will update the mesh and usually fix most errors.
-- TODO: *General stuff about writing custom editors*
+- *More General stuff comming...*
