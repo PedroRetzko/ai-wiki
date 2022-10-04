@@ -1,4 +1,4 @@
-# Project Setup and Structure
+# Getting Started
 
 This document should be the first document to read when creating a new Project using `ExPresS XR`.
 Here you will find:
