@@ -117,7 +117,7 @@ When entering PlayMode in Unity and the Steam Client running in the background, 
 
 ### (Optional) Blender
 
-If you are plan on creating your own models or to [scan real-world objects](ConvertingRealWorldObjectsto3D-Models.md) , you might want to download and install [Blender](https://www.blender.org/download/).
+If you are plan on creating your own models or to [scan real-world objects](https://github.com/eisclimber/ExPresS-XR/wiki/Converting-Real-World-Objects-to-3D-Models) , you might want to download and install [Blender](https://www.blender.org/download/).
 
 ## Project Setup
 
@@ -157,5 +157,5 @@ Depending on your project aim you might want to check out:
 - The ready to play Sample Scenes located at `/Assets/ExPressXR/Scenes/...` of your project.
 - Check out the [[Tipps And Best Practices]].
 - Check out the [[Setup Dialogs]] to get you a head start with your project.
-- More Workflow Tutorials like for [[Converting Real World Objects to 3D-Models]] and [how to import them](Importing3DModels.md).
+- More Workflow Tutorials like for [[Converting Real World Objects to 3D-Models]] and [how to import them](https://github.com/eisclimber/ExPresS-XR/wiki/Importing-3D-Models-to-Unity).
 - The `ExPresS XR Rig` and the `Tutorial Button Quiz` Game Object and their documentation.
