@@ -1,6 +1,6 @@
 # Building the Project
 
-In order distribute the project as standalone application outside Unity (.exe for PC and .apk/.ips for smartphone) if must be built.
+In order distribute the project as standalone application outside Unity (.exe for PC and .apk/.ips for smartphone) must be built.
 
 ## General Export
 
@@ -12,7 +12,11 @@ At the top the scenes that should be exported can be added via the "Add Open Sce
 
 For Smartphones and Oculus there are a few extra steps, described in [Smartphone/Oculus Export](#Smartphone/Oculus-Export).
 
-After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files.
+After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files. 
+
+With the built application you can distribute it using GitHub's Realeases as described [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
+
+
 
 ## Smartphone/Oculus Export
 
