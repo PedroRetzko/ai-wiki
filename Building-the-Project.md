@@ -1,16 +1,20 @@
 # Building the Project
 
+**Please note: This section is a bit scuffed and will be reworked soon**
+
 In order distribute the project as standalone application outside Unity (.exe for PC and .apk/.ips for smartphone) must be built.
 
 ## General Export
 
-This can be done via *File > Build Settings...*. There the target platform can be chosen ("PC, Mac & Linux Standalone", "Android" or "iOS").
+This can be done via *File > Build Settings...*. The target platform can be chosen "PC, Mac & Linux Standalone" or "Android" (for Oculus).
 
 The current target built platform is marked with a Unity-Symbol and can be changed by selecting another platform, then hitting "Switch Platform" on the bottom right.
 
 At the top the scenes that should be exported can be added via the "Add Open Scenes"-Button.
 
-For Smartphones and Oculus there are a few extra steps, described in [Smartphone/Oculus Export](#Smartphone/Oculus-Export).
+For Smartphones and Oculus there are a few extra steps, described in [Smartphone/Oculus Export](#Smartphone/Oculus-Export) or a [more general Tutorial](https://www.youtube.com/watch?v=pNYY1JsS7tY&ab_channel=JustinPBarnett).
+
+Go to "Edit > Project Settings..." and select either "Oculus" or "OpenXR"(for almost everything else) from the "XR Plug-ing Management"-Section depending on your VR-Headset. 
 
 After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files. 
 
