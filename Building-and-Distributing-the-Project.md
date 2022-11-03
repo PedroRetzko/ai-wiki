@@ -21,30 +21,56 @@ After that the project can be built to an application. It is recommended to save
 With the built application you can distribute it using GitHub's Realeases as described [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
 
 
-
 ## Smartphone/Oculus Export
 
-To test the application on a smartphone, the Developer Mode must be activated.
+To test the application on a smartphone, the Developer Mode must be activated:
 
 - Android: *This might be different for some devices. If it does not work google how to do it on your your device.*
     Go to *Settings > About this Phone* then tap seven times on the *Build Number* field. This will open a prompt to enter developer mode. To turn it off just toggle back the Developer Mode toggle.  
     Navigating to "Settings > System & Update > Developer Options" and enabled "USB-Debugging" and "Keep active".  
     *Be sure to disable these after finishing the debugging session!*  
 
-- Oculus: Similar to Android, further information can be found [here](https://developer.oculus.com/documentation/unity/unity-enable-device/).
+- Oculus: Can be enabled via the Oculus Smartphone App. Developing Apps also requires to [create an organization and verify your account]https://developer.oculus.com/documentation/native/android/mobile-device-setup/#joining-or-creating-an-organization).
 
 - iOS: Go to *Settings > Privacy & Security > Developer Mode* and enable the Developer Mode toggle. After that a message will pop up that this action requires a restart. Do so and after the restart Developer Mode is activated. To turn it off just toggle back the Developer Mode toggle.
 
-With the Developer Mode activated connect your device to the Pc via USB and allow data transmission.
-Now your device should show up as possible "Run Device" in the Build-Menu (via *File > Build Settings...*), having iOS or Android (also for Oculus) as platform selected.  
-Then proceed as normal with the export.  
+With the Developer Mode activated connect your device to the PC via USB and allow data transmission.
+Now your device should show up as possible "Run Device" in the Build-Menu (via *File > Build Settings...*), having iOS or Android (also for Oculus) as platform selected. 
+Then proceed as normal with the export to build your .apk/.ips.
+
+### Oculus Distribution
+
+There are five options for running an app on an Oculus Quest (2):
+- The "regular" Oculus-Store inside the Headset
+- [AppLab](https://sidequestvr.com/apps/applab/0/rating), a hidden "sub-store" in the Oculus-Store. Apps in this are only accessible by searching for their exact name or special links.
+- Sideloading by publishing on [SideQuest](https://sidequestvr.com/)
+- Run and Build the App through Unity with an USB-connection to the headset
+- Sideloading using the [Oculus Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/?locale=de_DE)
+
+
+The first three options have special requirements like [signing](https://developer.oculus.com/resources/publish-mobile-app-signing/) the app (same as Android) as well as providing a special [manifest-file](https://developer.oculus.com/resources/publish-mobile-manifest/).  
+
+The easiest way next to running it is using the Oculus Developer Hub:
+
+- Put your headset in Developer Mode
+- Download and install the [Oculus Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/?locale=de_DE) and the Oculus ADB](https://developer.oculus.com/documentation/native/android/mobile-device-setup/).
+- Connect the Oculus to the PC via USB and allow a connection and file access inside VR
+- Select your HMD from in the "Device Manager"-Tab of your Oculus Developer Hub
+- Click the "Upload"-Button at the top-left and select your .apk
+- Once the upload was completed the USB-cable can be unplugged. The app will be accessible in the HMDs App-Library under the category "Unknown Sources"
+
+
+A picture Guide of this process can be found [here](https://va.tech.purdue.edu/CryoVR_download_file/Instruction_how_to_upload_app_to_oculus.pdf)
 
 ### Smartphone Distribution
+
+[**Possible Future Feature. Google Cardboard Support Not Implemented!**]
 
 If the app should be published it will need to be signed with a key.
 It can be created via Unity's [Keystore Manager](https://docs.unity3d.com/2020.2/Documentation/Manual/android-keystore-manager.html).
 
 While applications for Android can be distributed without the Play Store by just downloading the .apk, iOS does not provide a comfortable way to do so. Releasing the app via the App Store or Play Store is an safer and more comfortable option. It requires a payed developer account (Play Store: ~20€ once; App Store: ~99€ per year). In the store the apps must undergo a security check which can take up to a week and might be rejected. After being accepted the apps will be publicly available.
+
 
 ## Web Export
 
