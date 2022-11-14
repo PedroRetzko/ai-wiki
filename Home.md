@@ -2,7 +2,7 @@ Welcome to the ExPresS-XR wiki!
 
 ## Tutorial Pages
 - [[Getting Started]]
-- [[Building the Project]]
+- [[Building and Distributing the Project]]
 - [[Converting Real World Objects to 3D-Models]]
 - [[Customize the Skybox]]
 - [[Setup Dialogs]]
