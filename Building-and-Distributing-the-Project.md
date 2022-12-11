@@ -52,7 +52,7 @@ The first three options have special requirements like [signing](https://develop
 
 The easiest way next to running it is using the Oculus Developer Hub:
 
-- Put your headset in Developer Mode
+- Put your headset in [Developer Mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/?locale=de_DE)
 - Download and install the [Oculus Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/?locale=de_DE) and the Oculus ADB](https://developer.oculus.com/documentation/native/android/mobile-device-setup/).
 - Connect the Oculus to the PC via USB and allow a connection and file access inside VR
 - Select your HMD from in the "Device Manager"-Tab of your Oculus Developer Hub
