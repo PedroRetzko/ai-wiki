@@ -14,7 +14,9 @@ At the top the scenes that should be exported can be added via the "Add Open Sce
 
 For Smartphones and Oculus there are a few extra steps, described in [Smartphone/Oculus Export](#Smartphone/Oculus-Export) or a [more general Tutorial](https://www.youtube.com/watch?v=pNYY1JsS7tY&ab_channel=JustinPBarnett).
 
-Go to "Edit > Project Settings..." and select either "Oculus" or "OpenXR"(for almost everything else) from the "XR Plug-ing Management"-Section depending on your VR-Headset. 
+Go to "Edit > Project Settings..." and select either "Oculus" or "OpenXR"(for almost everything else) in the "PC"-Tab from the "XR Plug-ing Management"-Section depending on your VR-Headset.
+
+**Important**: Somewhat counter-intuitively "Oculus" must be enabled in the "PC"-Tab. Despite anything "OpenXR" must be set in the "Android"-Tab.
 
 After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files. 
 
@@ -92,3 +94,9 @@ This can easily prevented by adding a notation that the code should be excluded 
 Another reason might be that the target device is a smartphone and it is not reachable because the developer mode is not enabled or data transfer between the pc and smartphone was not permitted on the smartphone.
 
 If the smartphones you are planning to run the applications is old the export might not succeed as the Android version is too old. In this case go in Unity to *Edit > Project Settings > Player > Android Settings (Android Symbol)* and scroll down to *Minimum API Level* and set it accordingly. To find API level for your phone go *Settings > About this Phone > Android Version* and find the API level matching your phone's version in Unity.
+
+## Oculus Build Errors
+
+If the app will not build for Oculus be sure to check if the XR-Plugin-Management was setup correctly to "Oculus" as described in [[General Export]].
+Crashes during compiling usually stem from having changed the XR-Plugin-Management in the "Android"-Tab from "OpenXR" to "Oculus" instead of using the "PC"-Tab.
+When the build completes but the app crashes immediately, XR-Plugin-Management in the "Windows"-Tab is still set to "OpenXR" instead of "Oculus".
