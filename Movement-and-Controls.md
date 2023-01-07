@@ -57,3 +57,5 @@ Controls for interaction and movement using a headset **without** controllers or
 
 - Select Action: Hold your head steady on a valid target. After the circle `HeadGazeReticle` is full, the select action will be performed. If enabled, keeping the head still will continuously trigger new selects.
 - Cancel Select Action: Move your head while the `HeadGazeReticle` is active or target a new interactor.
+
+In order for interactions to work the mouse must be registered in the window. **Be sure to click into the (Unity-Editor-)Window if interactions/teleportation are not being executed.**  
