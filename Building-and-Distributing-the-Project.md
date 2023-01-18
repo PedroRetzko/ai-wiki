@@ -97,6 +97,7 @@ If the smartphones you are planning to run the applications is old the export mi
 
 ## Oculus Build Errors
 
-If the app will not build for Oculus be sure to check if the XR-Plugin-Management was setup correctly to "Oculus" as described in [[General Export]].
+- If the app will not build for Oculus be sure to check if the XR-Plugin-Management was setup correctly to "Oculus" as described in [[General Export]].
 Crashes during compiling usually stem from having changed the XR-Plugin-Management in the "Android"-Tab from "OpenXR" to "Oculus" instead of using the "PC"-Tab.
-When the build completes but the app crashes immediately, XR-Plugin-Management in the "Windows"-Tab is still set to "OpenXR" instead of "Oculus".
+- When the build completes but the app crashes immediately, XR-Plugin-Management in the "Windows"-Tab is still set to "OpenXR" instead of "Oculus".
+- If the app can be built and can be started but only within a window in the Quest, be sure that in the "Project Settings" under "XR Plug-in Management > OpenXR" the option "Oculus Quest Support" is enabled and all error have been fixed. (If there is a red circle next to it, double-click it and hit "Fix")
