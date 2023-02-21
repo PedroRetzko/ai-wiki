@@ -32,11 +32,11 @@ Mac users should definitely check it out to get the correct .NET download files.
 
 1. Install the [.NET Framework 4.7.1 Developer Pack](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net471) and [.NET 6.0 APK x64](https://dotnet.microsoft.com/en-us/download) then **log in and out or restart your PC.**
 
-2. Then Download and install [VS Code](https://dotnet.microsoft.com/en-us/download).
+2. Then Download and install [VS Code](https://dotnet.microsoft.com/en-us/download) or any code editor of your choice.
 
 3. Go to "File > Settings > Settings" (or press Ctrl + ,) and search for 'omnisharp.useModernNet' and disable "Omnisharp: Use Modern Net".
 
-4. Install the following extensions (Four Squares in the left sidebar):
+4. Install the following extensions ("Four Squares"-Symbol in the left sidebar):
 
     - (Required) C# (from Microsoft)
     - Code Spell Checker (from Street Side Software)
@@ -117,7 +117,7 @@ When entering PlayMode in Unity and the Steam Client running in the background, 
 
 ### (Optional) Blender
 
-If you are plan on creating your own models or to [scan real-world objects](https://github.com/eisclimber/ExPresS-XR/wiki/Converting-Real-World-Objects-to-3D-Models) , you might want to download and install [Blender](https://www.blender.org/download/).
+If you are plan on creating your own models or to [scan real-world objects](https://github.com/eisclimber/ExPresS-XR/wiki/Converting-Real-World-Objects-to-3D-Models), you might want to download and install [Blender](https://www.blender.org/download/).
 
 ## Project Setup
 
@@ -131,11 +131,11 @@ First the project files need to be downloaded and added to Unity. As the `ExPres
 
 4. Press the "Fetch"-Button in the top bar and download the repository. This might take a while.
 
-5. Then go to Unity Hub, press the "Open"-button and locate the root folder of your cloned repository. Import it by pressing the "Open"-button of the explorer.
+5. Then go to Unity Hub, press the "Open"-button and locate the root folder of your cloned repository. Import it by pressing the "Open"-button of the explorer. In case Unity warns about any errors don't worry, you are just missing some packages. Do **not** enter "Safe Mode" but hit "Ignore" and proceed with installing the packages.
 
-If not already done: In Unity go to "Window > Package Manager" and update all installed packages if necessary. If using VS Code make sure that the "Visual Studio Code Editor"-Package is installed.
+If not already done: In Unity go to "Window > Package Manager" and install and update all installed packages if necessary. If using VS Code make sure that the "Visual Studio Code Editor"-Package is installed. Be sure to check out the list of [required packages](https://github.com/eisclimber/ExPresS-XR/wiki/Required-Packages) if you were encounting any errors in the last step.
 
-*Note*: If you decide to not use Git (big error:D) you can simply download the files by pressing the "Code" button of the [`ExPresS XR`-Repository](https://github.com/eisclimber/ExPresS-XR) and then selecting "Download ZIP".
+*Note*: If you decide to not use Git (big mistake:D) you can simply download the files by pressing the "Code" button of the [`ExPresS XR`-Repository](https://github.com/eisclimber/ExPresS-XR) and then selecting "Download ZIP".
 
 ## Project Structure
 
