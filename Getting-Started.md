@@ -117,7 +117,7 @@ When entering PlayMode in Unity and the Steam Client running in the background, 
 
 ### (Optional) Blender
 
-If you are plan on creating your own models or to [scan real-world objects](https://github.com/eisclimber/ExPresS-XR/wiki/Converting-Real-World-Objects-to-3D-Models), you might want to download and install [Blender](https://www.blender.org/download/).
+If you are plan on creating your own models or [[Converting Real World Objects to 3D Models]], you might want to download and install [Blender](https://www.blender.org/download/).
 
 ## Project Setup
 
@@ -133,7 +133,7 @@ First the project files need to be downloaded and added to Unity. As the `ExPres
 
 5. Then go to Unity Hub, press the "Open"-button and locate the root folder of your cloned repository. Import it by pressing the "Open"-button of the explorer. In case Unity warns about any errors don't worry, you are just missing some packages. Do **not** enter "Safe Mode" but hit "Ignore" and proceed with installing the packages.
 
-If not already done: In Unity go to "Window > Package Manager" and install and update all installed packages if necessary. If using VS Code make sure that the "Visual Studio Code Editor"-Package is installed. Be sure to check out the list of [required packages](https://github.com/eisclimber/ExPresS-XR/wiki/Required-Packages) if you were encounting any errors in the last step.
+If not already done: In Unity go to "Window > Package Manager" and install and update all installed packages if necessary. If using VS Code make sure that the "Visual Studio Code Editor"-Package is installed. If you were encounting any errors in the previous step be sure that all [[Required-Packages]] are installed.
 
 *Note*: If you decide to not use Git (big mistake:D) you can simply download the files by pressing the "Code" button of the [`ExPresS XR`-Repository](https://github.com/eisclimber/ExPresS-XR) and then selecting "Download ZIP".
 
