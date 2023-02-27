@@ -10,6 +10,7 @@ Welcome to the ExPresS-XR wiki!
   - [[Exhibition Tutorial]]
   - [[Experimentation Tutorial]]
   - [[Room Creation]]
+  - [[IK Presence Creation]]
 - [[Importing 3D Models to Unity]]
 - [[Movement and Controls]]
 - [[Namespaces]]
