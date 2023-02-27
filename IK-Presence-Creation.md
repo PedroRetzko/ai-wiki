@@ -1,4 +1,4 @@
-# Create an IK Presence
+# Creating an IK Presence
 
 1. This Setup-Dialog describes the creation of an Inverse Kinematic (IK) representation of a person for the ExPResS XR-Rig. The creation is not automated and due to it's complexity rather long. ExPresS provides the necessary scripts and animations to make it as easy as possible. It also comes with a sample IK rig that with and without a model. The later is only contains the basic structure and must be configured to match a model.
 2. First a model of a person/humanoid is needed. It should be properly rigged such as the models from Mixamo or Microsoft RocketBox. It is desireable that the model does not consist of just a single mesh. Rather head, eyes, hair, ... should be separate as the camera will be placed near/inside the model. This may cause some artifacts which can be prevented in when having a separate model.  
