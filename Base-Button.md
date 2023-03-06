@@ -1,6 +1,6 @@
 # Base Button
 
-*class in ExPresSXR.Interaction / Extends UnityEngine.XR.Interaction.Toolkit.XRBaseInteractable*
+*class in ExPresSXR.Interaction / Extends UnityEngine.XR.Interaction.Toolkit.XRBaseInteractable*  
 *GameObject instantiable via ExPresSXR/Buttons/...*
 
 ## Description
@@ -34,6 +34,8 @@ In order to change color, a `ColorSwitcher`-Component can be added to components
 
 - `void PlayPressedSound()`: Plays the `pressedSound` if assigned.
 - `void PlayReleasedSound()`: Plays the `releasedSound` if assigned.
+- `void PlayToggledDownSound()`: Plays the `toggledDownSound` if assigned.
+- `void PlayToggledUpSound()`: Plays the `toggledUpSound` if assigned.
 
 ### Public Properties
 
@@ -41,6 +43,8 @@ In order to change color, a `ColorSwitcher`-Component can be added to components
 - `bool toggleMode`: If enabled, the button will be in toggle mode and stay in the up or down position after being pressed.
 - `AudioClip pressedSound`: The `AudioClip` that is played when being pressed.
 - `AudioClip releasedSound`: The `AudioClip` that is played when being released.
+- `AudioClip toggledDownSound`: The `AudioClip` that is played when being pressed during toggleMode.
+- `AudioClip toggledUpSound`: The `AudioClip` that is played when being released during toggleMode.
 - `Transform baseAnchor`: The GameObject that acts as a parent for all static non-moving parts of the button (e.g. the base).
 - `Transform pushAnchor`: The GameObject that acts as a parent for all moving parts of the button (e.g. the button cap).
 - `Vector3 colliderSize`: The Size of the box collider component of the `pushAnchor` that determines the area in which presses are detected. It should wrap around the objects in the `pushAnchor`. A common source of error is if set to (0, 0, 0) no pressed will be detected.
