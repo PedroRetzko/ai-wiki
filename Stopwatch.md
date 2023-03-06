@@ -1,6 +1,6 @@
 # Stopwatch
 
-*class in ExPresSXR.Experimentation.Timing / Extends MonoBehavior*  
+*class in ExPresSXR.Misc.Timing / Extends MonoBehavior*  
 *Component added via Component Menu*
 
 ## Description
