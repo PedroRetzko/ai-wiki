@@ -1,6 +1,6 @@
 # ExPresS XR Rig
 
-*class in ExPresSXR.Rig / Extends MonoBehavior*
+*class in ExPresSXR.Rig / Extends MonoBehavior*  
 *GameObject instantiable via ExPress XR/XR Rig/...*
 
 ## Description
