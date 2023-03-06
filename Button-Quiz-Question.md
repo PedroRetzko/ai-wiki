@@ -25,9 +25,9 @@ Besides being able to store question, answer and feedback values it also feature
 
 ### Public Methods
 
-- `string GetFeedbackText(FeedbackMode feedbackMode, FeedbackType feedbackType, AnswerType answerType, QuizMode quizMode)`: Generates a feedback text as specified by the parameters.
-- `GameObject[] GetFeedbackGameObjects(FeedbackMode feedbackMode, FeedbackType feedbackType, AnswerType answerType, QuizMode quizMode)`: Generates an array feedback GameObject as specified by the parameters.
-- `VideoClip GetFeedbackVideo(FeedbackType feedbackType)`: Returns a feedback video clip as specified by the parameters (if exists).
+- `string GetFeedbackText(ButtonQuizConfig config)`: Generates a feedback text as specified by the config.
+- `GameObject[] GetFeedbackGameObjects(ButtonQuizConfig config)`: Generates an array feedback GameObject as specified by the config.
+- `VideoClip GetFeedbackVideo(ButtonQuizConfig config)`: Returns a feedback video clip as specified by the config (if exists).
 - `string GetCsvExportValues()`: Returns a CSV-formatted string of all export values from this QuizConfig with header: `QuizSetupConfig.CONFIG_CSV_HEADER_STRING`. The header will automatically be set as export path if the method was selected in the DataGatherer.
 
 ## Constants
