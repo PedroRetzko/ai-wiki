@@ -1,11 +1,11 @@
-# Debug Functions
+# Input Action Debug Functions
 
 *class in ExPresSXR.Misc / Extends MonoBehavior*  
 *Component added via Component Menu*
 
 ## Description
 
-Script invoking events when an input action is performed. For debug purposes.
+Script invoking events when an InputAction is performed for debugging purposes.
 
 ## Members
 
@@ -28,3 +28,4 @@ Script invoking events when an input action is performed. For debug purposes.
 - `OnTestInput1`: UnityEvent triggered when `testInputAction1` is performed.
 - `OnTestInput1`: UnityEvent triggered when `testInputAction1` is performed.
 - `OnTestInput1`: UnityEvent triggered when `testInputAction1` is performed.
+- 
