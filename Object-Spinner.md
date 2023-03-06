@@ -1,6 +1,6 @@
 # Object Spinner
 
-*class in ExPresSXR.Misc / Extends MonoBehaviour*
+*class in ExPresSXR.Misc / Extends MonoBehaviour*  
 *Component added via Component Menu*
 
 ## Description
