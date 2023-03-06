@@ -18,6 +18,8 @@
   - [[Tipps And Best Practices]]
   - [[Using CSV with Excel]]
 ## Components
+  - Exhibition
+    - [[Exhibition Display]]
   - Experimentation
     - [[Data Gatherer]]
       - [[Data Gathering Binding]]
@@ -50,8 +52,6 @@
     - [[Object Spinner]]
     - [[Runtime Utils]]
     - [[Test Button Script]]
-  - Presentation
-    - [[Exhibition Display]]
   - UI
     - [[Head Gaze Reticle]]
     - [[Screen Collision Indicator]]
