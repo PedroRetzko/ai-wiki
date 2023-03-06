@@ -31,6 +31,7 @@ Using reflections these values will automatically be read when data is required 
 
 ### Public Methods
 
+- `void SetClassDefaults()`: Resets the values of the binding (for internal purposes).
 - `bool ValidateBinding()`: Checks if the current binding is valid, meaning the class, component and MemberInfo are valid.
 - `bool IsComponentMatch(Component component, string requiredFullName)`: Checks if the component a component matches a fullName.
 - `string GetBindingValue()`: Returns the value specified by the binding, creating and invoking the MemberInfo.
