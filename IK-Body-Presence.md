@@ -1,4 +1,4 @@
-# ExPresS XR Rig
+# IK Body Presence
 
 *class in ExPresSXR.InverseKinematics/ Extends MonoBehavior*  
 *Component added via Component Menu*
