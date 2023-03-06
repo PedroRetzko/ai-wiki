@@ -1,6 +1,6 @@
 # IK Body Presence
 
-*class in ExPresSXR.InverseKinematics/ Extends MonoBehavior*  
+*class in ExPresSXR.InverseKinematics / Extends MonoBehavior*  
 *Component added via Component Menu*
 
 ## Description
