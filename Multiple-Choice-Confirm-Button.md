@@ -1,6 +1,6 @@
 # Mc Confirm Button
 
-*class in ExPresSXR.Experimentation / Extends ExPresSXR.Experimentation.QuizButton*
+*class in ExPresSXR.Experimentation / Extends ExPresSXR.Experimentation.QuizButton*  
 *GameObject instantiable via ExPresSXR/Buttons/Quiz Buttons/Multiple Choice Confirm Button Square*
 
 ## Description
