@@ -23,5 +23,5 @@ A simple component to stop the time like a stopwatch.
 
 ## Constants
 
-`float INACTIVE_STOP_TIME = -1.0f`: Returned by currentStopTime if he stopwatch was not started yet.
+- `float INACTIVE_STOP_TIME = -1.0f`: Returned by currentStopTime if he stopwatch was not started yet.
 
