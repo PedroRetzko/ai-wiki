@@ -1,6 +1,6 @@
 # Quiz Button
 
-*class in ExPresSXR.Experimentation / Extends UnityEngine.XR.Interaction.Toolkit.XRBaseInteractable*
+*class in ExPresSXR.Experimentation / Extends UnityEngine.XR.Interaction.Toolkit.XRBaseInteractable*  
 *GameObject instantiable via ExPresSXR/Buttons/...*
 
 ## Description
