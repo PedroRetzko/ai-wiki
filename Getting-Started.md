@@ -18,7 +18,7 @@ Go to the [download section of Unity](https://unity3d.com/get-unity/download) an
 Choosing Unity Hub and not an extra version allows you to switch between Unity versions and download additional modules more easily.
 In case you will be asked to choose a payment play, go to "Individual" and choose either "Personal"- or "Student"-Plan - whichever fits best.
 
-In Unity Hub download the Version recommended for this project (Currently: **2021.3.6f1**), which can be found at the main readme-file of `ExPresS XR`.
+In Unity Hub download the Version recommended for this project (Currently: **2021.3.20f1**), which can be found at the main readme-file of `ExPresS XR`.
 Choosing a different version than the recommended version might cause some components to not work.
 
 ### Visual Studio Code
