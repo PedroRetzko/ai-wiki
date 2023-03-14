@@ -39,7 +39,7 @@ Most of the furniture can be added later but placing doors and windows is recomm
 as they later require cutouts to be made in order to go or look outside.
 These modifications can be performed much easer with doors and windows in place as visual indicator where to make them.
 
-Feel free to buy or [create your own][TODO: Ref 3D Models] models.
+Feel free to buy or create your own models.
 Some window and door models can be found at: "Assets/ExPresS XR/Tutorial Assets/Room/".
 
 Place the doors and windows at their desired place intersecting the room's walls.
