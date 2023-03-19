@@ -31,7 +31,11 @@ When used in the context of an XR Rig, the rig provides convenience functions to
 - `void FadeToColor(bool instant = false)`: Starts a fade to color. This will be done over the duration of `fadeToBlackTime` if `instant = false` or instantaneously otherwise.
 - `void FadeToClear(bool instant = false)`: Starts a fade to clear. This will be done over the duration of `fadeToClearTime` if `instant = false` or instantaneously otherwise.
 
-## Events
+## UnityEvents
 
 - `OnFadeToColorCompleted`: Emitted when a Fade to Color was completed.
 - `OnFadeToClearCompleted`: Emitted when a Fade to Clear was completed.
+
+## Enums
+
+- `FadeDirection`: Specifies the direction of the fade. Either `None`, `ToColor` or `ToClear`
