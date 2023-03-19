@@ -1,6 +1,6 @@
 # Fade Rect
 
-*class in ExPresSXR.UI / Extends MonoScript*
+*class in ExPresSXR.UI / Extends MonoScript*  
 *GameObject instantiable via Express XR/UI/Fade Rect*
 
 ## Description
