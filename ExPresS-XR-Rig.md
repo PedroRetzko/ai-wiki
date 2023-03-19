@@ -62,7 +62,8 @@ This will save (and override) the Custom XR Rig making it instantiable via *ExPr
 ### Public Methods
 
 - `void FadeToColor(bool instant = false)`: Public wrapper function that calls `FadeToColor()` on the `FadeRect` if the reference was set.
-- `void FadeToClear(bool instant = false)`:Public wrapper function that calls `FadeToClear()` on the `FadeRect` if the reference was set.
+- `void FadeToClear(bool instant = false)`: Public wrapper function that calls `FadeToClear()` on the `FadeRect` if the reference was set.
+- `void ChangeSceneWithFade(int sceneIdx)`: Changes a scene whilst faded out. Scenes must be added to the list in the build setting to have a sceneIdx. Supports 'DontDestroyOnLoad()' if enabled on the rig.
 
 ## Enums
 
