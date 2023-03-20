@@ -13,3 +13,6 @@ Represents an area of interest that can be a target of an AreaOfInteresRay. Has 
 
 - `string aoiId`: The ID for identifying the AOI. When it is empty it will be generated automatically (will not be necessary unique).
 
+## Constants
+
+- `int AOI_LAYER = 9`: Layer `AreaOfInterest`.
