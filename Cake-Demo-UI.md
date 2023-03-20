@@ -1,7 +1,7 @@
 # Cake Demo UI
 
-*class in ExPresSXR.Misc / Extends MonoBehavior*
-*GameObject instantiable via ExPresSXR/Misc/Cake Demo UI or Component added via Component Menu*
+*class in ExPresSXR.Misc / Extends MonoBehavior*  
+*GameObject instantiable via ExPresSXR/UI/Misc/Cake Demo UI or Component added via Component Menu*
 
 ## Description
 
