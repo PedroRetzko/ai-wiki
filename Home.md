@@ -34,6 +34,10 @@ Welcome to the ExPresS-XR wiki!
     - [[Play Area Bounding Box]]
     - [[Player Head Controller]]
     - [[Single Hand Grip Animator]]
+  - Eye Tracking
+    - [[Area Of Interest]]
+    - [[Area Of Interest Bouncer]]
+    - [[Area Of Interest Ray]]
   - Interaction
     - [[Base Button]]
       - [[Multiple Choice Confirm Button]]
@@ -66,6 +70,7 @@ Welcome to the ExPresS-XR wiki!
     - [[Test Button Script]]
   - Presentation
     - [[Exhibition Display]]
+    - [[Mirror]]
   - UI
     - [[Head Gaze Reticle]]
     - [[Screen Collision Indicator]]
