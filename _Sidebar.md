@@ -17,7 +17,9 @@
   - [[Setup Data Gathering Http Endpoint]]
   - [[Tipps And Best Practices]]
   - [[Using CSV with Excel]]
+
 ## Components
+
   - Experimentation
     - [[Data Gatherer]]
       - [[Data Gathering Binding]]
@@ -31,6 +33,10 @@
     - [[Play Area Bounding Box]]
     - [[Player Head Controller]]
     - [[Single Hand Grip Animator]]
+  - Eye Tracking
+    - [[Area Of Interest]]
+    - [[Area Of Interest Bouncer]]
+    - [[Area Of Interest Ray]]
   - Interaction
     - [[Base Button]]
       - [[Multiple Choice Confirm Button]]
@@ -63,6 +69,7 @@
     - [[Test Button Script]]
   - Presentation
     - [[Exhibition Display]]
+    - [[Mirror]]
   - UI
     - [[Head Gaze Reticle]]
     - [[Screen Collision Indicator]]
