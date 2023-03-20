@@ -10,4 +10,4 @@ Requires layer `AreaOfInterestBouncer` to be detectable by the AOIRay and will s
 
 ## Constants
 
-- `int DEFAULT_AOI_LAYER = 9`: Layer `AreaOfInterestbouncers`.
+- `int AOI_BOUNCER_LAYER= 10`: Layer `AreaOfInterestBouncers`.
