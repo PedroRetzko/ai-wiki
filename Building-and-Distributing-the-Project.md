@@ -16,7 +16,7 @@ For Smartphones and Oculus there are a few extra steps, described in [Smartphone
 
 Go to "Edit > Project Settings..." and select either "Oculus" or "OpenXR"(for almost everything else) in the "PC"-Tab from the "XR Plug-ing Management"-Section depending on your VR-Headset.
 
-**Important**: Somewhat counter-intuitively "Oculus" must be enabled in the "PC"-Tab. Despite anything "OpenXR" must be set in the "Android"-Tab.
+**Important**: Due to an issue with URP and Android VSync is disabled (caused the app to run with >1fps). You should only turn it back on for PC builds if desired.
 
 After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files. 
 
