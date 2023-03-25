@@ -16,7 +16,7 @@ For Smartphones and Oculus there are a few extra steps, described in [Smartphone
 
 Go to "Edit > Project Settings..." and select either "Oculus" or "OpenXR"(for almost everything else) in the "PC"-Tab from the "XR Plug-ing Management"-Section depending on your VR-Headset.
 
-**Important**: Due to an issue with URP and Android VSync is disabled (caused the app to run with >1fps). You should only turn it back on for PC builds if desired.
+**Important**: Due to an issue with URP and Android VSync is disabled (caused the app to run with <1fps). You should only turn it back on for PC builds if desired.
 
 After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files. 
 
@@ -101,3 +101,4 @@ If the smartphones you are planning to run the applications is old the export mi
 Crashes during compiling usually stem from having changed the XR-Plugin-Management in the "Android"-Tab from "OpenXR" to "Oculus" instead of using the "PC"-Tab.
 - When the build completes but the app crashes immediately, XR-Plugin-Management in the "Windows"-Tab is still set to "OpenXR" instead of "Oculus".
 - If the app can be built and can be started but only within a window in the Quest, be sure that in the "Project Settings" under "XR Plug-in Management > OpenXR" the option "Oculus Quest Support" is enabled and all error have been fixed. (If there is a red circle next to it, double-click it and hit "Fix")
+- If the app builds but only runs very laggy it might be because of VSync being enabled. This issue seems to be occur in Unity 2021+ builds. Turning VSync off should fix it.
