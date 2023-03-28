@@ -1,5 +1,7 @@
 # Getting Started
 
+**This entry is scheduled for cleanup:-)**
+
 This document should be the first document to read when creating a new Project using `ExPresS XR`.
 Here you will find:
 
@@ -50,7 +52,7 @@ Mac users should definitely check it out to get the correct .NET download files.
 
 5. Open the root folder of your project in VS Code by going to "File > Open Folder..." (or Ctrl + K, then Ctrl + O) and selecting the folder. Not doing so will not enable IntelliSense, e.g. the Code Completion for VS Code.
 
-6. Make sure that in Unity go to "Window > Package Manager" all packages are up to date and the "Visual Studio Code Editor"-Package is installed.
+6. Make sure that in Unity go to "Window > Package Manager" all packages are up to date and the "Visual Studio Code Editor"-Package is installed. You will also need to set VSCode as Unity's default editor. In Unity go to "Edit > Preferences ... > External Tools" where you have to select VSCode as "External Script Editor". Also click "Regenerate Project Files" and you are good to go.
 
 <!--
 7. (Optional) Add file exclusions of Unity's metadata to VS Code by going to the Workspace Settings to clean up your workspace. To do so open the `settings.json` by pressing Ctrl + Shift + P, type `settings.json` in the search bar and select `Preferences: Open Settings(JSON)`. Then add the following [lines](https://code.visualstudio.com/docs/other/unity#_how-can-i-change-the-file-exclusions) at the end of the JSON (or to "files.exclude", if it already exists):
@@ -78,6 +80,7 @@ Mac users should definitely check it out to get the correct .NET download files.
 -->
 
 *Note*: The project is already setup for custom Unity warnings a as described in the [VS Code Guide](https://code.visualstudio.com/docs/other/unity#_enabling-unity-warnings).
+
 
 ### Github Desktop
 
