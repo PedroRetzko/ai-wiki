@@ -1,9 +1,11 @@
 # (Old)ExPresS XR Rig
 
 *class in ExPresSXR.Rig / Extends MonoBehavior*  
-*GameObject instantiable via ExPress XR/XR Rig/...*
+*_GameObject instantiable via ExPress XR/XR Rig/..._*
 
 ## Description
+
+**Replaced with a new version**
 
 The main configurable GameObject for XR, having all necessary components for any form of interaction as children of this one GameObject.
 
