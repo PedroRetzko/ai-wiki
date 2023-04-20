@@ -3,6 +3,20 @@
 This document describes the default controls for interaction and movement in VR.
 The input mapping can be edited via the asset at: "Assets/Settings/Input Mappings/XRI Default Input Actions.inputactions"
 
+## Movement Preset
+
+The rig provides the following presets for movement:
+
+- None: No movement despite room scale (movement in the real world).
+- Teleport: Teleport with Snap Turn on both controllers.
+- Joystick: Emulates gamepad movement: Rotate the with the right controller, move with the left.
+- JoystickInverse: Same as 'Joystick' but left and right controller are exchanged.
+- JoystickNoTurn: Both controllers can be used for movement. No turning.
+- GrabWorldMotion: The world can be grabbed and pulled with any single hand towards the player.
+- GrabWorldManipulation: Like 'GrabWorldMotion'. But grabbing with both hand lets users scale and rotate the world.
+- Custom: Can be used for creating custom movement if no other preset is applicable.
+
+
 ## Controller
 
 Controls for interaction and movement using a headset **with** controllers.
@@ -13,7 +27,7 @@ Can be enabled on both controllers via the `ExPresS XR Rig`.
 
 - Select: Press the trigger button while the controller is near a selectable `XR Interactable`. For Valve Index this can also be done by gripping (e.g. closing the hand) the controller.
 
-## UI Interaction
+### UI Interaction
 
 Can be enabled on both controllers via the `ExPresS XR Rig`.
 
