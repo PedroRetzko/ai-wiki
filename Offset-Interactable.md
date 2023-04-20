@@ -1,9 +1,11 @@
-# Offset Socket Interactor
+# Offset Interactable
 
 *class in ExPresSXR.Interaction / Extends UnityEngine.XR.Interaction.Toolkit.XRGrabInteractable*
-*GameObject instantiable via ExPresS XR/Offset Socket Interactor*
+*GameObject instantiable via ExPresS XR/Offset Interactable*
 
 ## Description
+
+**Deprecated: OffsetInteractables are deprecated as the behavior is now natively supported by XRGrabInteractables when 'UseDynamicAttach' is enabled.**
 
 An extension of the `XRGrabInteractable` that allows grabbing interactables on the outside of their hitbox closest to the hand grabbing it.
 
