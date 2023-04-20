@@ -1,37 +1,37 @@
 # (Old)ExPresS XR Rig
 
 *class in ExPresSXR.Rig / Extends MonoBehavior*  
-*_GameObject instantiable via ExPress XR/XR Rig/..._*
+*~GameObject instantiable via ExPress XR/XR Rig/...~*
 
 ## Description
 
-**Replaced with a new version**
+**Attention: Obsolete, Replaced with a new version**  
 
-The main configurable GameObject for XR, having all necessary components for any form of interaction as children of this one GameObject.
+~The main configurable GameObject for XR, having all necessary components for any form of interaction as children of this one GameObject.~
 
-The rig supports two different types of input methods:
+~The rig supports two different types of input methods:~
 
-- Controller: Used with a complete VR Headset and controllers. Using this allows for the most immersive XR experience.
-- Head Gaze: Used with for Smartphone applications but also compatible with VR headsets without requiring controllers.
+- ~Controller: Used with a complete VR Headset and controllers. Using this allows for the most immersive XR experience.~
+- ~Head Gaze: Used with for Smartphone applications but also compatible with VR headsets without requiring controllers.~
 
-Movement is dependent on the selected Input Method. While HeadGaze only allows for no movement or teleportation, controllers allow possibilities:
+~Movement is dependent on the selected Input Method. While HeadGaze only allows for no movement or teleportation, controllers allow possibilities:~
 
-- Teleportation: Casts a ray and teleports the rig to the target position of the ray. At the end of the ray is a visual indicator (reticle) that highlight teleportation targets. These targets are defined by the GameObjects with a `TeleportationArea`- and `TeleportationAnchor`-Component.
-    *Note:* In case of HeadGaze the ray will not be rendered, only the reticle will be shown.
-- Continuous Move: Moves the rig continuous as if the user would move in a video game. *This might cause motion sickness for some people!*
-- Continuous Turn: Turns the rig continuous in the direction the direction the joystick was moved. This can not be combined with Snap Turn and is usually paired with Continuous Move.
-- Snap Turn: Turns the rig in 45 degree (can be changed) steps in the direction the joystick was moved. This can not be combined with Continuous Turn and is usually paired with Teleportation.
-- No Movement: If nothing is enabled the rig won't move, but the whole rig itself can still be moved externally.
+- ~Teleportation: Casts a ray and teleports the rig to the target position of the ray. At the end of the ray is a visual indicator (reticle) that highlight teleportation targets. These targets are defined by the GameObjects with a `TeleportationArea`- and `TeleportationAnchor`-Component.
+    *Note:* In case of HeadGaze the ray will not be rendered, only the reticle will be shown.~
+- ~Continuous Move: Moves the rig continuous as if the user would move in a video game. *This might cause motion sickness for some people!*~
+- ~Continuous Turn: Turns the rig continuous in the direction the direction the joystick was moved. This can not be combined with Snap Turn and is usually paired with Continuous Move.~
+- ~Snap Turn: Turns the rig in 45 degree (can be changed) steps in the direction the joystick was moved. This can not be combined with Continuous Turn and is usually paired with Teleportation.~
+- ~No Movement: If nothing is enabled the rig won't move, but the whole rig itself can still be moved externally.~
 
-Per default the controls are split between hands in a way known from gamepads or most common VR games. For a detailed description on the controls please check the docs at `Workflow/MovementAndControls.md`.
+~Per default the controls are split between hands in a way known from gamepads or most common VR games. For a detailed description on the controls please check the docs at `Workflow/MovementAndControls.md`.~
 
-The application will be rendered directly to the VR headset via Unity's `XROrigin`. There is an additional (UI-)Camera for rendering anything that should be rendered as overlay, most commonly the HUD.
+~The application will be rendered directly to the VR headset via Unity's `XROrigin`. There is an additional (UI-)Camera for rendering anything that should be rendered as overlay, most commonly the HUD.~
 
-It is also possible to create and save a custom XR Rig as a prefab.
-After editing an XR Rig to you your likings the `Save as Custom XR Rig`-Button in the inspector can be pressed.
-This will save (and override) the Custom XR Rig making it instantiable via *ExPress XR/XR Rig/Custom*.
+~It is also possible to create and save a custom XR Rig as a prefab.~
+~After editing an XR Rig to you your likings the `Save as Custom XR Rig`-Button in the inspector can be pressed.~
+~This will save (and override) the Custom XR Rig making it instantiable via *ExPress XR/XR Rig/Custom*.~
 
-*Hint:* For further descriptions of the components have a look at the documentation of the properties in this document, the components from `ExPress XR` and [Unity XR](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.1/api/UnityEngine.XR.Interaction.Toolkit.html).
+~*Hint:* For further descriptions of the components have a look at the documentation of the properties in this document, the components from `ExPress XR` and [Unity XR](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.1/api/UnityEngine.XR.Interaction.Toolkit.html).~
 
 ## Members
 
