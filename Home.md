@@ -1,7 +1,7 @@
+# ExPresS XR Wiki
+
 Welcome to the ExPresS-XR wiki!
 
-## Tutorial Pages
-# ExPresS XR Wiki
 ## Tutorial Pages
   - [[Getting Started]]
     - [[Required Packages]]
@@ -29,7 +29,9 @@ Welcome to the ExPresS-XR wiki!
       - [[Button Quiz Question]]
   - [[ExPresS XR Rig]]
     - [[Auto Hand Model]]
-    - [[Hand Controller]]
+    - [[Controller Manager Base]]
+    - (Deprecated/Removed)[[Hand Controller]]
+    - [[Hand Controller Manager]]
     - [[Head Gaze Controller]]
     - [[Play Area Bounding Box]]
     - [[Player Head Controller]]
@@ -42,10 +44,12 @@ Welcome to the ExPresS-XR wiki!
     - [[Base Button]]
       - [[Multiple Choice Confirm Button]]
       - [[Quiz Button]]
+    - [[Collision Sound Emitter]]
     - [[Haptic Impulse Trigger]]
     - [[Highlightable Socket Interactor]]
+    - (Deprecated) [[Hover Scaler]]
     - [[Object Check Socket Interactor]]
-    - [[Offset Socket Interactor]]
+    - (Deprecated) [[Offset Interactable]]
     - [[Put Back Socket Interactor]]
     - [[Tag Check Socket Interactor]]
     - [[Teleportation Anchor]]
