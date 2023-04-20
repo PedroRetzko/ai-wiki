@@ -1,6 +1,6 @@
 # Highlightable Socket Interactor
 
-*class in ExPresSXR.Interaction / Extends UnityEngine.XR.Interaction.Toolkit.XRSocketInteractor*
+*class in ExPresSXR.Interaction / Extends UnityEngine.XR.Interaction.Toolkit.XRSocketInteractor*  
 *GameObject instantiable via ExPresS XR/Highlightable Socket Interactor*
 
 ## Description
