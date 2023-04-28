@@ -1,8 +1,13 @@
 # Creating an IK Presence
 
+Inverse Kinematics (IK) is a method to appoximate pose of the limbs and bones a humanoid or robot using only a few target transforms. This is is great for VR as it allows approximately represent the actual player's body in the VR from only their head and hands (and optional more trackers).
+
+## Workflow
+
 1. This Setup-Dialog describes the creation of an Inverse Kinematic (IK) representation of a person for the ExPResS XR-Rig. The creation is not automated and due to it's complexity rather long. ExPresS provides the necessary scripts and animations to make it as easy as possible. It also comes with a sample IK rig that with and without a model. The later is only contains the basic structure and must be configured to match a model.
 2. First a model of a person/humanoid is needed. It should be properly rigged such as the models from [Mixamo](https://www.mixamo.com/#/) or [Microsoft RocketBox](https://github.com/microsoft/Microsoft-Rocketbox). If you have an un-rigged model check out [AccuRig](https://actorcore.reallusion.com/auto-rig). It is desireable that the model does not consist of just a single mesh. Rather head, eyes, hair, ... should be separate as the camera will be placed near/inside the model. This may cause some artifacts which can be prevented in when having a separate model.  
-When having found a model import it. Make sure do so as a 'Humanoid' under the 'Rig'-Tab in the Inspektor and apply the changes.
+When having found a model import it.  
+**Attention**: Make sure do so as a 'Humanoid' under the 'Rig'-Tab in the Inspektor and apply the changes.
 3. Instance the model in your scene. Visualize the bones of your character using "Animation Rigging > Bone Render Setup".
 Next add an IK Rig by selecting "Animation Rigging > Rig Setup" or using the empty IK Rig from ExPresS XR.  
 The Rig will need three empty GameObjects as children. Create and name them accordingly: 'Head', 'Left Arm' and 'Right Arm'.  
@@ -18,3 +23,8 @@ Finally switch 'Type of Hand Model' to none in the XR Rig and your rig is ready 
 6. (Optional) Add the ability for the legs to bend according to the height of the vr headset (prevents clipping of the character into the floor). To do so add the 'IK Legs'-Component to the IK Presence GameObject. Make sure the Animator has a separate AnimationLayer for the lower body. It should have weight 1, the it's AvatarMask set to the 'Lower Body Avatar Mask' and the 'IK Pass'-option enabled.
 Finally adjust the feetOffset during runtime such that the legs are in an upright position whilst standing but also do not clip (too much) through the floor.
 7. (Optional) Feel free to add more constraints to the rig. You can also track additional input devices (like the HTC Vive Trackers) using the 'IKPositionTracker'-Component and setting it up similar to the 'IKBodyPresence'.
+
+
+## Limitations and FinalIK
+
+Be aware that this implementation is only minimal and focusses more on the workflow using IK. ExPresS XR's IK scripts should be a free option to [FinalIK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290). This plugin is genereally a better option as it is the 'gold standard' for IK in Unity. It provides more reaistic IK aswell as more configuration options but comes at a cost of about 90€. The workflow stays pretty much the same but only use FinalIK's 'VR IK'-Component instead of the 'IKBodyPresence'- and 'IKLegs'-Components. Also have a look at the 'VRIKCalibrator' to calibrate the presence's to the player's height.
