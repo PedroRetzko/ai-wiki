@@ -12,6 +12,11 @@ For the mirror to work with AOI Raycasts a `AreaOfInteresBouncer`-Component must
 
 *Make sure that the mirror's scale is set to 1 as this might cause weird behavior.*
 
+## Limitations
+
+Be aware that this mirror does add distortion which does not really matter if not used together with AreaOfInterestRay-Bounces. For such cases (or just accurate mirrors) the payed plugin [Mirrors and Reflections for VR](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/mirrors-and-reflections-for-vr-212493) is the way to go.
+
+
 ## Members
 
 ### Editor Properties
