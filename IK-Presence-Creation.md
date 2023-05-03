@@ -24,6 +24,12 @@ Finally switch 'Type of Hand Model' to none in the XR Rig and your rig is ready 
 Finally adjust the feetOffset during runtime such that the legs are in an upright position whilst standing but also do not clip (too much) through the floor.
 7. (Optional) Feel free to add more constraints to the rig. You can also track additional input devices (like the HTC Vive Trackers) using the 'IKPositionTracker'-Component and setting it up similar to the 'IKBodyPresence'.
 
+## Common Issues
+
+- The system uses Unity's 'Humanoid'-Bone-Structure so your Models must be imported as such. This makes the system flexible as animations can be mapped across all Humanoids. Sadly the mapping of the animations can be a bit weird in which case you will either need to create your own humanoid(!) anmiations which need to be created in external programs like Blender. Alternatively you can use a 'Generic' bone structure to use your own animations and edit them in Unity.
+- Be careful when renaming the Bones of your Humanoid as the Hand-Animations might not work then... Another possibiity your Animation Controller is missing or that your prefixes in the [[Single Hand Grip Animator]]s are set incorrectly, but you will be warned in that case.
+- The RocketBox Characters come with an Editor-only Import-Script. **This needs to be removed** as it changes prevents the model from being imported as Humanoid (will change back to Generic automatically).
+
 
 ## Limitations and FinalIK
 
