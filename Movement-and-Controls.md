@@ -5,21 +5,26 @@ The input mapping can be edited via the asset at: "Assets/Settings/Input Mapping
 
 ## Movement Preset
 
-The rig provides the following presets for movement:
+The rig provides the following presets for movement. Some of them and their concepts are explained further in the following sections:
 
-- None: No movement despite room scale (movement in the real world).
-- Teleport: Teleport with Snap Turn on both controllers.
+- Teleport: The most versatile option for movement. Teleport with Snap Turn on both controllers.
 - Joystick: Emulates gamepad movement: Rotate the with the right controller, move with the left.
-- JoystickInverse: Same as 'Joystick' but left and right controller are exchanged.
-- JoystickNoTurn: Both controllers can be used for movement. No turning.
-- GrabWorldMotion: The world can be grabbed and pulled with any single hand towards the player.
-- GrabWorldManipulation: Like 'GrabWorldMotion'. But grabbing with both hand lets users scale and rotate the world.
+- GrabMotion: The world can be grabbed and pulled with any single hand towards the player.
+- GrabManipulation: Like 'GrabWorldMotion'. But grabbing with both hand lets users scale and rotate the world.
+- Head Gaze: Focus the direction of the *head* and after a while an interaction or teleport will be triggered.
+- Eye Gaze: Focus the direction of the *eye* and after a while an interaction or teleport will be triggered.
+- None: No movement despite room scale (movement in the real world).
 - Custom: Can be used for creating custom movement if no other preset is applicable.
-
+- Custom(Saved): Loads a previously configured and configured rig. A rig can be saved via the rig's inspector. Only one rig can be saved this way.
 
 ## Controller
 
 Controls for interaction and movement using a headset **with** controllers.
+
+<p align="center">
+    <img src="https://github.com/eisclimber/ExPresS-XR/assets/49446532/ccbc727f-8b04-4465-883b-d61adaf76ca4" alt="Controllscheme of a VR Controller using Teleport" width="60%">
+</p>
+
 
 ### Interaction
 
@@ -73,3 +78,7 @@ Controls for interaction and movement using a headset **without** controllers or
 - Cancel Select Action: Move your head while the `HeadGazeReticle` is active or target a new interactor.
 
 In order for interactions to work the mouse must be registered in the window. **Be sure to click into the (Unity-Editor-)Window if interactions/teleportation are not being executed.**  
+
+## Eye Gaze
+
+Like Head Gaze but using the look direction of the eyes instead. **This feature could not be verified to work as we are lacking a compatible device.**
