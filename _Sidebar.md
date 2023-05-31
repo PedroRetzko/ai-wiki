@@ -1,7 +1,9 @@
 # ExPresS XR Wiki
 ## Tutorial Pages
   - [[Getting Started]]
+    - [[Software Installation]]
     - [[Required Packages]]
+    - [[Reserved Resources]]
   - [[Building and Distributing the Project]]
   - [[Converting Real World Objects to 3D-Models]]
   - [[Customize the Skybox]]
@@ -22,10 +24,8 @@
 
   - Experimentation
     - [[Data Gatherer]]
+      - [[CSV Utility]]
       - [[Data Gathering Binding]]
-    - [[Button Quiz]]
-      - [[Button Quiz Config]]
-      - [[Button Quiz Question]]
   - [[ExPresS XR Rig]]
     - [[Auto Hand Model]]
     - [[Controller Manager Base]]
@@ -33,7 +33,7 @@
     - [[Hand Controller Manager]]
     - [[Head Gaze Controller]]
     - [[Play Area Bounding Box]]
-    - [[Player Head Controller]]
+    - [[Player Head Collider]]
     - [[Single Hand Grip Animator]]
   - Eye Tracking
     - [[Area Of Interest]]
@@ -41,8 +41,13 @@
     - [[Area Of Interest Ray]]
   - Interaction
     - [[Base Button]]
+    - [[Button Quiz]]
+      - [[Button Quiz Config]]
+      - [[Button Quiz Question]]
       - [[Multiple Choice Confirm Button]]
       - [[Quiz Button]]
+      - [[Quiz Utility]]
+      - [[Setup Validator]]
     - [[Collision Sound Emitter]]
     - [[Haptic Impulse Trigger]]
     - [[Highlightable Socket Interactor]]
@@ -54,7 +59,10 @@
     - [[Teleportation Anchor]]
     - [[Teleportation Area]]
   - Inverse Kinematics
+    - [[Blend Indices 2D]]
     - [[IK Body Presence]]
+    - [[IK Eye Blinker]]
+    - [[IK Eye Directions]]
     - [[IK Legs]]
     - [[IK Position Tracker]]
     - [[IK Transform Mapping]]
