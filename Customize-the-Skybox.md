@@ -11,7 +11,7 @@ To be clear: That does not mean it is an perfectly accurate representation of th
 Alongside providing a background it can also provide lighting information for the whole scene.
 Often a special format is used, that requires special cameras: HDRi.
 A good place to find free to use HDRis (and Materials and Textures) is [Poly Haven](https://polyhaven.com/).
-"Ready to use"-skyboxes can be found at the Unity Asset store or at "Assets/Material/Skybox/" of the `ExPresS`-project files.
+"Ready to use"-skyboxes can be found at the Unity Asset store or at "Assets/ExPresSXR/Materials/Skyboxes/".
 
 ## Creating Your Own Skybox/HDRi
 
