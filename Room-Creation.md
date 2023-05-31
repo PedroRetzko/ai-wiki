@@ -3,6 +3,8 @@
 `ExPresS XR` has an in-editor tutorial for it's room creator and creating rooms using ProBuilder.
 The following description is from the "Room Creation Tutorial".
 
+You will find a YouTube-video at regarding this topic [here](https://www.youtube.com/watch?v=MdBKWcyNF4w&t=214s).
+
 ## How to Create a Room
 
 `ExPresS XR` comes with a Room Generator that is able to generate rectangular rooms of arbitrary size.
