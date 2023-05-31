@@ -4,7 +4,9 @@ Welcome to the ExPresS-XR wiki!
 
 ## Tutorial Pages
   - [[Getting Started]]
+    - [[Software Installation]]
     - [[Required Packages]]
+    - [[Reserved Resources]]
   - [[Building and Distributing the Project]]
   - [[Converting Real World Objects to 3D-Models]]
   - [[Customize the Skybox]]
@@ -20,13 +22,13 @@ Welcome to the ExPresS-XR wiki!
   - [[Setup Data Gathering Http Endpoint]]
   - [[Tipps And Best Practices]]
   - [[Using CSV with Excel]]
+
 ## Components
+
   - Experimentation
     - [[Data Gatherer]]
+      - [[CSV Utility]]
       - [[Data Gathering Binding]]
-    - [[Button Quiz]]
-      - [[Button Quiz Config]]
-      - [[Button Quiz Question]]
   - [[ExPresS XR Rig]]
     - [[Auto Hand Model]]
     - [[Controller Manager Base]]
@@ -34,7 +36,7 @@ Welcome to the ExPresS-XR wiki!
     - [[Hand Controller Manager]]
     - [[Head Gaze Controller]]
     - [[Play Area Bounding Box]]
-    - [[Player Head Controller]]
+    - [[Player Head Collider]]
     - [[Single Hand Grip Animator]]
   - Eye Tracking
     - [[Area Of Interest]]
@@ -42,8 +44,13 @@ Welcome to the ExPresS-XR wiki!
     - [[Area Of Interest Ray]]
   - Interaction
     - [[Base Button]]
+    - [[Button Quiz]]
+      - [[Button Quiz Config]]
+      - [[Button Quiz Question]]
       - [[Multiple Choice Confirm Button]]
       - [[Quiz Button]]
+      - [[Quiz Utility]]
+      - [[Setup Validator]]
     - [[Collision Sound Emitter]]
     - [[Haptic Impulse Trigger]]
     - [[Highlightable Socket Interactor]]
@@ -55,7 +62,10 @@ Welcome to the ExPresS-XR wiki!
     - [[Teleportation Anchor]]
     - [[Teleportation Area]]
   - Inverse Kinematics
+    - [[Blend Indices 2D]]
     - [[IK Body Presence]]
+    - [[IK Eye Blinker]]
+    - [[IK Eye Directions]]
     - [[IK Legs]]
     - [[IK Position Tracker]]
     - [[IK Transform Mapping]]
