@@ -41,7 +41,7 @@ With a skybox material created, it now must be set as skybox for the scene.
 
 ## Changing the Skybox of a Scene
 
-After obtaining or creating a skybox material it can be set by:
+After obtaining or creating a skybox material it can be set by *dragging it into the viewport* or by:
 
 1. Going to "Window > Rendering > Lighting > Settings".
 2. Selecting "Environment" at the top of the window.
