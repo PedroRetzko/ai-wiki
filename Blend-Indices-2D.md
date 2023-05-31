@@ -1,6 +1,6 @@
 # Blend Indices 2D
 
-*class in ExPresSXR.Experimentation.EyeTracking*  
+*class in ExPresSXR.Experimentation.EyeTracking.IKEyeDirections*  
 
 ## Description
 
