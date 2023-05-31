@@ -1,5 +1,5 @@
 # Button Quiz
-*class in ExPresSXR.Experimentation / Extends MonoBehavior*  
+*class in ExPresSXR.Interaction.ButtonQuiz / Extends MonoBehavior*  
 *Use SetupDialog at "ExPresS XR/Button Quiz Setup" to create*
 
 ## Description
@@ -23,10 +23,12 @@ The trigge for exporting should be the `ButtonQuiz.OnAnswerGiven`-Event, calling
 - `QuizConfig config`: The QuizSetupConfig that hold all question and general config to be exported.
 - `float quizUndergoing`: (readonly) Can be used to check if a quiz is currently undergoing.
 - `string latestChosenAnswersIdxs`: (readonly) *Please use the getter-functions to get CSV-save values.* The string representation of the idx (or many if multiple choice) of the latest chosen answer relative to the order in `config.questions`.
+- `int[] latestAnswersPermutation`: (readonly) *Please use the getter-functions to get CSV-save values.* The permutation of the answers on the buttons from the current/latest question.
 - `float latestAnswerPressTime`: (readonly) *Please use the getter-functions to get CSV-save values.* The duration in which an answer was given in milliseconds.
 - `string latestFeedbackText`: (readonly) *Please use the getter-functions to get CSV-save values.* Returns the text that was shown as latest feedback.
-- `GameObjects[] latestFeedbackObjects`: (readonly) *Please use the getter-functions to get CSV-save values.* Returns an Array of GameObjects that were shown as latest feedback.
+- `GameObjects[] latestFeedbackObjects`: (readonly) *Please use the getter-functions to get CSV-save values.* Returns an array of GameObjects that were shown as latest feedback.
 - `string latestFeedbackVideo`: (readonly) *Please use the getter-functions to get CSV-save values.* Returns the name of the latest video clip played as feedback.
+- `int _quizPlaythroughNumber = 0`: (readonly) *Please use the getter-functions to get CSV-save values.* Returns how often the quiz was played since the app was started.
 
 ### Editor Properties
 
@@ -48,13 +50,15 @@ The trigge for exporting should be the `ButtonQuiz.OnAnswerGiven`-Event, calling
 - `bool IsSetupValid(QuizSetupConfig config, AutoXRQuizButton[] buttons, AutoXRMcConfirmButton mcConfirmButton,
                             TMP_Text displayText, GameObject displayAnchor, VideoPlayer displayPlayer, Canvas afterQuizDialog)`: Can be used to check if the given parameters form a valid quiz. Will be called automatically when an quiz is started.
 - `float GetQuizUnixStartTime()`: Gets the UNIX-timestamp of the start of the quiz.
+- `int GetQuizPlaythroughNumber()`: Returns how often the quiz was played since the app was started.
 - `float GetCurrentQuizUnixTimeMillisecondsDuration()`: Gets the duration of how long the quiz is currently running in milliseconds. If it is not running `-1f` is returned.
 - `int GetCurrentQuestionIdx()`: Gets the index of the index of the current question specified in the config (e.g. `QuizQuestion.itemIdx`). Is only same as `GetCurrentQuestionNumber()` if questions are **not** shuffled.
 - `string GetCurrentQuestionCsvExportValue()`: Returns a CSV-formatted string of all export values from the current QuizQuestion with header: `QuizQuestion.QUESTION_CSV_HEADER_STRING`. The header will automatically be set as export path if the method was selected in the DataGatherer.
 - `int GetCurrentQuestionNumber()`: The number of of questions already shown. If the index of a question in the config (**not** shuffled) is needed use `GetCurrentQuestionIdx()`
 - `bool IsQuizActive()`: Additional function returning the value of `quizUndergoing`.
 - `float GetAnswerPressTime()`: The duration (in milliseconds) of how long it took to answer the previous question.
-- `string GetChosenAnswersString()`: The text of the latest chosen answer.
+- `float GetAnswersPermutation()`: The permutation of the answers on the buttons from the current/latest question.
+- `string GetChosenAnswersString()`: Returns a string representing the of the latest chosen answer.
 - `string GetDisplayedFeedbackText()`: The text of the latest shown feedback.
 - `string GetDisplayedFeedbackObjects()`: The GameObject of the latest shown feedback.
 - `string GetDisplayedFeedbackVideo()`: The name of the VideoClip of the latest shown feedback.
@@ -62,6 +66,7 @@ The trigge for exporting should be the `ButtonQuiz.OnAnswerGiven`-Event, calling
 - `string GetConfigCsvExportValues()`: Returns a CSV-formatted string of all export values from the current QuizConfig with header: `QuizSetupConfig.CONFIG_CSV_HEADER_STRING`. The header will automatically be set as export path if the method was selected in the DataGatherer.
 - `string GetAllQuestionsCsvExportValues()`: Returns a CSV-formatted string of all export values all QuizQuestions with header: `QuizQuestion.QUESTION_CSV_HEADER_STRING`. The header will automatically be set as export path if the method was selected in the DataGatherer.
 - `string GetFullQuizCsvValues()`: Use this to get all values. Exports all values from the quiz as well as `GetConfigCsvExportValues()`and `GetAllQuestionsCsvExportValues()` with header: `TutorialButtonQuiz.FULL_QUIZ_CSV_HEADER`. The header will automatically be set as export path if the method was selected in the DataGatherer.
+
 
 ### Events
 
