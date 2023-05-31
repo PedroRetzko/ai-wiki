@@ -25,6 +25,8 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
 
 ## Filling the ExhibitionDisplays
 
+You will find a YouTube-video regarding this topic [here](https://www.youtube.com/watch?v=-k2wBBZ9a1w).
+
 - Create two ExhibitionDisplays one for Objects and one for Images in the Hierarchy. This can be done via the GameObject-Menu "ExPresS XR/Exhibition/ExhibitionDisplay - Object" and ".../ExhibitionDisplay - Image".
 - Set the Object-Display's rotation to (0, 90, 0) and the Image-Display's to (0, 90, 0). Move them to (-2.2, 0, 0) and (2.65, 0, 0) respectively.
 
