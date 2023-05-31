@@ -24,6 +24,7 @@ Some important things to note:
 ### Public Properties
 
 - `string dataExportType`: Whether the data should be exported to disk, via http or both.
+- `char _columnSeparator = CsvUtility.DEFAULT_COLUMN_SEPARATOR`: Separater used for separating CSV columns.
 - `string localExportPath`: If exporting to disk the path where the file is stored. If the file does not end with one of the following file extensions `.txt`, `.log` or `.csv`, they `.csv` wil be added per default. The values will usually be stored in a subfolder of the AppData-Folder to ensure writing privilege. To open it hit Window-Key + R, then enter %APPDATA%.
 - `string httpExportPath`: The URI a HTTP-post is sent to (requires a server listening to POSTs on that URI).
 - `InputActionReference[] inputActionTrigger`: An Array of InputAction of **ActionType = Button** that trigger an export.
@@ -45,8 +46,9 @@ Some important things to note:
 ### Constants
 
 - `string DEFAULT_EXPORT_FILE_NAME = "Data/DataGathererValues.csv"`: Default relative path to the saved file.
-- `string DEFAULT_EXPORT_FILE_NAME = "Data/DataGathererValues.csv"`: Default relative path to the saved file.
-- `string DEFAULT_EXPORT_FILE_NAME = "Data/DataGathererValues.csv"`: Default relative path to the saved file.
+- `string UNIX_TIME_COLUMN_NAME = "unix_time"`: CSV column name for exporting unix time.
+- `string UNITY_TIME_COLUMN_NAME = "unity_time"`: CSV column name for exporting unity time.
+- `string DELTA_TIME_COLUMN_NAME = "delta_time"`: CSV column name for exporting delta time.
 
 
 ### Enums
