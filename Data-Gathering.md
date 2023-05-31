@@ -7,6 +7,8 @@ All values that are specified in the Data Gatherer will be stored in a CSV-selic
 
 The values are **separated by semicolosns(;)** because of the heavy use of commas in the `ToString()`-methods. It can be changed using the `Column Separator` property.
 
+You will find a YouTube-video at regarding this topic [here](https://www.youtube.com/watch?v=IHNjMLe5WTA).
+
 ## Exporting Options
 
 The Data Gatherer supports exports to the local filesystem and HTTP Posts.
