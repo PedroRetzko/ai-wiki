@@ -1,4 +1,4 @@
-# Player Head Controller
+# Player Head Collider
 
 *class in ExPresSXR.Rig / Extends MonoBehavior*
 
@@ -19,6 +19,7 @@ It can optionally push the rig back to prevent clipping inside objects (this may
 - `bool showCollisionVignetteEffect`: If enabled, will show the vignette effect of an `ScreenCollisionIndicator` when collisions occur.
 - `GameObject pushbackAnchor`: The Transform that is pushed back to prevent collisions and clipping into walls.
 - `float maxFadeDuration`: How long in seconds the vignette effect of the `ScreenCollisionIndicator` takes to reach it's maximum opacity.
+- `LayerMask _layerMask = 1;`: Physics Layers used to detect collisions. Default-Layer: 1 = Default.
 
 ### Events
 
