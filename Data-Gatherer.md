@@ -42,6 +42,13 @@ Some important things to note:
 - `void ValidateBindings()`: Validates all bindings and prints a warnings for all invalid DataGatheringBindings.
 - `public string GetLocalSavePath()`: Returns the absolute (full) path to the file where the CSV should be saved.
 
+### Constants
+
+- `string DEFAULT_EXPORT_FILE_NAME = "Data/DataGathererValues.csv"`: Default relative path to the saved file.
+- `string DEFAULT_EXPORT_FILE_NAME = "Data/DataGathererValues.csv"`: Default relative path to the saved file.
+- `string DEFAULT_EXPORT_FILE_NAME = "Data/DataGathererValues.csv"`: Default relative path to the saved file.
+
+
 ### Enums
 
-`DataExportType`: Used to specify how the CSV should be exported.
+- `DataExportType`: Used to specify how the CSV should be exported.
