@@ -1,8 +1,7 @@
 # Using CSV with Excel
 
-If you are trying to read a CSV file on a German Windows OS it will not be loaded correctly.
-
-This is because Excel decided to use ";" as separator for **Comma**-Separated-Values per default.
+If you are trying to read a normal CSV file on a German Windows OS it will not be loaded correctly.
+This is because Excel and the DataGatherer uses ";" as separator to prevent interferences with commas from the `ToString()`-Methods.
 
 How to load the CSV (in Excel after 2016):
 
