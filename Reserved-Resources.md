@@ -27,8 +27,18 @@ None used except Player again for the XR Rig (Except for the Main Camera which m
 
 ## XRI Interaction Layers
 
+Make sure to use the InteractionLayerSettings from "Assets/Settings/Resources/InteractionLayerSettings.asset" or adjust your own to contain the following values.
+
 0. *Default*  
 
     ...
 
 31. Teleport: As per reccommendation by XRI. Is used for Teleporting.
+
+## Input Actions Asset
+
+The Input Actions used are based on the ones from the XRITK with the following additions:
+
+- `XRI Head/Head Gaze Prevent Interaction` of type `Value(Vector3)` with a binding to `deviceAngularVelocity [XR HMD]`and and a `Press`-Interaction with Trigger Behavior `Press Only` and Press Point set to 0.3.
+- `XRI Head/Head Gaze Perform Interaction` of Type `Button` with Bindings to the `Forward`-Button on the Mouse and the `Enter`-Key of the Keyboard. The first one is generated during runtime to perform the Head Gaze Select Action. The second one is for debugging.
+- `XRI Head/Test` of Type `Button` with a Binding to the `T`-Key of the Keyboard. Is not used for anything but can be used for debugging.
