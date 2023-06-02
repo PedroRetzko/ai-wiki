@@ -37,7 +37,7 @@ Make sure to use the InteractionLayerSettings from "Assets/Settings/Resources/In
 
 ## Input Actions Asset
 
-The Input Actions used are based on the ones from the XRITK with the following additions:
+The Input Action at `Assets/Settings/Input Mappings/ExPresS XR Default Input Actions.inputactions` is used and is based on the one from the XRITK with the following additions:
 
 - `XRI Head/Head Gaze Prevent Interaction` of type `Value(Vector3)` with a binding to `deviceAngularVelocity [XR HMD]`and and a `Press`-Interaction with Trigger Behavior `Press Only` and Press Point set to 0.3.
 - `XRI Head/Head Gaze Perform Interaction` of Type `Button` with Bindings to the `Forward`-Button on the Mouse and the `Enter`-Key of the Keyboard. The first one is generated during runtime to perform the Head Gaze Select Action. The second one is for debugging.
