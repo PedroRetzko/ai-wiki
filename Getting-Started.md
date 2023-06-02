@@ -46,6 +46,7 @@ Depending on your project aim you might want to check out:
 
 - If you do not know where to start, try out the "Initial Setup"-Dialog in the Unity Editor at `ExPresS XR/Initial Setup` to create your own custom XR Rig and launch a custom scene for you to try out `ExPress XR`'s features.
 - The ready to play Sample Scenes located at `/Assets/ExPressXR/Scenes/...` of your project.
+- Make sure to have a look at [[Reserved Resources]] if you are planning on expaning the features of this project.
 - Check out the [[Tipps And Best Practices]].
 - Check out the [[Setup Dialogs]] to get you a head start with your project.
 - More Workflow Tutorials like for [[Converting Real World Objects to 3D-Models]] and [how to import them](https://github.com/eisclimber/ExPresS-XR/wiki/Importing-3D-Models-to-Unity).
