@@ -35,7 +35,7 @@ Most GameObjects and Components of `ExPresS XR` can be created/added as normal v
 Some additional features and tutorials are provided via the "ExPresS XR"-menu, including [[Setup Dialogs]] for a new project and the `TutorialButtonQuiz`.
 
 The template project comes with a few empty folders in the "/Asset/"-folder for structuring your files and the other files nicely tucked away.
-All files of `ExPresS XR` are contained in "/Asset/ExPressXR/"-folder. In which you find a similar structure as in "/Asset/" itself. Order is key:D  
+All files of `ExPresS XR` are contained in "/Asset/ExPressXR/"-folder. In which you find a similar structure as in "/Asset/" itself (Order is key:D).  
 
 **Do not change or move files inside the "/Asset/ExPressXR/"-folder!**  
 You can use or copy stuff like materials or models from "/Asset/ExPressXR/" to "/Asset/" as you desire.
