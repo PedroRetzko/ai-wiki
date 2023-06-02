@@ -1,9 +1,10 @@
 # Getting Started
 
 This document should be the first document to read when creating a new project using `ExPresS XR`.  
+
 Here you will find:
 
-- A list required software and (how to install it)(https://github.com/eisclimber/ExPresS-XR/wiki/Software-Installation)
+- A list required software and [how to install it](https://github.com/eisclimber/ExPresS-XR/wiki/Software-Installation)
 - An introduction on how to setup your project
 - An explanation of the project's structure
 - A guide for the next steps after the setup
@@ -11,7 +12,7 @@ Here you will find:
 
 ## Project Setup
 
-First the project files need to be downloaded and added to Unity. As the `ExPresS XR`-Repository is configured as a template, new repositories can easily be created:
+The project files need to be downloaded and added to Unity. As the `ExPresS XR`-Repository is configured as a template, new repositories can easily be created:
 
 1. Log in at the [Github Website](https://github.com/) and locate the [`ExPresS XR`-Repository](https://github.com/eisclimber/ExPresS-XR).
 
@@ -49,7 +50,3 @@ Depending on your project aim you might want to check out:
 - Check out the [[Setup Dialogs]] to get you a head start with your project.
 - More Workflow Tutorials like for [[Converting Real World Objects to 3D-Models]] and [how to import them](https://github.com/eisclimber/ExPresS-XR/wiki/Importing-3D-Models-to-Unity).
 - The `ExPresS XR Rig` and the `Tutorial Button Quiz` Game Object and their documentation.  
-
-
-
-**This entry is scheduled for cleanup:-)**
