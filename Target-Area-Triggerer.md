@@ -5,7 +5,7 @@
 
 ## Description
 
-Triggers [[TargetArea]]s that are set as target and tracks the progress of triggering all targets.  
+Triggers [[Target Area]]s that are set as target and tracks the progress of triggering all targets.  
 Should be attached to the GameObject holding the Collider that is used as a trigger.
 
 ## Members
