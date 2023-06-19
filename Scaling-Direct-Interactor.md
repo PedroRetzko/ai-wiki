@@ -19,11 +19,6 @@ Allows direct interactions with XRInteractables whilst also allowing them to be 
 
 ### Public Methods
 
-- `bool CanSetHighlighterScaleWithCollider()`: Can be checked if the SocketInteractor has a `SphereCollider`- or `BoxCollider`-Component, thus `useColliderSizeAsScale` can be set to true.
-- `void SetHighlighterVisible(bool visible)`: Used to show or hide the `highlighterObject`. Can be overwritten to modify the behavior of when the highlighter is allowed to be shown.
-
-### Public Methods
-
 - `void ProcessInteractor()`: Used internally. Processes interactables like a DirectInteractor but also performs scaling on valid Interactables.
 - `TryGetSelectedScaleInteractableWrapper(out ScalableGrabInteractable _scaleInteractable)`: Tries to get the selected ScalableGrabInteractable by this Interactor.
 
