@@ -1,6 +1,6 @@
 # Tag Check Socket Interactor
 
-*class in ExPresSXR.Interaction / Extends class in ExPresSXR.Interaction.HighlightableSocketInteractor*
+*class in ExPresSXR.Interaction / Extends class in ExPresSXR.Interaction.HighlightableSocketInteractor*  
 *GameObject instantiable via ExPresS XR/Tag Check Socket Interactor*
 
 ## Description
