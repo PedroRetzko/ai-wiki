@@ -9,7 +9,7 @@ Rumbles the given controllers when the RidigBody of their model collides with th
 
 ## Members
 
-### ProtectedProperties
+### Protected Properties
 
 - `RumbleDescription rumble`: Describes the rumble that is triggered when colliding.
 - `XRBaseController leftXrController`: The left XR Controller to receive a rumble.
