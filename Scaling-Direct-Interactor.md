@@ -5,7 +5,7 @@
 
 ## Description
 
-Allows direct interaction with XRInteractables whilst also allowing them to be scaled, if they were configured as a [[Scalable Grab Interactable]].
+Allows direct interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [[Scalable Grab Interactable]].
 
 
 ## Members
