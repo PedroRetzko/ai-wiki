@@ -1,6 +1,6 @@
 # Scalable Grab Interactable
 
-*class in ExPresSXR.Rig / Extends ExPresSXR.Rig.XRGrabInteractable*  
+*class in ExPresSXR.Interaction / Extends ExPresSXR.Rig.XRGrabInteractable*  
 *Component added via Component Menu*
 
 ## Description
