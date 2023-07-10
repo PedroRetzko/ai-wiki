@@ -6,7 +6,10 @@ In order distribute the project as standalone application outside Unity (.exe fo
 
 ## General Export
 
-This can be done via *File > Build Settings...*. The target platform can be chosen "PC, Mac & Linux Standalone" or "Android" (for Oculus).
+Before building a project with multiple scenes (e.g. a main menu and a exhibition/experiment scene) the lighting will be darker as in the editor. This is because the lighting of the skybox must be "baked" in the scene. Head to "Window > Rendering > Lighting" and select the "Baked Lightmap" Tab. Press the "Generate Lightmaps" Button at the bottom and wait for it's completion. Repeat this step for all the scenes that need to be exported.
+While the scenes are open head to the "Build Settings" (via *File > Build Settings...* or the shortcut Crtl + Shift + B) and add the scenes to the scenes to build. Make sure that the scene that should open on start has the index 0.  
+
+When all your scenes are added and their liktmaps are baked, you are ready to build. This can be done via *File > Build Settings...*. The target platform can be chosen "PC, Mac & Linux Standalone" or "Android" (for Oculus).
 
 The current target built platform is marked with a Unity-Symbol and can be changed by selecting another platform, then hitting "Switch Platform" on the bottom right.
 
