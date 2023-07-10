@@ -23,7 +23,7 @@ After that the project can be built to an application. It is recommended to save
 With the built application you can distribute it using GitHub's Realeases as described [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
 
 
-## Smartphone/Oculus Export
+## Android/Quest Export
 
 To test the application on a smartphone, the Developer Mode must be activated:
 
@@ -32,32 +32,32 @@ To test the application on a smartphone, the Developer Mode must be activated:
     Navigating to "Settings > System & Update > Developer Options" and enabled "USB-Debugging" and "Keep active".  
     *Be sure to disable these after finishing the debugging session!*  
 
-- Oculus: Can be enabled via the Oculus Smartphone App. Developing Apps also requires to [create an organization and verify your account]https://developer.oculus.com/documentation/native/android/mobile-device-setup/#joining-or-creating-an-organization).
+- Meta: Can be enabled via the Meta Quest Smartphone App. Developing Apps also requires to [create an organization and verify your account](https://developer.oculus.com/documentation/native/android/mobile-device-setup/#joining-or-creating-an-organization).
 
 - iOS: Go to *Settings > Privacy & Security > Developer Mode* and enable the Developer Mode toggle. After that a message will pop up that this action requires a restart. Do so and after the restart Developer Mode is activated. To turn it off just toggle back the Developer Mode toggle.
 
 With the Developer Mode activated connect your device to the PC via USB and allow data transmission.
-Now your device should show up as possible "Run Device" in the Build-Menu (via *File > Build Settings...*), having iOS or Android (also for Oculus) as platform selected. 
+Now your device should show up as possible "Run Device" in the Build-Menu (via *File > Build Settings...*), having iOS or Android (also for the Quest) as platform selected. 
 Then proceed as normal with the export to build your .apk/.ips.
 
-### Oculus Distribution
+### Meta Quest Distribution
 
-There are five options for running an app on an Oculus Quest (2):
-- The "regular" Oculus-Store inside the Headset
-- [AppLab](https://sidequestvr.com/apps/applab/0/rating), a hidden "sub-store" in the Oculus-Store. Apps in this are only accessible by searching for their exact name or special links.
+There are five options for running an app on an Meta Quest (2):
+- The "regular" Meta Quest-Store inside the Headset
+- [AppLab](https://sidequestvr.com/apps/applab/0/rating), a hidden "sub-store" in the Meta Quest-Store. Apps in this are only accessible by searching for their exact name or special links.
 - Sideloading by publishing on [SideQuest](https://sidequestvr.com/)
 - Run and Build the App through Unity with an USB-connection to the headset
-- Sideloading using the [Oculus Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/?locale=de_DE)
+- Sideloading using the [Meta Quest Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/
 
 
 The first three options have special requirements like [signing](https://developer.oculus.com/resources/publish-mobile-app-signing/) the app (same as Android) as well as providing a special [manifest-file](https://developer.oculus.com/resources/publish-mobile-manifest/).  
 
-The easiest way next to running it is using the Oculus Developer Hub:
+The easiest way next to running it is using the Meta Quest Developer Hub:
 
-- Put your headset in [Developer Mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/?locale=de_DE)
-- Download and install the [Oculus Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/?locale=de_DE) and the Oculus ADB](https://developer.oculus.com/documentation/native/android/mobile-device-setup/).
-- Connect the Oculus to the PC via USB and allow a connection and file access inside VR
-- Select your HMD from in the "Device Manager"-Tab of your Oculus Developer Hub
+- Put your headset in [Developer Mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/)
+- Download and install the [Meta Quest Developer Hub](https://developer.oculus.com/downloads/package/oculus-developer-hub-win/) and the [Android Debug Bridge(ADB)](https://developer.oculus.com/documentation/native/android/mobile-device-setup/).
+- Connect the Quest to the PC via USB and allow a connection and file access inside VR
+- Select your HMD from in the "Device Manager"-Tab of your Meta Quest Developer Hub
 - Click the "Upload"-Button at the top-left and select your .apk
 - Once the upload was completed the USB-cable can be unplugged. The app will be accessible in the HMDs App-Library under the category "Unknown Sources"
 
@@ -95,10 +95,10 @@ Another reason might be that the target device is a smartphone and it is not rea
 
 If the smartphones you are planning to run the applications is old the export might not succeed as the Android version is too old. In this case go in Unity to *Edit > Project Settings > Player > Android Settings (Android Symbol)* and scroll down to *Minimum API Level* and set it accordingly. To find API level for your phone go *Settings > About this Phone > Android Version* and find the API level matching your phone's version in Unity.
 
-## Oculus Build Errors
+## Android/Quest Build Errors
 
-- If the app will not build for Oculus be sure to check if the XR-Plugin-Management was setup correctly to "Oculus" as described in [[General Export]].
+- If the app will not build for Quest be sure to check if the XR-Plugin-Management was setup correctly to "Oculus" as described in [[General Export]].
 Crashes during compiling usually stem from having changed the XR-Plugin-Management in the "Android"-Tab from "OpenXR" to "Oculus" instead of using the "PC"-Tab.
 - When the build completes but the app crashes immediately, XR-Plugin-Management in the "Windows"-Tab is still set to "OpenXR" instead of "Oculus".
-- If the app can be built and can be started but only within a window in the Quest, be sure that in the "Project Settings" under "XR Plug-in Management > OpenXR" the option "Oculus Quest Support" is enabled and all error have been fixed. (If there is a red circle next to it, double-click it and hit "Fix")
+- If the app can be built and can be started but only within a window in the Quest, be sure that in the "Project Settings" under "XR Plug-in Management > OpenXR" the option "Meta Quest Support" is enabled and all error have been fixed. (If there is a red circle next to it, double-click it and hit "Fix")
 - If the app builds but only runs very laggy it might be because of VSync being enabled. This issue seems to be occur in Unity 2021+ builds. Turning VSync off should fix it.
