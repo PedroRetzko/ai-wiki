@@ -98,4 +98,4 @@
     - [[World Space Canvas (Always On Top)]]
     - [[World Space Canvas (Not Interactable)]]
     - [[World Space Keyboard]]
-[[Deprecated/(Old)ExPresS-XR-Rig]]
+[(Old)ExPresS XR Rig](Deprecated/(Old)-ExPresS-XR-Rig.md)
