@@ -18,4 +18,4 @@ A Grab Interactable that will highlight interactions by chaning its material whe
 ### Protected Methods
 
 - `void ChangeToHoverMaterial(HoverEnterEventArgs args)`: Changes the material to the hovered material.
-- `void ChangeToOriginalMaterial(HoverEnterEventArgs args)`: Changes the material to the originalmaterial.
+- `void ChangeToOriginalMaterial(HoverEnterEventArgs args)`: Changes the material to the original material.
