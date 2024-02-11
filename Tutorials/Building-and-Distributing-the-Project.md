@@ -1,29 +1,66 @@
 # Building the Project
 
-**Please note: This section is a bit scuffed and will be reworked soon**
+Building is the process of creating executeable files so that the game can be played without the Unity Editor.
+In essence this process will create the *.exe*- and *.apk*-files of your app. These can then be distributed way more easy as the whole unity project.
 
-In order distribute the project as standalone application outside Unity (.exe for PC and .apk/.ips for smartphone) must be built.
+## Preparation
 
-## General Export
+<center><i>"Everything is fine until you hit build and hell breaks loose"</i></center>
 
-Before building a project with multiple scenes (e.g. a main menu and a exhibition/experiment scene) the lighting will be darker as in the editor. This is because the lighting of the skybox must be "baked" in the scene. Head to "Window > Rendering > Lighting" and select the "Baked Lightmap" Tab. Press the "Generate Lightmaps" Button at the bottom and wait for it's completion. Repeat this step for all the scenes that need to be exported.
-While the scenes are open head to the "Build Settings" (via *File > Build Settings...* or the shortcut Crtl + Shift + B) and add the scenes to the scenes to build. Make sure that the scene that should open on start has the index 0.  
+Don't worry, it isn't that bad! But there are some things you need to be aware of, that may prevent your app from being built or cause other errors. This can be frustrating, especially when everything worked in the editor. 
 
-When all your scenes are added and their liktmaps are baked, you are ready to build. This can be done via *File > Build Settings...*. The target platform can be chosen "PC, Mac & Linux Standalone" or "Android" (for Oculus).
+### Add scenes
 
-The current target built platform is marked with a Unity-Symbol and can be changed by selecting another platform, then hitting "Switch Platform" on the bottom right.
+This first thing you want to check if all scenes have been added to the "Build Settings" (via *File > Build Settings...* or the shortcut Crtl + Shift + B). 
+In this dialog you will fid a list of scenes and an their index next to them. You might be familiar with them if you have implemented a main menu.  
+Only these scenes will be added in you final build, so add every scene you need. This can be done by opening the scene in the editor and pressing "Add Open Scenes" in the "Build Settings. This will add the scene to the build and assing a scene index, which can be used to switch to that scene.  
+Keep in mind that the scene with index 0 will be the one that is loaded on startup.
 
-At the top the scenes that should be exported can be added via the "Add Open Scenes"-Button.
+### Check your scripts 
 
-For Smartphones and Oculus there are a few extra steps, described in [Smartphone/Oculus Export](#Smartphone/Oculus-Export) or a [more general Tutorial](https://www.youtube.com/watch?v=pNYY1JsS7tY&ab_channel=JustinPBarnett).
+Make sure that you are not using any editor-only scripts or functionality in your app. This includes all script in any (sub-)folder named "Editor" but also any script using such scripts. Make sure to remove or exlude any usage of the classes/functions. It is however not neccessary to remove any `using`-statements to such classes.
+
+To exclude you can exclude certain functionality and make it only available in the editor by surrounding it with the follwoing notation:
+
+```C#
+    public void MyFunction()
+    {
+#if UNITY_EDITOR
+    // Your editor-only code here
+# endif
+    }
+```
+
+### Bake the Lighting
+
+Before building a project with multiple scenes (e.g. a main menu and a exhibition/experiment scene) the lighting will be darker as in the editor. This is because the lighting of the skybox must be "baked" in the scene. Head to "Window > Rendering > Lighting" and select the "Baked Lightmap" Tab. Press the "Generate Lightmaps" Button at the bottom and wait for it's completion. Repeat this step for all the scenes that need to be exported.  
+
+## Export
+
+After completing all steps above, you are ready to build. This can be done via *File > Build Settings...*. 
+
+Here you need to specify the platform you want to target, either "PC, Mac & Linux Standalone" or "Android" (for Quest). If the later is not available make sure to that you installed the Android Support when installing Unity. It can be installed now by going to the "Unity Hub", selecting the "Add Modules" by finding "Gear"-Icon of your Unity version in the section "Installs". Select "Android Build Support" and all submodules and install them. Then restart your Unity Editor.  
+
+back in the editor, the current build platform is marked with a Unity-Symbol. It can be changed by selecting another platform, then hitting "Switch Platform" on the bottom right.
 
 Go to "Edit > Project Settings..." and select either "Oculus" or "OpenXR"(for almost everything else) in the "PC"-Tab from the "XR Plug-ing Management"-Section depending on your VR-Headset.
 
-**Important**: Due to an issue with URP and Android VSync is disabled (caused the app to run with <1fps). You should only turn it back on for PC builds if desired.
 
-After that the project can be built to an application. It is recommended to save the application in the `/bin/`-folder at the root of the project files. 
 
-With the built application you can distribute it using GitHub's Realeases as described [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 ## Android/Quest Export
@@ -77,11 +114,6 @@ It can be created via Unity's [Keystore Manager](https://docs.unity3d.com/2020.2
 While applications for Android can be distributed without the Play Store by just downloading the .apk, iOS does not provide a comfortable way to do so. Releasing the app via the App Store or Play Store is an safer and more comfortable option. It requires a payed developer account (Play Store: ~20€ once; App Store: ~99€ per year). In the store the apps must undergo a security check which can take up to a week and might be rejected. After being accepted the apps will be publicly available.
 
 
-## Web Export
-
-[**Possible Future Feature. Not Implemented!**]It is possible to host the application on an own web server using the [WebVR Standard](https://blog.mozilla.org/press-de/2018/02/19/virtual-reality-fuers-web-entwickeln-mit-unity3d/) in [Unity](https://www.maibornwolff.de/blog/webxr-und-unity-mixed-reality-im-browser-teil-2) possibly streamlining it's distribution on different stores.
-Depending on the development of the OpenXR and WebVr an integration via `ExPresS XR` might be possible.
-Running an application via WebXR does require low poly asses as WebGL is not as powerful of a renderer.
 
 ## Build Error Handling
 
@@ -94,7 +126,7 @@ This can easily prevented by adding a notation that the code should be excluded 
 #endif
 ```
 
-Another reason might be that the target device is a smartphone and it is not reachable because the developer mode is not enabled or data transfer between the pc and smartphone was not permitted on the smartphone.
+Another reason might be that your are trying the target device is a smartphone and it is not reachable because the developer mode is not enabled or data transfer between the pc and smartphone was not permitted on the smartphone.
 
 If the smartphones you are planning to run the applications is old the export might not succeed as the Android version is too old. In this case go in Unity to *Edit > Project Settings > Player > Android Settings (Android Symbol)* and scroll down to *Minimum API Level* and set it accordingly. To find API level for your phone go *Settings > About this Phone > Android Version* and find the API level matching your phone's version in Unity.
 
