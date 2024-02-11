@@ -1,6 +1,6 @@
 # Put Back Socket Interactor
 
-*class in ExPresSXR.Interaction / Extends class in ExPresSXR.Interaction.HighlightableSocketInteractor*
+*class in ExPresSXR.Interaction / Extends class in ExPresSXR.Interaction.HighlightableSocketInteractor*  
 *GameObject instantiable via ExPresS XR/Put Back Socket Interactor*
 
 ## Description

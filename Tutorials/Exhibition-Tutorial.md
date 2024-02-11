@@ -14,7 +14,7 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
 
 ## Room Creation
 
-- Open the Room Creator via the menu option "ExPresS XR > Rooms... > Room Creator". Create a room with the extents (2.5, 1.5, 2) and Material Preset "Exhibition". This will create an exhibition room with dimensions 5m x 3m x 4m (width x height x depth). These dimensions are the default so it can optionally be created via "ExPresS XR > Rooms... > Create Default Exhibition Room".
+- Open the Room Creator via the menu option "ExPresS XR > Rooms... > Room Creator". Create a room with size (5, 3, 4) and Material Preset "Exhibition". This will create an exhibition room with dimensions 5m x 3m x 4m (width x height x depth). These dimensions create the same room as calling "ExPresS XR > Rooms... > Create Default Exhibition Room".
 - Add the window at "Assets/ExPresS XR/Tutorial Assets/Room/Window Big Plain.prefab" and set it's position to (0, 1.2, 1.95) intersecting the wall.
 - Open the ProBuilder Window if not already open via the menu option "Tools > ProBuilder > ProBuilder Window". If it is open for symbols should be present in the top-center of the "Scene"-View window as well as another dock-able "ProBuilder"-Window containing operations.
 - Select the ProBuilder's **Edge**Selection-Mode (triangle top-center of the "Scene"-View window).
@@ -28,7 +28,7 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
 You will find a YouTube-video regarding this topic [here](https://www.youtube.com/watch?v=-k2wBBZ9a1w).
 
 - Create two ExhibitionDisplays one for Objects and one for Images in the Hierarchy. This can be done via the GameObject-Menu "ExPresS XR/Exhibition/ExhibitionDisplay - Object" and ".../ExhibitionDisplay - Image".
-- Set the Object-Display's rotation to (0, 90, 0) and the Image-Display's to (0, 90, 0). Move them to (-2.2, 0, 0) and (2.65, 0, 0) respectively.
+- Set the Object-Display's rotation to (0, 90, 0) and the Image-Display's to (0, 90, 0). Move them to (-2.2, 0, 0) and (2.5, 0, 0) respectively.
 
 ### Filling the ExhibitionDisplay-Object
 

@@ -1,11 +1,11 @@
 # Target Area
 
-*class in ExPresSXR.Interaction / Extends UnityEngine.MonoBehaviour*  
+*class in ExPresSXR.Minigames.SwordCleaning / Extends UnityEngine.MonoBehaviour*  
 *Component added via Component Menu*
 
 ## Description
 
-An area that need to registers [[Components/TargetAreaTrigger]]s.
+Triggers TargetArea that are set as target and tracks the progress of triggering all targets.
 
 ## Members
 
@@ -18,7 +18,11 @@ An area that need to registers [[Components/TargetAreaTrigger]]s.
 
 - `bool completed`: If the number of actions were performed and the target is completed, not registering any more actions.
 
+### Public Methods
+
+- `void QueueAction()`: Adds another action to be performed and handle completion.
+
 ## Events
 
-- `OnActionPerformed: If an action was performed (whilst the target has not been completed).
+- `OnActionPerformed`: If an action was performed (whilst the target has not been completed).
 - `OnCompleted`: If an action completes the target.

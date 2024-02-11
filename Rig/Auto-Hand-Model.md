@@ -1,6 +1,6 @@
 # Auto Hand Model
 
-*class in ExPresSXR.Rig / Extends MonoBehavior*
+*class in ExPresSXR.Rig / Extends MonoBehavior*  
 *Component added via Component Menu*
 
 ## Description
@@ -17,8 +17,10 @@ There are in total four versions, two for for the for each hand, one having coll
 - `List<GameObject> controllerModels`: A list of models from which the correct model for the used controller when is chosen `handModelMode` is set to `Controller` or `Both`. If no model was found for the controller a generic model will be shown.
 - `GameObject handModel`: The model that is displayed and animated when `handModelMode` is set to `Hand` or `Both`.
 - `GameObject customModel`: A custom model that is shown when `handModelMode` is set to `Custom`.
-- `Transform currentAttach`: (readonly) The `Transform` that is used as attach point for `XRGrabInteractables` will be attached to.
-- `collisionsEnabled`: Can be used to enable or disable collisions on the hand model.
+- `Transform currentAttach`: *(Readonly)* The `Transform` that is used as attach point for `XRGrabInteractables` will be attached to.
+- `bool modelCollisionsEnabled`: Completely disables collisions with the hand/controller models during runtime. Overwrites the functionality of `_collisionsEnabled`.
+- `bool collisionsCurrentlyEnabled`: Temporary en-/disables collisions if `_modelCollisionsEnabled` is true. Will be controlled by the HandController.  
+To disable collisions completely use `_modelCollisionsEnabled` instead.
 
 ## Enum
 

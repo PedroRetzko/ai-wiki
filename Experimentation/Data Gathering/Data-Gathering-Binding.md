@@ -10,6 +10,11 @@ Using reflections these values will automatically be read when data is required 
 
 ## Members
 
+### Constructors
+
+- `DataGatheringBinding()`: Default Constructor. Sets the defaults, i.e. an empty binding.
+- `DataGatheringBinding(Component targetComponent, string valueName)`: Creates a DataGatheringBinding that is already bound to the member specified by the component and name. The later must be a pretty name (i.e. as displayed in the menu, including the annotation for methods). If the name is invalid, it will be bound only to the GameObject but no value will be selected.
+
 ### Static Methods
 
 - `bool IsTypeExportable(Type type)`: Returns true when the type is exportable (primitives Type, Vector2, Vector3, Quaternion).
@@ -28,11 +33,14 @@ Using reflections these values will automatically be read when data is required 
 ### Public Properties
 
 - `string exportColumnName`: The header value for the column storing values of this binding.
+- `char headerSeparator`: Separator used for the header, will be controlled by the DataGatherer controlling this binding. Default: `CsvUtility.DEFAULT_COLUMN_SEPARATOR`
 
 ### Public Methods
 
-- `void SetClassDefaults()`: Resets the values of the binding (for internal purposes).
 - `bool ValidateBinding()`: Checks if the current binding is valid, meaning the class, component and MemberInfo are valid.
-- `bool IsComponentMatch(Component component, string requiredFullName)`: Checks if the component a component matches a fullName.
+- `void UpdateMemberList()`: Updates the list of available members shown in the dropdown for the binding in the inspector.
 - `string GetBindingValue()`: Returns the value specified by the binding, creating and invoking the MemberInfo.
 - `string GetBindingDescription()`: Returns a description of the binding, listing all important values.
+- `string GetBoundObjectDescription()`: Returns a description of the bound object.
+- `void SetClassDefaults()`: Resets the values of the binding (for internal purposes).
+- `bool IsBoundToMultiColumnValue()`: Checks whether the current binding is bound to a multi-column member.

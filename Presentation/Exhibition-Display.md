@@ -1,6 +1,6 @@
 # Exhibition Display
 
-*class in ExPresSXR.Presentation / Extends MonoBehavior*
+*class in ExPresSXR.Presentation / Extends MonoBehavior*  
 *GameObject instantiable via ExPresS XR/Presentation/Exhibition Display - ...*
 
 ## Description

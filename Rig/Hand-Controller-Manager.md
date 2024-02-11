@@ -13,7 +13,7 @@ This results in the following ranking (higher number = lowest priority):
 2. Smooth Turn
 3. Teleportation & Snap Turn
 
-Grab Movement is also supported but does not clash with the controls.
+Grab Movement is also supported but does not conflict with other controls.
 
 
 *Note:* This replaces and enhances the functionality of the obsolete [[Hand Controller]].
@@ -23,23 +23,26 @@ Grab Movement is also supported but does not clash with the controls.
 
 ### Public Properties
 
-- `bool teleportationEnabled`: Wether or not teleportation is enabled.
-- `bool teleportCancelEnabled`: Wether or not teleportation can be canceled with the configured InputAction (usually the Grab-Input).
-- `bool teleportationEnabled`: Wether or not the forwards direction after teleporting can be choosen when rotating the joystick. The TeleportationsAreas must have `matchDirectionalInput` enabled for it to work.
-- `bool smoothMoveEnabled`: Wether or not smooth movement (with the joystick) is enabled. Overrides SmoothTurn and Teleportation.
-- `bool smoothTurnEnabled`: Wether or not smooth turn (with the joystick) is enabled. Overrides Teleportation.
-- `bool snapTurnEnabled`: Wether or not snap turn (with the joystick) is enabled. The turn amount can be configured in the SnapTurn-Provider of the LocomotionSystem (default is 45 degrees). 
-- `bool grabMoveEnabled`: Wether or not (single hand) grab movement for this hand. 
-- `bool directInteractionEnabled`: Wether or not direct interaction (i.e. grabbing) is enabled.
-- `bool pokeInteractionEnabled`: Wether or not poke interaction is enabled.
-- `bool rayInteractionEnabled`: Wether or not ray interaction is enabled.
-- `bool rayAnchorControlEnabled`: Wether or not ray achor control (i.e. using the joystick to rotate/move the grabbed objects) is enabled.
-- `bool uiRayInteractionEnabled`: Wether or not the ray can also interact with UI.
-- `bool uiPokeInteractionEnabled`: Wether or not poking can be used with UI.
-- `bool showPokeReticle`: Wether or not the poke reticle (all Renderer-Components in the children of the PokeInteractor) is shown.
+- `bool teleportationEnabled`: Whether or not teleportation is enabled.
+- `bool teleportCancelEnabled`: Whether or not teleportation can be canceled with the configured InputAction (usually the Grab-Input).
+- `bool teleportationEnabled`: Whether or not the forwards direction after teleporting can be chosen when rotating the joystick. The TeleportationAreas must have `matchDirectionalInput` enabled for it to work.
+- `bool smoothMoveEnabled`: Whether or not smooth movement (with the joystick) is enabled. Overrides SmoothTurn and Teleportation.
+- `bool smoothTurnEnabled`: Whether or not smooth turn (with the joystick) is enabled. Overrides Teleportation.
+- `bool snapTurnEnabled`: Whether or not snap turn (with the joystick) is enabled. The turn amount in degrees can be configured in the SnapTurn-Provider of the LocomotionSystem.
+- `bool grabMoveEnabled`: Whether or not (single hand) grab movement for this hand. 
+- `bool directInteractionEnabled`: Whether or not direct interaction (i.e. grabbing) is enabled.
+- `bool pokeInteractionEnabled`: Whether or not poke interaction is enabled.
+- `bool rayInteractionEnabled`: Whether or not ray interaction is enabled.
+- `bool rayAnchorControlEnabled`: Whether or not ray anchor control (i.e. using the joystick to rotate/move the grabbed objects) is enabled.
+- `bool uiRayInteractionEnabled`: Whether or not the ray can also interact with UI.
+- `bool uiPokeInteractionEnabled`: Whether or not poking can be used with UI.
+- `bool showPokeReticle`: Whether or not the poke reticle (i.e. all Renderer-Components in the children of the PokeInteractor) is shown.
+- `bool scaleGrabbedObjects`: Enables scaling grabbed objects by pushing the joystick back and forward. Requires Scaling[Direct/Ray]Interactors and AnchorControl to be enabled on the Ray.
+- `float afterGrabWaitDuration`: Duration in seconds for which the hand collisions are disabled after grabbing an object to allow it to be thrown. If set to `0.0f` hand model collisions will be turned on immediately. Default: `0.3f`
 - `HandModelMode handModelMode`: How the Hand Model is displayed.
-- `bool handModelCollisions`: Wether or not the hand models have collisions to push objects. They are disabled when hovering an object. Does not affect collisions when teleporting, these are always disabled. (Change the TeleportInteractors AutoHandModel to the one with collision to enable them).
-- `float afterGrabWaitDuration`: Duration in seconds for which the hand collisions are disabled after grabbing an object to allow it to be thrown. If set to `0.0f` hand model collisions will be turned on immediately. Default value: `0.3f`.
+- `bool handModelCollisions`: Whether or not the hand models have collisions to push objects. They are disabled when hovering an object. Does not affect collisions when teleporting, these are always disabled.  
+*Attention!:* Change the TeleportInteractors AutoHandModel to the one with collision to enable them.
+
 
 ### Public Methods
 
@@ -49,3 +52,11 @@ Grab Movement is also supported but does not clash with the controls.
 ### Public Methods
 
 - `void EditorRevalidate()`: Used internally. Allows the custom editor to apply/reflect the changes outside `OnValidate()` -> Prevents warnings/Errors
+
+### Protected Methods
+
+- `void OnEnable`: Connects additional events.
+- `void OnEnable`: Removes connected additional events.
+- `void OnStartTeleport(InputAction.CallbackContext context)`: Expands the base function by disabling AutoHand-Collisions during teleport.
+- `void OnCancelTeleport(InputAction.CallbackContext context)`: Expands the base function by enabling AutoHand-Collisions after teleport.
+- `void UpdateLocomotionActions()`: Manages which InputActions are available. This is slightly different to how the base function handles it.

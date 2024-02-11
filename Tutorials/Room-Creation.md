@@ -80,8 +80,7 @@ but also is also used to get lighting information of the scene.
 The texture can either be a HDRi texture (a HD 3D-Image) or one generated from a shader like the default skybox.
 You can set it by going to 'Window > Rendering > Lighting', under the tab 'Environment' the value 'Skybox Material'
 and either modifying the default skybox shader,
-use one of the HDRi's in "Assets/ExPresS XR/Materials/Skyboxes/DefaultSkybox.mat"
-or create your own as described in [Custom Skybox](TODO:REF:SKYBOX_TUTORIAL).
+use one of the HDRi's in "Assets/ExPresS XR/Materials/Skyboxes/DefaultSkybox.mat" or create your own.
 
 ## (Optional) Teleportation Area
 

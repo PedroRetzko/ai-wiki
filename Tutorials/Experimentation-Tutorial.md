@@ -14,7 +14,7 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
 
 ## Room Creation
 
-- Open the Room Creator via the menu option "ExPresS XR > Rooms... > Room Creator". Create a room with the extents (3, 1.5, 2.5) and Material Preset "Experimentation". This will create an experimentation room with dimensions 6m x 3m x 5m (width x height x depth). These dimensions are the default so it can optionally be created via "ExPresS XR > Rooms... > Create Default Experimentation Room".
+- Open the Room Creator via the menu option "ExPresS XR > Rooms... > Room Creator". Create a room with the extents (6, 3, 5) and Material Preset "Experimentation". This will create an experimentation room with dimensions 6m x 3m x 5m (width x height x depth). These dimensions create the same room as calling "ExPresS XR > Rooms... > Create Default Experimentation Room".
 - Add two windows at "Assets/ExPresS XR/Tutorial Assets/Room/Window Sixer Plain.prefab" and set it's position to (2, 1.1, 2.4) and (-2, 1.1, 2.4) intersecting the wall.
 - Open the ProBuilder Window if not already open via the menu option "Tools > ProBuilder > ProBuilder Window". If it is open for symbols should be present in the top-center of the "Scene"-View window as well as another dock-able "ProBuilder"-Window containing operations.
 - Select the ProBuilder's **Edge**Selection-Mode (triangle top-center of the "Scene"-View window).
@@ -43,4 +43,4 @@ or can be instanced as template via the menu option "ExPresS XR > Scenes... > Cr
    The value will automatically be exported as it's string representation and the column name will be derived from the name of the input action.
   - While inspecting the `DataGatherer` add a new entry to the `Data Bindings` by pressing the "+".
     Drag the `Button Quiz` into the `Target Object`-Slot. Then select "Button Quiz > string GetFullCSVValues" from the now enabled "Value To Save"-Dropdown.
-    Choosing this function will automatically fill in a value for the `exportColumnName` as it returns values for multiple column at once as described in the [Data Gatherer Documentation](TODO:REF:DATAGATHERER).
+    Choosing this function will automatically fill in a value for the `exportColumnName` as it returns values for multiple column at once as described in the [Data Gatherer Documentation](/Experimentation/Data%20Gathering/Data-Gatherer.md).

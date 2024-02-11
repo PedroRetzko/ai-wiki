@@ -1,6 +1,6 @@
 # Fade Rect
 
-*class in ExPresSXR.UI / Extends MonoScript*  
+*class in ExPresSXR.UI / Extends MonoBehavior*  
 *GameObject instantiable via ExPresS XR/UI/Fade Rect*
 
 ## Description
@@ -20,9 +20,9 @@ When used in the context of an XR Rig, the rig provides convenience functions to
 
 ### Public Properties
 
-- `Color fadeColor`: The color to be faded to (default: `Color.black`).
-- `float fadeToBlackTime`: Duration in seconds of a fade to black (default: `0.5f`).
-- `float fadeToClearTime`: Duration in seconds of a fade to transparent (default: `0.5f`).
+- `Color fadeColor`: The color to be faded to. Default: `new(0.0f, 0.0f, 0.0f, 0.0f` = Transparent Black.
+- `float fadeToBlackTime`: Duration in seconds of a fade to black. Default: `0.5f`
+- `float fadeToClearTime`: Duration in seconds of a fade to transparent. Default: `0.5f`
 - `bool screenCompletelyVisible`: (readonly) Getter to check if the `fadeColor` is fully opaque.
 - `bool screenCompletelyHidden`: (readonly) Getter to check if the `fadeColor` is fully transparent.
 

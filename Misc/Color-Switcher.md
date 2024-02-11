@@ -1,6 +1,6 @@
 # Color Switcher
 
-*class in ExPresSXR.Misc / Extends MonoBehavior*
+*class in ExPresSXR.Misc / Extends MonoBehavior*  
 *Component added via Component Menu*
 
 ## Description

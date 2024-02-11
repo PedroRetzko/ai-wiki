@@ -1,6 +1,6 @@
 # Screen Collision Indicator
 
-*class in ExPresSXR.UI / Extends MonoBehavior*
+*class in ExPresSXR.UI / Extends MonoBehavior*  
 *GameObject instantiable via ExPresS XR/Screen Collision Indicator*
 
 ## Description

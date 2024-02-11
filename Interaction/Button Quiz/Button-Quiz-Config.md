@@ -1,6 +1,6 @@
 # Button Quiz Config
 
-*struct in ExPresSXR.Interaction.ButtonQuiz*
+*struct in ExPresSXR.Interaction.ButtonQuiz*  
 *Use SetupDialog at ExPresS XR/Tutorial Button Quiz to create, edit and store*
 
 ## Description

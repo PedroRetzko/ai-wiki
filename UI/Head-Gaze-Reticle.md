@@ -1,6 +1,6 @@
 # Head Gaze Reticle
 
-*class in ExPresSXR.UI / Extends MonoScript*
+*class in ExPresSXR.UI / Extends MonoScript*  
 *GameObject instantiable via ExPresS XR/UI/Head Gaze Reticle*
 
 ## Description

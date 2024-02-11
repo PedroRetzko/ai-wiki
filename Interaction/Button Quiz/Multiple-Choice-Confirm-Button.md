@@ -17,4 +17,4 @@ An expansion of `BaseButton` representing the Button that is used when confirmin
 
 ### Protected Methods
 
-- `virtual void NotifyChoice()`: Checks if the buttons from `answerButtons` are toggled correctly and gives visual feedback based on if the answer was correct or incorrect.
+- `void NotifyChoice()`: Checks if the buttons from `answerButtons` are toggled correctly and gives visual feedback based on if the answer was correct or incorrect.

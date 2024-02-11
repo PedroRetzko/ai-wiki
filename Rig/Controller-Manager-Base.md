@@ -1,6 +1,7 @@
 # Controller Manager Base
 
-*class in ExPresSXR.Rig / Extends MonoBehavior*
+*class in ExPresSXR.Rig / Extends MonoBehavior*  
+*Component added via Component Menu*
 
 ## Description
 

@@ -69,12 +69,4 @@ This will save (and override) the Custom XR Rig making it instantiable via *ExPr
 - `void FadeToClear(bool instant = false)`: Public wrapper function that calls `FadeToClear()` on the `FadeRect` if the reference was set.
 - `void ApplyCurrentMovementPreset()`: Used Internally. Validates and applies the current MovementPreset.
 - `void ApplyCurrentInteractions()`: Used Internally. Applies the current InteractionOptions to the HandControllerManagers.
-- `void EditorRevalidate()`: Used Internally. Used by the editor to reflect changes without causing aerror for changing some things during `OnValidate()`.
-
-## Enums
-
-- `InputMethodType`: Used to reference the input method type. Either None, Controllers, Head Gaze or Eye Gaze.
-- `MovementPreset`: Used to reflect common movement types.
-- `InteractionOptions`: Flags for turning controller-interactions on or off.
-- `GameTabDisplayMode`: Can be used to change the rendering of the editors Game-View during Play-Mode.
-
+- `void EditorRevalidate()`: Used Internally. Used by the editor to reflect changes without causing an error for changing some things during `OnValidate()`.
