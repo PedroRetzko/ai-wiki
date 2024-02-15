@@ -102,6 +102,9 @@ public string GetMultiColumnWithHeaderReplacement()  => "v1,v2,v3\nv4,v5,v6";
 // Prints to Console: "Careful! This function exports multiple lines!"
 ```
 
+Quick Tip: If you want to combine multiple values from multiple sources, create a function that returns the values as list of objects. Merge them and convert them using `CSVUtility.JoinAsCSV()`.
+
+
 ### Export Input Action Values
 
 To export [InputActions](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/api/UnityEngine.InputSystem.InputAction.html) values the separate InputActionBinding-Property can be used, searching for the correct InputAction via the ObjectPicker(Circle with a dot).  

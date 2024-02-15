@@ -3,28 +3,34 @@
 Welcome to the ExPresS XR wiki!
 
 ## Tutorial Pages
-  - [Getting Started](/Tutorials/Getting-Started.md)
-    - [Software Installation](/Tutorials/Software-Installation.md)
-    - [Movement and Controls](/Tutorials/Movement-and-Controls.md)
-    - [Required Packages](/Tutorials/Required-Packages.md)
-    - [Reserved Resources](/Tutorials/Reserved-Resources.md)
-    - [Update ExPresS XR](/Tutorials/Update-ExPresS-XR.md)
-    - [Building and Distributing the Project](/Tutorials/Building-and-Distributing-the-Project.md)
+
+- [Getting Started](/Tutorials/Getting-Started.md)
+  1. [Software Installation](/Tutorials/Software-Installation.md)
+  2. [Movement and Controls](/Tutorials/Movement-and-Controls.md)
+  3. [Setup Dialogs](/Tutorials/Setup-Dialogs.md)  
+      1. [Data Gathering](/Tutorials/Data-Gathering.md)
+      2. [Exhibition Tutorial](/Tutorials/Exhibition-Tutorial.md)
+      3. [Experimentation Tutorial](/Tutorials/Experimentation-Tutorial.md)
+      4. [Room Creation](/Tutorials/Room-Creation.md)
+      5. [IK Presence Creation](/Tutorials/IK-Presence-Creation.md)
+  4. [Minigames](/Tutorials/Minigames.md)
+  5. [Building the Project](/Tutorials/Building.md)
+  6. [Installation on VR-Headsets](Installation-On-VR-Headsets.md)
+  7. [Distribution and Release](/Tutorials/Distribution-and-Release.md)
+- Development and Contribution
+  - [Namespaces](/Tutorials/Namespaces.md)
+  - [Required Packages](/Tutorials/Required-Packages.md)
+  - [Reserved Resources](/Tutorials/Reserved-Resources.md)
+- Misc
   - [Converting Real World Objects to 3D-Models](/Tutorials/Converting-Real-World-Objects-to-3D-Models.md)
   - [Customize the Skybox](/Tutorials/Customize-the-Skybox.md)
-  - [Setup Dialogs](/Tutorials/Setup-Dialogs.md)
-    - [Data Gathering](/Tutorials/Data-Gathering.md)
-    - [Exhibition Tutorial](/Tutorials/Exhibition-Tutorial.md)
-    - [Experimentation Tutorial](/Tutorials/Experimentation-Tutorial.md)
-    - [Room Creation](/Tutorials/Room-Creation.md)
-    - [IK Presence Creation](/Tutorials/IK-Presence-Creation.md)
   - [Importing 3D Models to Unity](/Tutorials/Importing-3D-Models-to-Unity.md)
-  - [Minigames](/Tutorials/Minigames.md)
-  - [Namespaces](/Tutorials/Namespaces.md)
-  - [Tipps And Best Practices](/Tutorials/Tipps-And-Best-Practices.md)
+  - [Release Asset Guide](/Tutorials/Release-Assets-Guide.md)
+  - [Tips And Best Practices](/Tutorials/Tips-And-Best-Practices.md)
+  - [Update ExPresS XR](/Tutorials/Update-ExPresS-XR.md)
   - [Using CSV with Excel](/Tutorials/Using-CSV-with-Excel.md)
 
-## Components
+## Code Documentation
 
   - Experimentation
     - Data Gatherering
@@ -79,7 +85,7 @@ Welcome to the ExPresS XR wiki!
     - [IK Position Tracker](/Inverse%20Kinematics/IK-Position-Tracker.md)
     - [IK Transform Mapping](/Inverse%20Kinematics/IK-Transform-Mapping.md)
   - Localization
-    - [LocaleChanger](/Localozation/Locale-Changer.md)
+    - [LocaleChanger](/Localization/Locale-Changer.md)
   - Minigames
     - Coin Scale
       - [Bowl](/Minigames/Coin%20Scale/Bowl.md)

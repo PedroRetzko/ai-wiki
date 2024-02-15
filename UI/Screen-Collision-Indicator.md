@@ -11,10 +11,10 @@ A visual indicator for on screen collision that fades the screen corners.
 
 ### Public Properties
 
-- `float strength`: The strength (maximal value) of the fade.
-- `Color indicatorColor`: The color the indicator fades to.
+- `float strength`: The strength of the indicator. Ranging from 0.0f (=invisible) to 1.0f(=completely visible).
+- `Color indicatorColor`: The color the indicator is tinted.
 
 ### Public Methods
 
-- `void FadeIn(float duration)`: Starts fading the indicator in `duration` seconds.
-- `void FadeOut(float duration)`: Starts fading the indicator out `duration` seconds.
+- `void FadeIn(float duration)`: Fades the indicator in (i.e. makes it visible) over time. Values less or equal fade instant.
+- `void FadeOut(float duration)`: Fades the indicator in (i.e. makes hides it) over time. Values less or equal fade instant.

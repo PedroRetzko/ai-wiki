@@ -1,7 +1,7 @@
 # Setup Dialogs
 
 To get started `ExPresS XR` provides a series of Setup dialogs explaining it's system various workflows for development.
-These can be found either in the GitHub wiki and some also in Unity under "ExPresS XR XR > ...".
+These can be found either in the GitHub wiki and some also in Unity under "ExPresS XR > ...".
 Dialogs in Unity are build in a way that directly show how `ExPresS XR`'s tools can be used.
 
 The following Setup Dialogs can be found in Unity:

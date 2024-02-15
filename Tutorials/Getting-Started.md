@@ -35,17 +35,17 @@ Most GameObjects and Components of `ExPresS XR` can be created/added as normal v
 Some additional features and tutorials are provided via the "ExPresS XR"-menu, including [[Setup Dialogs]] for a new project and the `TutorialButtonQuiz`.
 
 The template project comes with a few empty folders in the "/Asset/"-folder for structuring your files and the other files nicely tucked away.
-All files of `ExPresS XR` are contained in "/Asset/ExPresS XRXR/"-folder. In which you find a similar structure as in "/Asset/" itself (Order is key:D).  
+All files of `ExPresS XR` are contained in "/Asset/ExPresS XR/"-folder. In which you find a similar structure as in "/Asset/" itself (Order is key:D).  
 
-**Do not change or move files inside the "/Asset/ExPresS XRXR/"-folder!**  
-You can use or copy stuff like materials or models from "/Asset/ExPresS XRXR/" to "/Asset/" as you desire.
+**Do not change or move files inside the "/Asset/ExPresS XR/"-folder!**  
+You can use or copy stuff like materials or models from "/Asset/ExPresS XR/" to "/Asset/" as you desire.
 
 ## Next Steps
 
 Depending on your project aim you might want to check out:
 
-- If you do not know where to start, try out the "Initial Setup"-Dialog in the Unity Editor at `ExPresS XR/Initial Setup` to create your own custom XR Rig and launch a custom scene for you to try out `ExPresS XR XR`'s features.
-- The ready to play Sample Scenes located at `/Assets/ExPresS XRXR/Scenes/...` of your project.
+- If you do not know where to start, try out the "Initial Setup"-Dialog in the Unity Editor at `ExPresS XR/Initial Setup` to create your own custom XR Rig and launch a custom scene for you to try out `ExPresS XR`'s features.
+- The ready to play Sample Scenes located at `/Assets/ExPresS XR/Scenes/...` of your project.
 - Make sure to have a look at [[Reserved Resources]] if you are planning on expaning the features of this project.
 - Check out the [[Tipps And Best Practices]].
 - Check out the [[Setup Dialogs]] to get you a head start with your project.

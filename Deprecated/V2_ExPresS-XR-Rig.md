@@ -1,7 +1,7 @@
 # (V2) ExPresS XR Rig
 
 *class in ExPresSXR.Rig / Extends MonoBehavior*  
-*GameObject instantiable via ExPresS XR XR/XR Rig/...*
+*GameObject instantiable via ExPresS XR/XR Rig/...*
 
 ## Description
 
@@ -31,9 +31,9 @@ The application will be rendered directly to the VR headset via Unity's `XROrigi
 
 It is also possible to create and save a custom XR Rig as a prefab.
 After editing an XR Rig to you your likings the `Save as Custom XR Rig`-Button in the inspector can be pressed.
-This will save (and override) the Custom XR Rig making it instantiable via *ExPresS XR XR/XR Rig/Custom (Saved)*.
+This will save (and override) the Custom XR Rig making it instantiable via *ExPresS XR/XR Rig/Custom (Saved)*.
 
-*Hint:* For further descriptions of the components have a look at the documentation of the properties in this document, the components from `ExPresS XR XR` and [Unity XR](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.1/api/UnityEngine.XR.Interaction.Toolkit.html).
+*Hint:* For further descriptions of the components have a look at the documentation of the properties in this document, the components from `ExPresS XR` and [Unity XR](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.1/api/UnityEngine.XR.Interaction.Toolkit.html).
 
 ## Members
 
