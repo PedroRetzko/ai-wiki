@@ -9,34 +9,28 @@ You will find a YouTube-video explaining the steps [here](https://www.youtube.co
 ### Unity (Hub)
 
 Go to the [download section of Unity](https://unity3d.com/get-unity/download) and download Unity Hub.
-Choosing Unity Hub and not an extra version allows you to switch between Unity versions and download additional modules more easily.
 In case you will be asked to choose a payment play, go to "Individual" and choose either "Personal"- or "Student"-Plan - whichever fits best.
 
 In Unity Hub download the Version recommended for this project (Currently: **2022.3.16f1**), which can be found at the main readme-file of `ExPresS XR`.
-Choosing a different version than the recommended version might cause some components to not work.
+Choosing a different version than the recommended version might cause some unexpected errors.
 
 ### (Recommended) Visual Studio Code
 
 Visual Studio Code (Short: VS Code) is a source-code editor that can be used for editing code for Unity (and much, much more).
 It is not to be confused with Visual Studio a full IDE, which has lots of features that are not required for our purposes.
-Using Expansions we can customize VS Code to fit our preferences much better that Visual Studio.
+With the use of expansions, we can customize VS Code to fit our preferences much better that Visual Studio.
 
-These instructions roughly follow [VS Code](https://code.visualstudio.com/docs/other/unity)'s guide for development with Unity.
-Mac users should definitely check it out to get the correct .NET download files.
+These instructions are based on [VS Code](https://code.visualstudio.com/docs/other/unity)'s guide for development with Unity.
 
-1. Install the [.NET Framework 4.7.1 Developer Pack](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net471) and [.NET 6.0 APK x64](https://dotnet.microsoft.com/en-us/download) then **log in and out or restart your PC.**
+1. Install the [atest .NET SDK](https://dotnet.microsoft.com/en-us/download) then **log in and out or restart your PC.**
 
-2. Then Download and install [VS Code](https://dotnet.microsoft.com/en-us/download) or any code editor of your choice.
-
-3. Go to "File > Settings > Settings" (or press Ctrl + ,) and search for 'omnisharp.useModernNet' and disable "Omnisharp: Use Modern Net".
+2. Then download and install [VS Code](https://dotnet.microsoft.com/en-us/download) or any code editor of your choice.
 
 4. Install the following extensions ("Four Squares"-Symbol in the left sidebar):
 
     - (Required) C# (from Microsoft)
-    - Code Spell Checker (from Street Side Software)
-    - Unity Tools (from Tobiah Zarlez)
-    - Unity Code Snippets (from Ycleptic Studios)
-    - Unity Snippets (from Ram)
+    - (Required) Unity (from Microsoft)
+    - (Optional) Code Spell Checker (from Street Side Software)
     - (Optional) German - Code Spell Checker (from Street Side Software)
     - (Optional) German Language Pack for Visual Studio Code (from Microsoft)
     - (Optional) Rainbow CSV (from machatroner)
@@ -46,38 +40,13 @@ Mac users should definitely check it out to get the correct .NET download files.
 
 6. Make sure that in Unity go to "Window > Package Manager" all packages are up to date and the "Visual Studio Code Editor"-Package is installed. You will also need to set VSCode as Unity's default editor. In Unity go to "Edit > Preferences ... > External Tools" where you have to select VSCode as "External Script Editor". Also click "Regenerate Project Files" and you are good to go.
 
-<!--
-7. (Optional) Add file exclusions of Unity's metadata to VS Code by going to the Workspace Settings to clean up your workspace. To do so open the `settings.json` by pressing Ctrl + Shift + P, type `settings.json` in the search bar and select `Preferences: Open Settings(JSON)`. Then add the following [lines](https://code.visualstudio.com/docs/other/unity#_how-can-i-change-the-file-exclusions) at the end of the JSON (or to "files.exclude", if it already exists):
-
-    ``` json
-    // Configure glob patterns for excluding files and folders.
-    "files.exclude": {
-        "**/.git": true,
-        "**/.DS_Store": true,
-        "**/*.meta": true,
-        "**/*.*.meta": true,
-        "**/*.unity": true,
-        "**/*.unityproj": true,
-        "**/*.mat": true,
-        "**/*.fbx": true,
-        "**/*.FBX": true,
-        "**/*.tga": true,
-        "**/*.cubemap": true,
-        "**/*.prefab": true,
-        "**/Library": true,
-        "**/ProjectSettings": true,
-        "**/Temp": true
-    }
-    ```
--->
-
 *Note*: The project is already setup for custom Unity warnings a as described in the [VS Code Guide](https://code.visualstudio.com/docs/other/unity#_enabling-unity-warnings).
 
 
 ### (Recommended) Github Desktop
 
 Git is version control system of you project and allows to collaborate with multiple users.
-A short introduction series can be found [here](https://dev.to/milu_franz/git-explained-the-basics-igc) and an [Guides to GitHub Desktop](https://docs.github.com/en/desktop) if you are new to Git.
+A short introduction series can be found [here](https://dev.to/milu_franz/git-explained-the-basics-igc) and an [Guides to GitHub Desktop](https://docs.github.com/en/desktop) if you are new to Git.  
 While not necessary using Git is recommended, as it provides features to back up the code, revert or merge changes in the code by different people.
 
 For simplicity Github Desktop can be used as it display the most frequently used features of git with an easy UI.
@@ -102,7 +71,7 @@ If your are developing or planning in using the `Valve Index`-headset, you will 
 
 5. After starting you will be greeted with a guide to connect and configure your Index. Once completed your are ready to go.
 
-When entering PlayMode in Unity and the Steam Client running in the background, SteamVR will be started automatically.
+After these steps, when entering PlayMode in Unity and the Steam Client running in the background, SteamVR will be started automatically.
 
 ### Oculus and Android, iOS (if used)
 
@@ -112,4 +81,4 @@ When entering PlayMode in Unity and the Steam Client running in the background, 
 
 ### (Optional) Blender
 
-If you are plan on creating your own models or [[Converting Real World Objects to 3D Models]], you might want to download and install [Blender](https://www.blender.org/download/).
+If you are plan on creating your own models or [Converting Real World Objects to 3D Models](/Tutorials/Converting-Real-World-Objects-to-3D-Models.md), you might want to download and install [Blender](https://www.blender.org/download/).

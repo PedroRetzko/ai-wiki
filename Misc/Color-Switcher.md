@@ -13,8 +13,11 @@ Optionally the material switches can be performed for a set amount of time and t
 
 ### Public Properties
 
-- `Material alternativeMaterial`: The second material that will be displayed. The first ist the one applied to the GameObject itself.
-- `float switchDuration`: How long in seconds a timed switch will be per default.
+- `Material alternativeMaterial`: The material that is replacing the material applied to the GameObject via Editor.
+- `float switchDuration`: The duration the material is switched when calling the '...ForSwitchDuration' functions.
+- `bool requireOriginalMaterialMatch`: When changing to the Original Material, the object's material must be the Alternative Material.
+- `bool requireAlternativeMaterialMatch`: When changing to the Alternative Material, the object's material must be the Original Material.
+
 
 ### Public Methods
 

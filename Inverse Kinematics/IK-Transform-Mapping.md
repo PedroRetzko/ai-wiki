@@ -1,7 +1,6 @@
 # IK Transform Mapping
 
 *class in ExPresSXR.InverseKinematics / Extends MonoBehavior*  
-*Component added via Component Menu*
 
 ## Description
 
