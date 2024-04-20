@@ -10,7 +10,7 @@ This is to comply with local standards and prevent issues with commas because of
 
 To print or export (only at runtime) the current values, the buttons at the bottom of the editor can be used.
 
-You will find a YouTube video at regarding this topic [here](https://www.youtube.com/watch?v=IHNjMLe5WTA).
+You will find a YouTube video at regarding this topic [here](https://youtu.be/u7yaFsGIj8c).
 
 ## Export Options
 

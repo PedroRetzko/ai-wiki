@@ -13,7 +13,7 @@ The easiest way to run it is using the Meta Quest Developer Hub:
 - Click the "Upload"-Button at the top-left and select your .apk
 - Once the upload is complete, the USB cable can be unplugged. The app will be accessible in the HMDs App Library under the category "Unknown Sources"
 
-A picture Guide to this process can be found [here](https://va.tech.purdue.edu/CryoVR_download_file/Instruction_how_to_upload_app_to_oculus.pdf)
+A picture Guide to this process can be found [here](https://va.tech.purdue.edu/CryoVR_download_file/Instruction_how_to_upload_app_to_oculus.pdf) and of course a [YouTube Tutorial](https://youtu.be/syUOdjEY16Q).
 
 
 ## Pc Installation

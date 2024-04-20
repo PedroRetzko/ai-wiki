@@ -17,7 +17,7 @@ Welcome to the ExPresS XR wiki!
       5. [IK Presence Creation](/Tutorials/IK-Presence-Creation.md)
   4. [Minigames](/Tutorials/Minigames.md)
   5. [Building the Project](/Tutorials/Building.md)
-  6. [Installation on VR-Headsets](Installation-On-VR-Headsets.md)
+  6. [Installation on VR-Headsets](/Tutorials/Installation-On-VR-Headsets.md)
   7. [Distribution and Release](/Tutorials/Distribution-and-Release.md)
 - Development and Contribution
   - [Namespaces](/Tutorials/Namespaces.md)
