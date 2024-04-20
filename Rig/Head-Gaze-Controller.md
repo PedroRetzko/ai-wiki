@@ -13,7 +13,7 @@ Interactions are performed by focusing the head on an interactable object for th
 To cancel or reset an active interaction the head can be moved which will also hide the reticle.
 
 Unity's input system requires an input device to create a `InputAction` that can be interpreted as a select action for the `Action Base XR Origin`.
-This is done by simulating a mouse and "pressing" the forward button (usually mouse button 4) via code to generate the `InputAction`. This also means, that an interaction input can be simulated by pressing the forward button on a physical mouse.
+This is done via a "fake" InputDevice the "HeadGazeInputDevice" and the "HeadGazeSelect"-InputAction. For testing purposes, the InputAction also supports triggering it via the Mouse Forward/Button 4 and the enter key on your keyboard. For this to work you'll need to have your game focussed and a mouse/keyboard must be connected. So this option might not be available with your setup.
 
 ## Members
 

@@ -8,7 +8,7 @@
 The Data Gatherer is a component to extract and save data in a Unity Scene.
 All values that are specified in the Data Gatherer will be stored in a CSV-formatted file which will be saved at the path and/or be send via http POST to a server.
 
-A more detailed description of the capabilities of the `Data Gatherer` can be found [[Data Gathering]]-Tutorial which is also available in the editor under "ExPresS XR > Data Gathering".
+A more detailed description of the capabilities of the `Data Gatherer` can be found in the [DataGathering-Tutorial](/Tutorials/Data-Gathering.md) which is also available in the editor under "ExPresS XR > Data Gathering".
 
 Some important things to note:  
 
@@ -41,6 +41,7 @@ Some important things to note:
 - `string GetExportCSVLine()`: Returns a CSV line with all specified values.
 - `string GetExportCSVHeader()`: Returns the CSV header for all specified values.
 - `void ValidateBindings()`: Validates all bindings and prints a warnings for all invalid DataGatheringBindings.
+- `void AddNewBinding(DataGatheringBinding binding)`: Adds a DataGatheringBinding to the end of the exported Data Bindings. Use this function carefully as this rather expensive and it will not add a new column the header, if the file is already open.
 - `public string GetLocalSavePath()`: Returns the absolute (full) path to the file where the CSV should be saved.
 
 ### Constants

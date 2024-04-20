@@ -5,7 +5,7 @@
 
 ## Description
 
-Allows exiting the game in both built versions but also the Unity Editor. Exiting can either be to a (menu) scene or completely quit the application with and without fade.
+Allows exiting the game in both the built version of the game and the Unity Editor. Exiting can either be to a (menu) scene or completely quit the application with and without fade.
 
 ## Members
 
@@ -18,6 +18,10 @@ Allows exiting the game in both built versions but also the Unity Editor. Exitin
 - `int _menuSceneIndex`: The scene index of your menu scene. It must be added via the Build Settings and should usually be 0. Default: 0
 - `ExPresSXRRig _rig`: A reference to the rig. Will prevent interactions after exiting and required for fading out.
 - `bool _findRigIfMissing`: If enabled will try to find the current ExPresSXRRig. As this operation is rather expensive, it is best to directly set the reference directly.
+
+## Public Methods
+
+- `void ExitGame()`: Switch the scene as configured.
 
 ## Enums
 

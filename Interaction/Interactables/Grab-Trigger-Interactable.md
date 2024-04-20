@@ -5,7 +5,9 @@
 
 ## Description
 
-A Grab Interactable that will highlight interactions by chaning its material when being hovered.
+A Grab Interactable that will highlight interactions by chaining its material when being hovered.  
+
+**Attention**: The XRBaseInteractable does not add Collder-Components that are set as triggers. If you are using some, set them (and all other colliders) manually in the editor, otherwise your interactable will NOT work!
 
 ## Members
 

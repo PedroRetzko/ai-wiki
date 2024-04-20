@@ -51,7 +51,7 @@ The trigger for exporting should be the `ButtonQuiz.OnAnswerGiven`-Event, callin
 - `void StartQuiz()`: May be used to (re-)start the quiz if setup correctly. Calling the method will trigger the `OnAnswerGiven`-UnityEvent.
 - `void StopQuiz()`: May be used to stop the quiz at any time. Calling the method will trigger the `OnQuizCompleted`-UnityEvent.
 - `bool IsSetupValid(QuizSetupConfig config, AutoXRQuizButton[] buttons, AutoXRMcConfirmButton mcConfirmButton,
-                            TMP_Text displayText, GameObject displayAnchor, VideoPlayer displayPlayer, Canvas afterQuizDialog)`: Evaluates and sets everything up for the  quiz to be started. Will be called automatically when an quiz is started.
+                            TMP_Text displayText, Transform displayAnchor, VideoPlayer displayPlayer, Canvas afterQuizDialog)`: Evaluates and sets everything up for the  quiz to be started. Will be called automatically when an quiz is started.
 - `float GetQuizUnixStartTime()`: Gets the UNIX-timestamp of the start of the quiz.
 - `float GetCurrentQuizUnixTimeMillisecondsDuration()`: Gets the duration of how long the quiz is currently running in milliseconds. If it is not running `-1.0f` is returned.
 - `int GetCurrentQuestionIdx()`: Gets the index of the current question (not the latest answered) specified in the config (i.e. `QuizQuestion.itemIdx`). Is only same as `GetCurrentQuestionNumber()` if questions are **not** shuffled.

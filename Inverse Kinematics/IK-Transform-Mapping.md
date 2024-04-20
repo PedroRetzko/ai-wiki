@@ -5,7 +5,7 @@
 
 ## Description
 
-Class that stores values and provides functionality for tracking an IK traget to another transform. For an Implementation use the Components [[IK Body Presence]] or [[IK Position Tracker]].
+Class that stores values and provides functionality for tracking an IK traget to another transform. For an Implementation use the Components [IK Body Presence](/Inverse%20Kinematics/IK-Body-Presence.md) or [IK Position Tracker](/Inverse%20Kinematics/IK-Position-Tracker.md).
 
 ## Members
 

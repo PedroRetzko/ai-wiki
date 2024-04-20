@@ -5,9 +5,9 @@
 
 ## Description
 
-Allows ray interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [[Scalable Grab Interactable]].
+Allows ray interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [Scalable Grab Interactable](/Interaction/Interactables/Scalable-Grab-Interactable.md).
 
-Uses the RayInteractors `anchorControl`-Mode to de-/activate scaling or translation. The differentiaion for anchorControl and scaling is handled via the anchorControlMode.
+Uses the RayInteractors `anchorControl`-Mode to de-/activate scaling or translation. The differentiation for anchorControl and scaling is handled via the anchorControlMode.
 
 
 ## Members
@@ -32,4 +32,4 @@ Uses the RayInteractors `anchorControl`-Mode to de-/activate scaling or translat
 
 ## Enums
 
-- `AnchorControlMode`: How anchorControl is handled on Interactables. The option `ScaleWithTranslateFallback`will first scale [[Scalable Grab Interactable]]s and translate everything else.
+- `AnchorControlMode`: How anchorControl is handled on Interactables. The option `ScaleWithTranslateFallback` will scale interactables if they are a [Scalable Grab Interactables](/Interaction/Interactables/Scalable-Grab-Interactable.md) or translate the interactable if not.

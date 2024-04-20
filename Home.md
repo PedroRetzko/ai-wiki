@@ -2,6 +2,8 @@
 
 Welcome to the ExPresS XR wiki!
 
+![MadeWithExPresSXR](https://github.com/eisclimber/ExPresS-XR/assets/49446532/9a2dab28-50a6-4f29-a882-cb13002a6634)
+
 ## Tutorial Pages
 
 - [Getting Started](/Tutorials/Getting-Started.md)
@@ -22,7 +24,7 @@ Welcome to the ExPresS XR wiki!
   - [Required Packages](/Tutorials/Required-Packages.md)
   - [Reserved Resources](/Tutorials/Reserved-Resources.md)
 - Misc
-  - [Converting Real World Objects to 3D-Models](/Tutorials/Converting-Real-World-Objects-to-3D-Models.md)
+  - [Converting Real-World Objects to 3D Models](/Tutorials/Converting-Real-World-Objects-to-3D-Models.md)
   - [Customize the Skybox](/Tutorials/Customize-the-Skybox.md)
   - [Importing 3D Models to Unity](/Tutorials/Importing-3D-Models-to-Unity.md)
   - [Release Asset Guide](/Tutorials/Release-Assets-Guide.md)
@@ -43,13 +45,15 @@ Welcome to the ExPresS XR wiki!
       - [Area Of Interest](/Experimentation/Eye%20Tracking/Area-Of-Interest.md)
       - [Area Of Interest Bouncer](/Experimentation/Eye%20Tracking/Area-Of-Interest-Bouncer.md)
       - [Area Of Interest Ray](/Experimentation/Eye%20Tracking/Area-Of-Interest-Ray.md)
-
   - [ExPresS XR Rig](/Rig/ExPresS-XR-Rig.md)
     - [Auto Hand Model](/Rig/Auto-Hand-Model.md)
     - [Climbing Gravity Manager](/Rig/Climbing-Gravity-Manager.md)
     - [Controller Manager Base](/Rig/Controller-Manager-Base.md)
     - [Hand Controller Manager](/Rig/Hand-Controller-Manager.md)
     - [Head Gaze Controller](/Rig/Head-Gaze-Controller.md)
+    - Head Gaze Input Device
+      - [Head Gaze Device](/Rig/HeadGazeInputDevice/HeadGazeDevice.md)
+      - [Head Gaze State](/Rig/HeadGazeInputDevice/HeadGazeState.md)
     - [Player Head Collider](/Rig/Player-Head-Collider.md)
     - [Rig Configurator](/Rig/Rig-Configurator.md)
     - [Scaling Direct Interactor](/Rig/Scaling-Direct-Interactor.md)
@@ -118,11 +122,16 @@ Welcome to the ExPresS XR wiki!
     - [Object Spinner](/Misc/Object-Spinner.md)
     - [Runtime Editor Utils](/Misc/Runtime-Editor-Utils.md)
     - [Runtime Utils](/Misc/Runtime-Utils.md)
+    - [Scene Switcher](/Misc/Scene-Switcher.md)
     - [Test Output Functions](/Misc/Test-Output-Functions.md)
   - Movement
+    - [Average Velocity](/Movement/Average-Velocity.md)
     - [Map Point](/Movement/Map-Point.md)
     - [Map Point Manager](/Movement/Map-Point-Manager.md)
     - [Player Detector](/Movement/Player-Detector.md)
+    - [Player Force Base](/Movement/Player-Force-Base.md)
+    - [Player Gravity](/Movement/Player-Gravity.md)
+    - [Player Rigid Force](/Movement/Player-Rigid-Force.md)
     - [Teleportation Anchor](/Movement/Teleportation-Anchor.md)
     - [Teleportation Area](/Movement/Teleportation-Area.md)
   - Presentation

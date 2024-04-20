@@ -13,7 +13,7 @@ Using reflections these values will automatically be read when data is required 
 ### Constructors
 
 - `DataGatheringBinding()`: Default Constructor. Sets the defaults, i.e. an empty binding.
-- `DataGatheringBinding(Component targetComponent, string valueName)`: Creates a DataGatheringBinding that is already bound to the member specified by the component and name. The later must be a pretty name (i.e. as displayed in the menu, including the annotation for methods). If the name is invalid, it will be bound only to the GameObject but no value will be selected.
+- `DataGatheringBinding(Component targetComponent, string valueName, string exportColumnName = "")`: Creates a DataGatheringBinding that is already bound to the member specified by the component and name. The later must be a pretty name (i.e. as displayed in the menu, including the annotation for methods). If the name is invalid, it will be bound only to the GameObject but no value will be selected.
 
 ### Static Methods
 

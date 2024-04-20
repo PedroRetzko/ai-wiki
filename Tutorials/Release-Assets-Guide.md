@@ -1,66 +1,66 @@
 # Assets for Releasing
 
-Here is a list of materials (texts, pictures, ...) that are needed for releasing on various platforms. The focus lays in art and promotional assets that must be produced or applied. Things like a press-kit, ... are purposely ignored.  
-Most of the listed assets are required, but some are optional, thus marked accordingly. Assets that are reusable across multiple platforms are also marked for convenience.
+Here is a list of materials (texts, pictures, ...) that are needed for releasing on various platforms. The focus lies in art and promotional assets that must be produced or applied. Things like a press-kit, ... are purposely ignored.  
+Most of the listed assets are required, but some are optional, so they are marked accordingly. Assets that are reusable across multiple platforms are also marked for convenience.
 
-_Please be aware:_ There may be missing some assets, as this is not a complete list. Make sure to inform yourself and read the docs of your platform. This information is to my best knowledge, however I do not take guarantee that they are correct or up to date.
+Please be aware that there may be some assets missing, as this is not a complete list. Make sure to inform yourself and read the documentation for your platform. This information is to my best knowledge; however, I do not guarantee that it is correct or up-to-date.
 
 ## Itch.io
 
-Probably the easiest and most generic way to publish. Great for game jams and prototypes, if you do not want to create your own website or if you just want to get your game out there.
+Probably the easiest and most generic way to publish. It is great for game jams and prototypes, if you do not want to create your own website or if you just want to get your game out there.
 
 ### General
 
-- Android apps should be signed (E.g. via Unity's Keystore Manager)
+- Android apps should be signed (e.g., via Unity's Keystore Manager)
 
 ### Text
 
 - Short Description
-    - Short hook, describing and highlighting the selling points of your game in an interesting way
-    - 1–2 sentences
-    - **(Compatible)** with short descriptions of other platforms
+    - Short hook, describing and highlighting the selling points of your game in an interesting way
+    - 1–2 sentences
+    - **(Compatible)** with short descriptions of other platforms
 - Long Description
-    - Arbitrary Length
-    - Describe some of your features, your world, ...
-    - Put socials like discord or other information in here
-    - Take a look at other similar games
-    - Describe the controls of your game when not having a dedicated tutorial
-      - Exclude this description when using the text on other platforms!!!
-    - **(Compatible)** with long descriptions of other platforms
+    - Arbitrary Length
+    - Describe some of your features, your world,...
+    - Put socials like Discord or other information in here
+    - Take a look at other similar games
+    - Describe the controls of your game when not having a dedicated tutorial
+      - Exclude this description when using the text on other platforms!!!
+    - **(Compatible)** with long descriptions of other platforms
 
 ### Pictures
 
 A guide for creating and uploading the graphics can be found (here)[https://hedgiespresso.itch.io/itch-page-image-templates].
 
 - Cover Image (630px x 500px)
-    - Actually optional, but come on! Don't be that lazy :D
-    - Should contain your game's name in an art style you see fitting for your game
-    - Displayed in the store overview and the search results
+    - Actually optional, but come on! Don't be that lazy :D
+    - Should contain your game's name in an art style you see fitting for your game
+    - Displayed in the store overview and the search results
 - Store Banner (960px x 400px)
-    - Can be similar to your cover image
-    - Displayed as the header of your store page
+    - Can be similar to your cover image
+    - Displayed as the header of your store page
 - Screenshots (1280px x 720px and/or 1920px x 1080px)
-    - I would suggest somewhere in the range of 3-5 but more should be okay
-    - Should show in-game events that look exiting and highlight some of your mechanics
-      - E.g. Show your grappling mechanic in action; tease an early boss or cutscene rater; A beautiful landscape/image from inside the game
-      - Avoid UI, screenshots 'outside' the game or insignificant screenshots
-    - Order your screenshots, placing the most exciting ones first
-    - **(Compatible)** if 1920px x 1080px with screenshots for all platforms
-- _(Optional)_ Store Background Image (any resolution)
-    - Should fit the theme of your game
-    - Keep it clean, simple and restrained. This is just a background, after all.
-    - Best make the graphic 'seamless' as it will probably be tiled because of the different monitor/window sizes
+    - I would suggest somewhere in the range of 3-5, but more should be okay
+    - Should show in-game events that look exciting and highlight some of your mechanics
+      - E.g. Show your grappling mechanic in action; tease an early boss or cutscene rater; and create a beautiful landscape/image from inside the game
+      - Avoid UI, screenshots 'outside' the game, or insignificant screenshots
+    - Order your screenshots, placing the most exciting ones first
+    - **(Compatible)** if 1920px x 1080px with screenshots for all platforms
+- *(Optional)* A store  background image (any resolution)
+    - Should fit the theme of your game
+    - Keep it clean, simple and restrained. This is just a background, after all.
+    - Best make the graphic 'seamless' as it will probably be tiled because of the different monitor/window sizes
 
 ### Video
 
-- _(Optional)_ Gameplay Trailer
-    - Should be exiting as it is a huge selling point
-      - Use a hook/tease to gain attention
-      - Just post it on YouTube
-      - Video should at least be in HD!
-      - A great (GDC talk about this topic)[https://www.youtube.com/watch?v=QWd7F0z1W_Y]
-    - **(Compatible)** with trailers for all platforms
-- _(Optional)_ Tutorial Video
+- *(Optional)* Gameplay Trailer
+    - Should be exciting as it is a huge selling point
+      - Use a hook/tease to gain attention
+      - Just post it on YouTube
+      - Video should at least be in HD!
+      - A great (GDC talk about this topic)[https://www.youtube.com/watch?v=QWd7F0z1W_Y]
+    - **(Compatible)** with trailers for all platforms
+- *(Optional)* Tutorial Video
 
 ## Sidequest
 
@@ -77,47 +77,47 @@ Here is a (listing guide)[https://sidequestvr.com/listing-guide]
 ### Text
 
 - Short Description
-    - Short hook, describing and highlighting the selling points of your game in an interesting way
-    - 1–2 sentences
-    - **(Compatible)** with short descriptions of other platforms
+    - Short hook, describing and highlighting the selling points of your game in an interesting way
+    - 1–2 sentences
+    - **(Compatible)** with short descriptions of other platforms
 - Long Description
-    - Arbitrary Length
-    - Describe some of your features, your world, ...
-    - Put socials like discord or other information in here
-    - Take a look at other similar games
-    - Describe the controls of your game when not having a dedicated tutorial
-      - Exclude this description when using the text on other platforms!!!
-    - **(Compatible)** with long descriptions of other platforms
+    - Arbitrary Length
+    - Describe some of your features, your world, ...
+    - Put socials like Discord or other information in here
+    - Take a look at other similar games
+    - Describe the controls of your game when not having a dedicated tutorial
+      - Exclude this description when using the text on other platforms!!!
+    - **(Compatible)** with long descriptions of other platforms
 
 ### Pictures
 
 - Banner (2048px x 512px)
-    - Ambient background header of your store page
-    - Be aware of the safe zones from the listing guide
+    - Ambient background header of your store page
+    - Be aware of the safe zones from the listing guide
 - Listing Thumbnail (854px x 480px)
-    - Should contain your game's name in an art style you see fitting for your game
-    - Displayed on your store page and when your app is searched/recommended in the store
-    - Be aware of the safe zones from the listing guide
-- _(Optional)_ Title Image (Suggestion: 2048px x 512px)
-    - Will be displayed at background for various sections/headers on your page
-    - The safe zone varies but is a bit smaller than the one from the banner
+    - Should contain your game's name in an art style you see fitting for your game
+    - Displayed on your store page and when your app is searched for or recommended in the store
+    - Be aware of the safe zones from the listing guide
+- *(Optional)* Title Image (Suggestion: 2048px x 512px)
+    - Will be displayed in the background for various sections/headers on your page
+    - The safe zone varies but is a bit smaller than the one on the banner
 - Screenshots (1920px x 1080px)
-    - I would suggest somewhere in the range of 3-5 but more should be okay
-    - Should show in-game events that look exiting and highlight some of your mechanics
-      - E.g. Show your grappling mechanic in action; tease an early boss or cutscene rater; A beautiful landscape/image from inside the game
-      - Avoid UI, screenshots 'outside' the game or insignificant screenshots
-    - Order your screenshots, placing the most exciting ones first
-    - **(Compatible)** with screenshots for all platforms
+    - I would suggest somewhere in the range of 3-5, but more should be okay
+    - Should show in-game events that look exciting and highlight some of your mechanics
+      - E.g. Show your grappling mechanic in action; tease an early boss or cutscene rater; and create a beautiful landscape/image from inside the game
+      - Avoid UI, screenshots 'outside' the game, or insignificant screenshots
+    - Order your screenshots, placing the most exciting ones first
+    - **(Compatible)** with screenshots for all platforms
 
 ### Video
 
 - Gameplay trailer
-    - Should be exiting as it is a huge selling point
-      - Use a hook/tease to gain attention
-      - Just post it on YouTube
-      - Video should at least be in HD!
-      - A great (GDC talk about this topic)[https://www.youtube.com/watch?v=QWd7F0z1W_Y]
-    - **(Compatible)** with trailers for all platforms
+    - Should be exciting as it is a huge selling point
+      - Use a hook/tease to gain attention
+      - Just post it on YouTube
+      - Video should at least be in HD!
+      - A great (GDC talk about this topic)[https://www.youtube.com/watch?v=QWd7F0z1W_Y]
+    - **(Compatible)** with trailers for all platforms
 
 ## Oculus Quest Store/App Lab
 
@@ -130,69 +130,69 @@ Here is a (listing guide)[https://sidequestvr.com/listing-guide]
 ## Steam
 
 The publishing will be via a special site `partners.steamworks.com` and you will need to download Steams `Steamworks SDK`.
-Everything you need to do is well documented on their website once you paid the Steam-Direct-Fee (100 dollars). For the SDK, there are also some videos on YouTube on how to use it.
+Everything you need to do is well documented on their website once you pay the Steam-Direct-Fee (100 dollars). For the SDK, there are also some videos on YouTube on how to use it.
 
 ### General
 
-- 100 Dollar to publish a single application!!!
+- 100 Dollar to publish a single application
 - Website
-    - GitHub Pages should be fine too (not sure though)
-    - _Compatible with all other Platforms_
+    - GitHub Pages should be fine too (not sure though)
+    - _Compatible with all other Platforms_
 - Socials (Facebook, YouTube, Twitch, Twitter)
-   - _Compatible with all other Platforms_
+   - _Compatible with all other Platforms_
 - System Requirements
-    - Can be copied from other similar games
+    - Can be copied from other similar games
 - Support e-mail or website
 - _(Optional)_ Taxpayer Identification
-    - Ignore if not charging money for/in your app!
-    - Might save you money, but you will need to hand in a US tax declaration
-      - I would only recommend when expecting noticeable returns (or being eligible)
-    - US Citizens: US SSN (Social Security Number)
-    - Foreigners: ITIN (Individuals) or EIN (Companies)
-      - Can be applied for online
+    - Ignore if not charging money for/in your app!
+    - Might save you money, but you will need to hand in a US tax declaration
+      - I would only recommend it when expecting noticeable returns (or being eligible)
+    - US Citizens: US SSN (Social Security Number)
+    - Foreigners: ITIN (Individuals) or EIN (Companies)
+      - Can be applied for online
 
 ### Text
 
 - Short Description
-    - Short hook, describing and highlighting the selling points of your game in an interesting way
-    - 1–2 sentences, 200–300 Characters
-    - SUPER IMPORTANT!!!
+    - Short hook, describing and highlighting the selling points of your game in an interesting way
+    - 1–2 sentences, 200–300 Characters
+    - SUPER IMPORTANT!!!
 - Long Description
-    - Arbitrary Length
-    - Describe some of your features, your world, ...
-    - Put socials like discord or other information in here
-    - Take a look at other similar games
+    - Arbitrary Length
+    - Describe some of your features, your world,...
+    - Put socials like Discord or other information in here
+    - Take a look at other similar games
 
 ### Pictures
 
 Make sure the graphics match your game's art style and/or theme. In most cases, it is advised to emphasize your game's name and logo. Make sure it is always visible and readable.
 
 - Header Capsule (460px x 215px)
-    - Will be displayed as 'app-icon' in the library and for promotional purposes in the store
+    - Will be displayed as an 'app icon' in the library and for promotional purposes in the store
 - Small Capsule (231px x 87px)
-    - Will be displayed via news popups and as icon in the store search
+    - Will be displayed via news popups and as an icon in the store search
 - Main Capsule (616px x 353px)
-    - Displayed when featured on the store's main page
+    - Displayed when featured on the store's main page
 - Vertical Capsule (374px x 448px)
-    - Displayed during seasonal sales as vertical element
+    - Displayed during seasonal sales as a vertical element
 - Screenshots (1280px x 270px and/or 1920px x 1080px)
-    - I would suggest somewhere in the range of 3-5 but more should be okay
-    - Should show in-game events that look exiting and highlight some of your mechanics
-      - E.g. Show your grappling mechanic in action; tease an early boss or cutscene rater; A beautiful landscape/image from inside the game
-      - Avoid UI, screenshots 'outside' the game or insignificant screenshots
-    - Order your screenshots, placing the most exciting ones first
-    - **(Compatible)** if 1920px x 1080px with screenshots for all platforms
+    - I would suggest somewhere in the range of 3-5, but more should be okay
+    - Should show in-game events that look exiting and highlight some of your mechanics
+      - E.g. Show your grappling mechanic in action; tease an early boss or cutscene rater; A beautiful landscape/image from inside the game
+      - Avoid UI, screenshots 'outside' the game or insignificant screenshots
+    - Order your screenshots, placing the most exciting ones first
+    - **(Compatible)** if 1920px x 1080px with screenshots for all platforms
 - _(Optional)_ Store Page Background (1438px x 810px)
-    - Background for your store page
+    - Background for your store page
 - _(Optional)_ Trailer Miniature
-    - Preview image for your trailer, will otherwise be automatically generated
+    - Preview image for your trailer, will otherwise be automatically generated
 
 ### Video
 
 - Gameplay trailer
-    - Should be exiting as it is a huge selling point
-      - Use a hook/tease to gain attention
-      - Just post it on YouTube
-      - Video should at least be in HD!
-      - A great (GDC talk about this topic)[https://www.youtube.com/watch?v=QWd7F0z1W_Y]
-    - **(Compatible)** with trailers for all platforms
+    - Should be exiting as it is a huge selling point
+      - Use a hook/tease to gain attention
+      - Just post it on YouTube
+      - Video should at least be in HD!
+      - A great (GDC talk about this topic)[https://www.youtube.com/watch?v=QWd7F0z1W_Y]
+    - **(Compatible)** with trailers for all platforms
