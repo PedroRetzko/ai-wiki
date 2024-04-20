@@ -21,10 +21,9 @@ Visual Studio Code (Short: VS Code) is a source-code editor that can be used for
 It is not to be confused with Visual Studio, a full IDE, which has lots of features that are not required for our purposes.
 Using extensions, we can customize VS Code to fit our preferences much better than Visual Studio.
 
-These instructions roughly follow [VS Code](https://code.visualstudio.com/docs/other/unity)'s guide for development with Unity.
-Mac users should definitely check it out to get the correct .NET download files.
+These instructions are based on [VS Code](https://code.visualstudio.com/docs/other/unity)'s guide for development with Unity.
 
-1. Install the [.NET Framework 4.7.1 Developer Pack](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net471) and [.NET 6.0 APK x64](https://dotnet.microsoft.com/en-us/download) then **log in and out or restart your PC.**
+1. Install the [atest .NET SDK](https://dotnet.microsoft.com/en-us/download) then **log in and out or restart your PC.**
 
 2. Then download and install [VS Code](https://dotnet.microsoft.com/en-us/download) or any code editor of your choice.
 
@@ -102,7 +101,7 @@ If you are developing or planning in using the `Valve Index` headset, you will n
 
 5. After starting, you will be greeted with a guide on how to connect and configure your Index. Once completed, you are ready to go.
 
-When entering PlayMode in Unity and the Steam Client running in the background, SteamVR will be started automatically.
+After these steps, when entering PlayMode in Unity and the Steam Client running in the background, SteamVR will be started automatically.
 
 ### Oculus and Android, iOS (if used)
 
