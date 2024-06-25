@@ -4,7 +4,7 @@
 
 ## Description
 
-A class for utility functions that are executable during runtime making the usable in the final build of the project.
+A class with utility functions that are executable during runtime making the usable in the final build of the project.
 
 ## Members
 
@@ -15,6 +15,8 @@ A class for utility functions that are executable during runtime making the usab
 *Be aware* that the rig must be tagged as "Player"!  
 This operation is expensive, call it sparingly and rather use direct References to the rig whenever possible!!
 - `int PosMod(int a, int b)`: Helper class to calculate the positive modulo for integers. It differs from the remainder function (%) as it will return only positive values including zero.
+- `float GetValue01Stepped(float value, int numSteps)`: Steps a value on a range between [0.0f, 1.0f] to the closest of even <param name="numSteps"> intervals including the borders 0.0f and 1.0f.  
+If <param name="numSteps"> is less than 1, the value will only be clamped between 0.0f and 1.0f.
 - `void ChangeSceneWithFade(ExPresSXRRig rig, int sceneIdx, bool keepRig, Action sceneLoadedCallback)`: Changes a scene whilst the current rig is faded out. Supports 'DontDestroyOnLoad' if enabled on the rig. If no rig is provided or it does does not have a fade Rect the Scene will change instant.
 - `void SwitchSceneAsync(int sceneIdx, Action callback)`: Switches the scene to the given index (if possible) and invokes a callback after completion.
 - `void PopulateDropDownWithEnum(Dropdown dropdown, Type enumType)`: Populates a **Dropdown** with the names of a given Enum.
