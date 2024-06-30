@@ -29,6 +29,7 @@ These variants are already implemented (located at *Assets/Scripts/Interaction/V
 - `CircularDescriptor : ValueDescriptor<Vector2>`: A range to interpolate the magnitude of a Vector2 between -1.0f and 1.0f (both inclusive), whilst supporting snapping.
 - `Vector3Descriptor : BaseValueDescriptor<Vector3>`: A range to interpolate each individually coordinate a Vector3 between 0.0f and 1.0f (both inclusive), whilst supporting snapping.
 - `SphereDescriptor : BaseValueDescriptor<Vector3>`: A range to interpolate the magnitude of a Vector3 between 0.0f and 1.0f (both inclusive), whilst supporting snapping.
+- `DirectionDescriptor : BaseValueDescriptor<Vector3>`: A range reflecting a normalized the direction as Vector3.
 
 
 ## Members

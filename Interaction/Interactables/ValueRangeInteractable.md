@@ -37,6 +37,7 @@ For a more complex turing behavior see: https://github.com/Unity-Technologies/XR
 - `Slider2DRound : ValueRangeInteractable<CircularDescriptor, Slider2DRoundVisualizer, Vector2>`: Defines a two dimensional slider interactable along the xy-plane with a circular shape.
 - `Slider3D : ValueRangeInteractable<Vector3Descriptor, Slider3DVisualizer, Vector3>`: Defines a three dimensional slider interactable.
 - `Slider3DRound : ValueRangeInteractable<SphereDescriptor, Slider3DSphereVisualizer, Vector3>`: Defines a three dimensional slider interactable with a spherical shape.
+- `Slider3DDirection : ValueRangeInteractable<DirectionDescriptor, Slider3DSphereVisualizer, Vector3>`: Defines a round, three dimensional slider reflecting the direction of the handle.
 
 
 ## Members
@@ -60,6 +61,8 @@ For a more complex turing behavior see: https://github.com/Unity-Technologies/XR
 ### Public Methods
 
 - `void ProcessInteractable(XRInteractionUpdateOrder.UpdatePhase updatePhase)`: Updates the interactable and allowing to implement custom functionality by calling the UpdateValueWithGrab if it is being grabbed.
+- `bool IsHoverableBy(IXRHoverInteractor interactor)`: Determines if the interactable can be hoverable by an IXRHoverInteractor.
+- `bool IsSelectableBy(IXRSelectInteractor interactor)`: Determines if the interactable can be selected by an IXRHoverInteractor.
 - `void OnDrawGizmosSelected()`: Calls the gizmo representation of the selected visualizer.
 - `void InternalUpdateValue()`: Update value to allow editing from the editor.
 

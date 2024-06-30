@@ -1,6 +1,6 @@
-# Two Sliders To Pos Converter
+# Two Sliders To Pos Combiner
 
-*abstract generic class in ExPresSXR.Interaction.ValueRangeInteractable*  
+*abstract generic class in ExPresSXR.Interaction.ValueRangeInteractable.ValueCombiner*  
 
 
 ## Description
