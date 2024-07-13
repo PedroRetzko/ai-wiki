@@ -24,7 +24,13 @@ If you are planning on expanding ExPresS XR, using external materials or only us
 
 ## Tags
 
-None are used except Player again for the XR Rig (Except for the Main Camera, which must have the 'MainCamera'-Tag).
+Only some of the built-in tags are required. The "Player"-tag should be set to all objects of the rig, to prevent self collisions being detected by with the HeadCollider.
+One exception is the MainCamera-GameObject which needs the 'MainCamera'-tag.
+
+For the example scenes and some prefabs two custom tags were created:
+
+- *Test*: Used in the Interaction Area to show the functionality of a TagCheckSocket.
+- *PictureData*: Used by the TagCheckSocket of the PictureScroller. This is not required but recommended to easily filter which objects are accepted and which are not.
 
 
 ## XRI Interaction Layers
