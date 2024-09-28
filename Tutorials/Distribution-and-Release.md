@@ -19,9 +19,9 @@ Furthermore, both the Meta Quest Store and AppLab have some rather hard acceptan
 Distributing everything manually is great when the app is distributed to a small group of known persons, like beta testers, museums or just friends.  
 
 If you want to reach a broader audience, you may want to publish either on itch.io and/or Sidequest.  
-You will need to create some marketing materials (texts, images and videos). You can find more information on what you need in the [Release Asset Guide](/Tutorials/Release-Assets-Guide.md).  
+You will need to create some marketing materials (texts, images and videos). You can find more information on what you need in the [Release Asset Guide](/eisclimber/ExPresS-XR/wiki/Release-Assets-Guide).  
 
-You will notice that Sidequest and itch.io have very similar requirements for their releases. The most noticeable difference being, that Sidequest does require a short manual review. However, Sidequest does come with the benefit of allowing users that have the [Sidequest app installed](/Tutorials/Install-On-HMD.md) to download the apps directly from their HMD.   
+You will notice that Sidequest and itch.io have very similar requirements for their releases. The most noticeable difference being, that Sidequest does require a short manual review. However, Sidequest does come with the benefit of allowing users that have the [Sidequest app installed](/eisclimber/ExPresS-XR/wiki/Install-On-HMD) to download the apps directly from their HMD.   
 
 Another benefit is that Sidequest does require a host to download the game from, which can be itch.io. You do not have to worry about that, and you can even add a .exe-file for PC headsets. You will, however, reach fewer people on Itch.io and fewer that are willing to pay for it (if that is important for you).
 
@@ -30,6 +30,6 @@ Another benefit is that Sidequest does require a host to download the game from,
 
 The options for PC headsets are rather straight-forward:  
 
-You can either try and release on Steam, this does require a few additional steps, such as a manual review, a website or some sort of web presence, over a month of time and an admission fee of $100 (approx. €90). You will find a list of the required assets in the [Release Asset Guide](/Tutorials/Release-Assets-Guide.md).  
+You can either try and release on Steam, this does require a few additional steps, such as a manual review, a website or some sort of web presence, over a month of time and an admission fee of $100 (approx. €90). You will find a list of the required assets in the [Release Asset Guide](/eisclimber/ExPresS-XR/wiki/Release-Assets-Guide).  
 
 The easier solution is the release on itch.io. This is completely free, lets you create a web presence on the site, and can be combined with a release for Android/Meta Quest. You will, however, reach fewer people on Itch.io and fewer that are willing to pay for it (if that is important for you).
