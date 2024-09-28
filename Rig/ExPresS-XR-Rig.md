@@ -59,7 +59,7 @@ This will save (and override) your "Custom XR Rig", making it instantiable via *
 
 - `InputMethodType inputMethod`: How the rig is controlled, either per controller, via Head Gaze or Eye Gaze.
 - `MovementPreset movementPreset`: Presets of how the player can move through space. The editor will display only those presets that can be used with the selected `inputMethod`.
-- `InteractionOptions interactionOptions`: Flags for enabling different interaction options with controllers. This will only be displayed when controllers are used. See [Hand Controller Manager](/Rig/Hand-Controller-Manager.md) for a more detailed description.
+- `InteractionOptions interactionOptions`: Flags for enabling different interaction options with controllers. This will only be displayed when controllers are used. See [Hand Controller Manager](/eisclimber/ExPresS-XR/wiki/Hand-Controller-Manager) for a more detailed description.
 - `HandModelMode handModelMode`: Determines how the controllers/hands are rendered in the VR.
 - `bool handModelCollisions`: Enables or disables physical collisions of the controllers/hands with other objects in the VR.
 - `bool headGazeCanReselect`: Allow reselection of currently hovered Interactable with HeadGaze. Only avalable with Head Gaze.

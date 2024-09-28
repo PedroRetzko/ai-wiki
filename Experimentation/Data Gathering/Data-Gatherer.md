@@ -8,7 +8,7 @@
 The Data Gatherer is a component to extract and save data in a Unity Scene.
 All values that are specified in the Data Gatherer will be stored in a CSV-formatted file which will be saved at the path and/or be send via http POST to a server.
 
-A more detailed description of the capabilities of the `Data Gatherer` can be found in the [DataGathering-Tutorial](/Tutorials/Data-Gathering.md) which is also available in the editor under "ExPresS XR > Data Gathering".
+A more detailed description of the capabilities of the `Data Gatherer` can be found in the [DataGathering-Tutorial](/eisclimber/ExPresS-XR/wiki/Data-Gathering) which is also available in the editor under "ExPresS XR > Data Gathering".
 
 Some important things to note:  
 

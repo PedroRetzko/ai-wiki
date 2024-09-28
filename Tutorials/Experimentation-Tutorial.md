@@ -43,4 +43,4 @@ or can be instanced as a template via the menu option "ExPresS XR > Scenes... > 
    The value will automatically be exported as its string representation, and the column name will be derived from the name of the input action.
   - While inspecting the `DataGatherer` add a new entry to the `Data Bindings` by pressing the "+".
     Drag the `Button Quiz` into the `Target Object`-Slot. Then select "Button Quiz > string GetFullCSVValues" from the now-enabled "Value To Save"-Dropdown.
-    Choosing this function will automatically fill in a value for the `exportColumnName` as it returns values for multiple columns at once as described in the [Data Gatherer Documentation](/Experimentation/Data%20Gathering/Data-Gatherer.md).
+    Choosing this function will automatically fill in a value for the `exportColumnName` as it returns values for multiple columns at once as described in the [Data Gatherer Documentation](/eisclimber/ExPresS-XR/wiki/Data%20Gathering/Data-Gatherer).

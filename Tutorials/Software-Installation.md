@@ -111,4 +111,4 @@ After these steps, when entering PlayMode in Unity and the Steam Client running 
 
 ### (Optional) Blender
 
-If you are planning on creating your own models or [Converting Real-World Objects to 3D Models](Converting-Real-World-Objects-to-3D-Models.md), you might want to download and install [Blender](https://www.blender.org/download/).
+If you are planning on creating your own models or [Converting Real-World Objects to 3D Models](Converting-Real-World-Objects-to-3D-Models), you might want to download and install [Blender](https://www.blender.org/download/).

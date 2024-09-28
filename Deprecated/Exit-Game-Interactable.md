@@ -1,6 +1,6 @@
 # Exit Game Interactable
 
-**The script has been deprecated and was replaced with a combination of the [Game Exiter](/Misc/Game-Exiter.md) and [Grab Trigger Interactable](/Interaction/Interactables/Grab-Trigger-Interactable.md)**  
+**The script has been deprecated and was replaced with a combination of the [Game Exiter](/eisclimber/ExPresS-XR/wiki/Game-Exiter) and [Grab Trigger Interactable](/eisclimber/ExPresS-XR/wiki/Interactables/Grab-Trigger-Interactable)**  
 *Creatable via ExPresS XR/Interaction/Exit Game Interactable*
 
 ## Description
