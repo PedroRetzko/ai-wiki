@@ -1,7 +1,7 @@
 # Circular Timer Ui
 
 *class in ExPresSXR.Ui / Extends MonoBehavior*  
-*Component added via Component Menu / GameObject instantiable via ExPresSXR/UI/Circular Timer Ui*
+*Component added via Component Menu / GameObject instantiable via ExPresSXRCircular Timer Ui*
 
 ## Description
 

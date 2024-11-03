@@ -1,7 +1,7 @@
 # Teleportation Anchor
 
 *class in ExPresSXR.Movement / Extends MonoBehavior*    
-*GameObject instantiable via ExPresSXR/Interaction/Teleportation Anchor*
+*GameObject instantiable via ExPresSXRTeleportation Anchor*
 
 ## Description
 

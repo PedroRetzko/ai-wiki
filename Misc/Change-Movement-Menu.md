@@ -1,7 +1,7 @@
 # Change Movement Menu
 
 *class in ExPresSXR.Misc / Extends MonoBehavior*  
-*GameObject instantiable via ExPresSXR/UI/Misc/Change Movement Menu or Component added via Component Menu*
+*GameObject instantiable via ExPresSXR/UIChange Movement Menu or Component added via Component Menu*
 
 ## Description
 

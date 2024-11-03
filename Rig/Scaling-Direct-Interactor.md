@@ -5,7 +5,7 @@
 
 ## Description
 
-Allows direct interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [Scalable Grab Interactable](/Interaction/Interactables/Scalable-Grab-Interactable.md).
+Allows direct interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [Scalable Grab Interactable](Scalable-Grab-Interactable).
 
 
 ## Members
@@ -14,7 +14,7 @@ Allows direct interactions with XRInteractables whilst also allowing them to be 
 
 - `bool scalingEnabled`: Whether or not scaling is enabled/possible.
 - `bool scaleSpeed`: How fast the scale is in-/decreased. Will be synchronized with deltaTime.
-- `bool hasScalingSelection`: (Readonly) Whether or not a [Scalable Grab Interactable](/Interaction/Interactables/Scalable-Grab-Interactable.md) is currently selected.
+- `bool hasScalingSelection`: (Readonly) Whether or not a [Scalable Grab Interactable](Scalable-Grab-Interactable) is currently selected.
 
 
 ### Public Methods

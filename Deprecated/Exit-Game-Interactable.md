@@ -1,7 +1,7 @@
 # Exit Game Interactable
 
-**The script has been deprecated and was replaced with a combination of the [Game Exiter](/Misc/Game-Exiter.md) and [Grab Trigger Interactable](/Interaction/Interactables/Grab-Trigger-Interactable.md)**  
-*Creatable via ExPresS XR/Interaction/Exit Game Interactable*
+**The script has been deprecated and was replaced with a combination of the [Game Exiter](Game-Exiter) and [Grab Trigger Interactable](Grab-Trigger-Interactable)**  
+*Creatable via ExPresS XRExit Game Interactable*
 
 ## Description
 

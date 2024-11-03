@@ -1,7 +1,7 @@
 # World Space Canvas (Not Interactable)
 
 *No Script*  
-*GameObject instantiable via ExPresS XR/UI/World Space Canvas (Not Interactable)*
+*GameObject instantiable via ExPresS XRWorld Space Canvas (Not Interactable)*
 
 ## Description
 

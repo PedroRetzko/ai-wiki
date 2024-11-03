@@ -1,7 +1,7 @@
 # World Space Keyboard
 
 *class in ExPresSXR.UI / Extends MonoBehaviour*  
-*GameObject instantiable via ExPresS XR/UI/Keyboard - ...*
+*GameObject instantiable via ExPresS XRKeyboard - ...*
 
 ## Description
 
