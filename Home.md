@@ -6,7 +6,7 @@ Welcome to the ExPresS XR wiki!
 
 ## Tutorial Pages
 
-- [Getting Started](wiki/Tutorials/Getting-Started)
+- [Getting Started](eisclimber/ExPresS-XR/wiki/Tutorials/Getting-Started)
   1. [Software Installation](/Tutorials/Software-Installation.md)
   2. [Movement and Controls](/Tutorials/Movement-and-Controls.md)
   3. [Setup Dialogs](/Tutorials/Setup-Dialogs.md)  
