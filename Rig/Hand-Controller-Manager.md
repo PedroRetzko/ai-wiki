@@ -5,7 +5,7 @@
 
 ## Description
 
-Orchestrates the movement and interactions that can be executed with one hand. In practice this component should be configured via the [ExPresS XR Rig](/eisclimber/ExPresS-XR/wiki/ExPresS-XR-Rig).  
+Orchestrates the movement and interactions that can be executed with one hand. In practice this component should be configured via the [ExPresS XR Rig](ExPresS-XR-Rig).  
 It can be chosen between multiple behaviors. These might have overlapping control schemes so some will be automatically disabled.  
 This results in the following ranking (higher number = lowest priority):
 

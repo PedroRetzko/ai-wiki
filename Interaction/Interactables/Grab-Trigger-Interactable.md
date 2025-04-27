@@ -1,7 +1,7 @@
 # Grab Trigger Interactable
 
 *class in ExPresSXR.Interaction / Extends UnityEngine.XR.Interaction.Toolkit.XRBaseInteractable*  
-*Creatable via ExPresS XR/Interaction/Grab Trigger Interactable*
+*Creatable via ExPresS XRGrab Trigger Interactable*
 
 ## Description
 

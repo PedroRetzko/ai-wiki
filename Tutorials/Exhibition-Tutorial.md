@@ -9,7 +9,7 @@ or can be instanced as a template via the menu option "ExPresS XR > Scenes... > 
 
 - Go to "File > New Scene" (Ctrl + N) and select the "Basic (Built In)" Or "Basic (ExPresS XR)" scene template.
 - Click "Create" and save the newly created scene via "File > Save" (Ctrl + S).
-- If the scene does not contain an XR Rig add one via the GameObject-menu "ExPresS/Rig/XR Rig - Teleport." You are of course free to choose any other rig you like.
+- If the scene does not contain an XR Rig add one via the GameObject-menu "ExPresSXR Rig - Teleport." You are of course free to choose any other rig you like.
 - Add a Skybox to the Scene by going to "Window > Rendering > Lighting", Selecting the "Environment"-Tab in the popup, and placing a Skybox-Material into the topmost "Skybox Material" slot. If you do not have one, press the Circle with the dot on the side of the slot, then search and select the "WheatFieldStandUp" material. Close the pop-up.
 
 ## Room Creation
@@ -32,7 +32,7 @@ You will find a YouTube video regarding this topic [here](https://www.youtube.co
 
 ### Filling the ExhibitionDisplay-Object
 
-- Add an Object to the Object-Display by dragging it into the Display's "Displayed Prefab"-Slot. For this tutorial, a "Glowstick"-Prefab can be found at "Assets/ExPresS XR/Tutorial Assets/Game Objects/Prefabs/Grab Interactables/Glowstick Interactable.prefab". Any Prefab can be used; just be sure to add an `(Sphere-)Collider` and an `XRGrabInteractable`-Component. If it is too big, the object might has to be moved up a bit.
+- Add an Object to the Object-Display by dragging it into the Display's "Displayed Prefab"-Slot. For this tutorial, a "Glowstick"-Prefab can be found at "Assets/ExPresS XR/Tutorial Assets/Game Objects/Prefabs/Grab Glowstick Interactable.prefab". Any Prefab can be used; just be sure to add an `(Sphere-)Collider` and an `XRGrabInteractable`-Component. If it is too big, the object might has to be moved up a bit.
 - Enter a Label Text and an Info Text. For the glowstick they are
 
     ```Text
@@ -56,7 +56,7 @@ You will find a YouTube video regarding this topic [here](https://www.youtube.co
 ### Filling the ExhibitionDisplay-Image
 
 - The process is similar to the [Object Display](#filling-the-exhibitiondisplay-object) with only a few alterations to the prefab and some settings.
-- Add the Sunflower at "Assets/ExPresS XR/Tutorial Assets/Room/Sunflower Display Image.prefab" to the the Display's "Displayed Prefab"-Slot. If you want to create your own create a new **Empty GameObject** and add a WorldSpaceCanvas to it via "ExPresS XR/UI/WorldSpaceCanvas". Remove the `Graphic Raycaster` and `Tracked Device Graphic Raycaster`-Components from the Canvas and add an `UI/Image` as child. Set the Canvas size to fit the Display's "Frame". Its size can be found at the BaseMesh-Child's "ProBuilder MeshFilter"'s "Object Size"-Property and has a factor of 100 towards the Canvas size.
+- Add the Sunflower at "Assets/ExPresS XR/Tutorial Assets/Room/Sunflower Display Image.prefab" to the the Display's "Displayed Prefab"-Slot. If you want to create your own create a new **Empty GameObject** and add a WorldSpaceCanvas to it via "ExPresS XRWorldSpaceCanvas". Remove the `Graphic Raycaster` and `Tracked Device Graphic Raycaster`-Components from the Canvas and add an `UI/Image` as child. Set the Canvas size to fit the Display's "Frame". Its size can be found at the BaseMesh-Child's "ProBuilder MeshFilter"'s "Object Size"-Property and has a factor of 100 towards the Canvas size.
 Set the image's Anchor Preset to cover the whole Canvas and give the image a Sprite to display. As you probably won't pick up the image, you do not need an `XRGrabInteractor`-Component.
 - Enter a Label Text and an Info Text. For the sunflower, they are
 

@@ -27,7 +27,7 @@ Adjust the 'feetOffset' during runtime such that the legs are in an upright posi
 ## Common Issues
 
 - The system uses Unity's 'Humanoid'-Bone-Structure, so your models must be imported as such. This makes the system flexible, as animations can be mapped across all Humanoids. Sadly, the mapping of the animations can be a bit weird, in which case you will either need to create your own humanoid(!) animations, which need to be created in external programs like Blender. Alternatively, you can use a 'Generic' bone structure to use your own animations and edit them in Unity.
-- Be careful when renaming the Bones of your humanoid, as the hand animations might not work then... Another possibility is that your Animation Controller is missing or that your prefixes in the [Single Hand Grip Animators](/eisclimber/ExPresS-XR/wiki/Single-Hand-Grip-Animator) are set incorrectly, but you will be warned in that case.
+- Be careful when renaming the Bones of your humanoid, as the hand animations might not work then... Another possibility is that your Animation Controller is missing or that your prefixes in the [Single Hand Grip Animators](Single-Hand-Grip-Animator) are set incorrectly, but you will be warned in that case.
 - The RocketBox Characters come with an Editor-only Import-Script. **This needs to be removed**, as changes prevent the model from being imported as Humanoid (will change back to Generic automatically).
 
 

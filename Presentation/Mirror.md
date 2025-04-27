@@ -1,7 +1,7 @@
 # Mirror
 
 *class in ExPresSXR.Interaction / Extends MonoBehaviour*  
-*GameObject instantiable via ExPresSXR/Presentation/Mirror*
+*GameObject instantiable via ExPresSXRMirror*
 
 ## Description
 

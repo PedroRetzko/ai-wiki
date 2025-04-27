@@ -1,7 +1,7 @@
 # World Space Canvas
 
 *No Script*  
-*GameObject instantiable via ExPresS XR/UI/World Space Canvas*
+*GameObject instantiable via ExPresS XRWorld Space Canvas*
 
 ## Description
 

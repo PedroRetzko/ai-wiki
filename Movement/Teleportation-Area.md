@@ -1,7 +1,7 @@
 # Teleportation Area
 
 *class in ExPresSXR.Movement / Extends MonoBehavior*  
-*GameObject instantiable via ExPresS XR/Movement/Teleportation Area*
+*GameObject instantiable via ExPresS XRTeleportation Area*
 
 ## Description
 

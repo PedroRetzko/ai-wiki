@@ -1,7 +1,7 @@
 # Fade Rect
 
 *class in ExPresSXR.UI / Extends MonoBehavior*  
-*GameObject instantiable via ExPresS XR/UI/Fade Rect*
+*GameObject instantiable via ExPresS XRFade Rect*
 
 ## Description
 

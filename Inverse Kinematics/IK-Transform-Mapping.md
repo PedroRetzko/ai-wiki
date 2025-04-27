@@ -4,7 +4,7 @@
 
 ## Description
 
-Class that stores values and provides functionality for tracking an IK traget to another transform. For an Implementation use the Components [IK Body Presence](/eisclimber/ExPresS-XR/wiki/IK-Body-Presence) or [IK Position Tracker](/eisclimber/ExPresS-XR/wiki/IK-Position-Tracker).
+Class that stores values and provides functionality for tracking an IK traget to another transform. For an Implementation use the Components [IK Body Presence](IK-Body-Presence) or [IK Position Tracker](IK-Position-Tracker).
 
 ## Members
 

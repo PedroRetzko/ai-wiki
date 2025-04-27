@@ -1,7 +1,7 @@
 # Map Point Manager
 
 *class in ExPresSXR.Movement / Extends MonoBehavior*  
-*Component added via Component Menu / GameObject instantiable via ExPresS XR/Movement/Map Point Teleport/Manager*
+*Component added via Component Menu / GameObject instantiable via ExPresS XRMap Point Teleport/Manager*
 
 ## Description
 

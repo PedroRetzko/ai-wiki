@@ -1,7 +1,7 @@
 # World Space Canvas (Always On Top)
 
 *No Script*  
-*GameObject instantiable via ExPresS XR/UI/World Space Canvas (Always On Top)*
+*GameObject instantiable via ExPresS XRWorld Space Canvas (Always On Top)*
 
 ## Description
 

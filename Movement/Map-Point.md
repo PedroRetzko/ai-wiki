@@ -1,7 +1,7 @@
 # Map Point
 
 *class in ExPresSXR.Movement / Extends MonoBehavior*  
-*Component added via Component Menu / GameObject instantiable via ExPresS XR/Movement/Map Point Teleport/Map Point*
+*Component added via Component Menu / GameObject instantiable via ExPresS XRMap Point Teleport/Map Point*
 
 ## Description
 

@@ -5,7 +5,7 @@
 
 ## Description
 
-Allows ray interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [Scalable Grab Interactable](/eisclimber/ExPresS-XR/wiki/Interactables/Scalable-Grab-Interactable).
+Allows ray interactions with XRInteractables whilst also allowing them to be scaled, if they were configured as a [Scalable Grab Interactable](Scalable-Grab-Interactable).
 
 Uses the RayInteractors `anchorControl`-Mode to de-/activate scaling or translation. The differentiation for anchorControl and scaling is handled via the anchorControlMode.
 
@@ -32,4 +32,4 @@ Uses the RayInteractors `anchorControl`-Mode to de-/activate scaling or translat
 
 ## Enums
 
-- `AnchorControlMode`: How anchorControl is handled on Interactables. The option `ScaleWithTranslateFallback` will scale interactables if they are a [Scalable Grab Interactables](/eisclimber/ExPresS-XR/wiki/Interactables/Scalable-Grab-Interactable) or translate the interactable if not.
+- `AnchorControlMode`: How anchorControl is handled on Interactables. The option `ScaleWithTranslateFallback` will scale interactables if they are a [Scalable Grab Interactables](Scalable-Grab-Interactable) or translate the interactable if not.
