@@ -24,7 +24,7 @@ Movement is dependent on the selected Input Method. While Head- and Eye-Gaze onl
 - (Two Handed) Grab Motion / Grab Manipulation: Expansion of "Single Hand Grab Motion"-Movement but both controllers can be used together to rotate and scale the environment.
 - No Movement: If nothing is enabled the rig won't move, but the whole rig itself can still be moved externally.
 
-These movement options can be configured by selecting one of the rig's `Movement Presets`. Per default the controls are split between hands in a way known from gamepads or most common VR games (e.g. turnwith the right joystick and move with the left). For a detailed description on the controls please check the docs at `Workflow/MovementAndControls.md`.  
+These movement options can be configured by selecting one of the rig's `Movement Presets`. Per default the controls are split between hands in a way known from gamepads or most common VR games (e.g. turn with the right joystick and move with the left). For a detailed description on the controls please check the docs at `Workflow/MovementAndControls.md`.  
 Choosing `Custom` allows for full control over the underlying `HandControllers` to create a custom behavior.
 
 The application will be rendered directly to the VR headset via Unity's `XROrigin`. There is an additional (UI-)Camera for rendering anything that should be rendered as overlay, most commonly the some sort of HUD.
@@ -44,14 +44,14 @@ This will save (and override) the Custom XR Rig making it instantiable via *ExPr
 - `InteractionOptions interactionOptions`: Flags for enabling different interaction options with controllers. This will only be displayed when controllers are used. See [Hand Controller Manager](Hand-Controller-Manager) for a more detailed description.
 - `HandModelMode handModelMode`: Determines how the controllers/hands are rendered in the VR.
 - `bool handModelCollisions`: Enables or disables physical collisions of the controllers/hands with other objects in the VR.
-- `bool headGazeCanReselect`: Allow reselection of currently hovered Interactable with HeadGaze. Only avalable with Head Gaze.
-- `float headGazeTimeToSelect`: Determines how long in seconds the head must be kept focussed on an interaction for it to be (re-)selected. Only avalable with Head Gaze.
+- `bool headGazeCanReselect`: Allow reselection of currently hovered Interactable with HeadGaze. Only available with Head Gaze.
+- `float headGazeTimeToSelect`: Determines how long in seconds the head must be kept focussed on an interaction for it to be (re-)selected. Only available with Head Gaze.
 - `HeadGazeReticle headGazeReticle`: Reference to the HeadGazeReticle that is displayed as interaction indicator and crosshair for Head Gaze.
 - `HandControllerManager leftHandController`: Reference to the *left* HandControllerManager of the ExPresS XR Rig.
 - `HandControllerManager rightHandController`: Reference to the *right* HandControllerManager of the ExPresS XR Rig.
 - `XRGazeInteractor eyeGazeController`: Reference to the XRGazeInteractor for EyeGaze-Interactions of the ExPresS XR Rig.
 - `HeadGazeController headGazeController`: Reference to the HeadGazeController of the ExPresS XR Rig.
-- `bool headCollisionEnabled`: Prevents the players Camera from clipping through Objects and looking inside them by actively puhing the player back.
+- `bool headCollisionEnabled`: Prevents the players Camera from clipping through Objects and looking inside them by actively pushing the player back.
 - `bool showCollisionVignetteEffect`: Shows a vignette effect (corners get blurry) if the players Camera is clipping through Objects and looking inside them. Does not require `headCollisionEnabled` to be enabled to work.
 - `LocomotionManager`: Reference to the LocomotionManager of the ExPresS XR Rig.
 - `FadeRect fadeRect`: Reference to the fadeRect of the ExPresS XR Rig.
@@ -69,7 +69,7 @@ This will save (and override) the Custom XR Rig making it instantiable via *ExPr
 - `void FadeToClear(bool instant = false)`: Public wrapper function that calls `FadeToClear()` on the `FadeRect` if the reference was set.
 - `void ApplyCurrentMovementPreset()`: Used Internally. Validates and applies the current MovementPreset.
 - `void ApplyCurrentInteractions()`: Used Internally. Applies the current InteractionOptions to the HandControllerManagers.
-- `void EditorRevalidate()`: Used Internally. Used by the editor to reflect changes without causing aerror for changing some things during `OnValidate()`.
+- `void EditorRevalidate()`: Used Internally. Used by the editor to reflect changes without causing an error for changing some things during `OnValidate()`.
 
 ## Enums
 
