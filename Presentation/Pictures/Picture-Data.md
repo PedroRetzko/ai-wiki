@@ -5,7 +5,7 @@
 
 ## Description
 
-Holds the data (pictures, tiles, description) used by a [Picture Scroll Viewer](/Presentation/Pictures/PictureScrollViewer.md).
+Holds the data (pictures, tiles, description) used by a [Picture Scroll Viewer](PictureScrollViewer).
 
 ## Members
 

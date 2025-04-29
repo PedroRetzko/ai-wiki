@@ -10,7 +10,10 @@ Special thanks to Kevin Körner for designing some of the minigames!
 
 ## Available Minigames
 
-- `Sword Cleaning`: Preserve an ancient sword by oiling it and padding it with a powdered cloth.
+- `Archery Game`: Test your skills as an archery, hitting moving target in an Kyudojo.
 - `Coin Throw (Delta Game 2.0)`: Pay tribute to the delta game, a roman game which is over 2000 years old. Throw coins into moving bowls and beat the high score! 
 - `Coin Scale`: The goal is simple: Find the fake coin! But how do you do it, when all you have is a scale?
+- `Excavation Game`: Excavate objects by brushing away sand of a container, revealing what lies within.
+- `Sword Cleaning`: Preserve an ancient sword by oiling it and padding it with a powdered cloth.
+- `Stone Breaking`: Destroy stones by whacking them. Simple but fun!
 - ... and more to come!

@@ -17,10 +17,15 @@ All components are grouped in the `ExPresS`-namespace, which is itself further d
 - `Interaction`: Classes for interacting with the world in XR, such as Buttons, Sockets and GrabInteractables.
 - `Interaction.ButtonQuiz`: Classes for the button quiz.
 - `Minigames`: Classes related to ExPresS XR's minigames.
+- `Minigames.Archery`: Classes for the Archery-Minigame.
 - `Minigames.CoinScale`: Classes for the CoinScale-Minigame.
 - `Minigames.CoinThrow`: Classes for the CoinThrow-Minigame.
-- `Minigames.SwordCleaning`: Classes for the SwordCleaning-Minigame.
+- `Minigames.TargetArea`: Classes for the SwordCleaning- and StoneBreaking-Minigames.
+- `Localization`: Classes for the Localizing your application.
 - `Misc`: Miscellaneous classes.
+- `Misc.Animations`: Classes for Animations.
+- `Misc.Audio`: Classes for Audio.
+- `Misc.Options`: Classes for Options.
 - `Misc.Timing`: Classes for Timing.
 - `Movement`: Classes for special movement solutions/setups.
 - `Presentation`: Classes for presenting objects and information.

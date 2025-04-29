@@ -1,4 +1,4 @@
-# Picture Data
+# Picture Wall Hoverer
 
 *class in ExPresSXR.Presentation.Pictures / Extends UnityEngine.MonoBehaviour*  
 *Component added via Component Menu*

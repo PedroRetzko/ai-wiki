@@ -6,10 +6,10 @@
 ## Description
 
 An **abstract** base class for selecting a value from  a specific range with the option to snap a value.
-The value as well as the behavior is described by a [ValueDescriptor](/Interaction/Interactables/Helpers/ValueDescriptor.md) so that this class can be used with different types of ranges for creating sliders, levers, joysticks and more.
-For creating a new range please refer to the documentation of the [ValueDescriptor](/Interaction/Interactables/Helpers/ValueDescriptor.md) where you will also find some predefined ranges.
+The value as well as the behavior is described by a [ValueDescriptor](ValueDescriptor) so that this class can be used with different types of ranges for creating sliders, levers, joysticks and more.
+For creating a new range please refer to the documentation of the [ValueDescriptor](ValueDescriptor) where you will also find some predefined ranges.
 
-The visualization but also manipulation through interaction is described by a [ValueVisualizer](/Interaction/Interactables/Helpers/ValueDescriptor.md).
+The visualization but also manipulation through interaction is described by a [ValueVisualizer](ValueDescriptor).
 
 ExPresS XR comes with numerous predefined customizable Visualizers and Descriptors, so be sure to check them out before you create your own.
 You will likely only need to create a new Visualizer as most common range-values are already implemented. Before implementing a new interactable, keep in mind, that most visualizers only implement their movement on certain local axis for simplicity. As these are local, you can of course always rotate your interactable, handle, pivot, ... to match your desired range of motion.

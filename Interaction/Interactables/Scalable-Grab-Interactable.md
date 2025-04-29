@@ -1,5 +1,7 @@
 # Scalable Grab Interactable
 
+**The script has been deprecated and was replaced with a combination of the [ExPresS XR Grab Interactable](Game-Exiter). To maintain compatibility the script extends from the ExPresS XR Grab Interactable since it implements a subset of its functions.**  
+
 *class in ExPresSXR.Interaction / Extends ExPresSXR.Rig.XRGrabInteractable*  
 *Component added via Component Menu*
 

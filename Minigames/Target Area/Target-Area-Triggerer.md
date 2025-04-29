@@ -1,6 +1,6 @@
 # Target Area Triggerer
 
-*class in ExPresSXR.Minigames.SwordCleaning / Extends UnityEngine.MonoBehaviour*  
+*class in ExPresSXR.Minigames.TargetArea / Extends UnityEngine.MonoBehaviour*  
 *Component added via Component Menu*
 
 ## Description

@@ -15,8 +15,10 @@ These variants are already implemented (located at *Assets/Scripts/Interaction/V
 
 - `BaseValueRangeModifier<U, V>`: Implements the basic behavior, finding the ValueRangeInteractable and emitting the an event if the value changes.  
 All you need to do is implement the `GetModifiedValue()` function.
-- `BaseValueRangeModifier<float, float>`: Allows scaling a normalized float value range between a min and max value.
-- `BaseValueRangeModifier<float, string>`: Allows converting a normalized float to a string whilst passing it to a format string.
+- `BlendShapeModifier : BaseValueRangeModifier<float, float>`: Scales a normalized value on the range [0.0f - 100.0f] to be used as for manipulating a blend shape.
+- `Float01ThresholdModifier : BaseValueRangeModifier<float, bool>`: Allows scaling a normalized float value range between a customizable min and max value.
+- `FormatFloatModifier : BaseValueRangeModifier<float, string>`: Allows converting a normalized float to a string whilst passing it to a format string.
+- `PingPongBlendShapeModifier : BlendShapeModifier`: Moves a value back and forth on a scale of [0.0f - 100.0f] to be used as a manipulating a blend shape going back and forth.
 
 
 ## Members

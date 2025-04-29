@@ -5,7 +5,7 @@
 
 ## Description
 
-An Expansion of the `HighlightableSocketInteractor` to restrict access to GameObjects with the tag specified by `targetTag`. This allows a set of multiple Object to be a valid target.
+An Expansion of the `HighlightableSocketInteractor` to restrict access to GameObjects with the tags specified in `_targetTags`. This allows a set of multiple Object to be a valid target.
 
 An empty string as `targetTag` will match the "Untagged"-tag.
 
@@ -13,7 +13,7 @@ An empty string as `targetTag` will match the "Untagged"-tag.
 
 ### Public Properties
 
-- `string targetTag`: The tag that is required to be accepted. An empty string as `targetTag` will match the "Untagged"-tag.
+- `List<string> _targetTags`: The tag that is required to be accepted. An empty string as will match the "Untagged"-tag.
 
 ## Inherited Members
 

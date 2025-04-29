@@ -6,14 +6,14 @@
 ## Description
 
 An **abstract** class along with several implementation that describe a value on a certain range - usually normalized in the ranges [0.0f, 1.0f] or [-1.0f, 1.0f].  
-it is used by [ValueRangeInteractable](/Interaction/Interactables/ValueRangeInteractable.md) to describe their current value and how it behaves to modifications.
-The actual modification of the range is done however done by a [ValueVisualizer](/Interaction/Interactables/Helpers/ValueVisualizer.md) associated with the interactable.
+it is used by [ValueRangeInteractable](ValueRangeInteractable) to describe their current value and how it behaves to modifications.
+The actual modification of the range is done however done by a [ValueVisualizer](ValueVisualizer) associated with the interactable.
 
 The descriptor's interface supports an option for snapping which needs to be implemented as desired. It is recommended to use `RuntimeUtils.GetValue01Stepped()` to get a stepped value and scale it accordingly.
 
 There are already an number of variants pre-implemented which are listed below. If you want to create your own you will need to implement the abstract functions and override the virtual functions as you like.  
 Depending on your needs choose either the `ValueDescriptor` or `BaseValueDescriptor` to inherit from. The latter already implements a value field and the required getter and setter logic for easier inheritance. This extra step is done to avoid mistakes but also allow adding attributes to the fields, like the `Float01Descriptor`.  
-The main logic for updating the value should be located in the `ProcessValue(V newValue)`-function which ultimately sets the value using the **setter** `Value = ...`. `ProcessValue()` is automatically called by the [ValueRangeInteractable](/Interaction/Interactables/ValueRangeInteractable.md).  
+The main logic for updating the value should be located in the `ProcessValue(V newValue)`-function which ultimately sets the value using the **setter** `Value = ...`. `ProcessValue()` is automatically called by the [ValueRangeInteractable](ValueRangeInteractable).  
 For the events to work properly, you will need to implement the functions `IsMinValue(V value)` and `IsMaxValue(V value)` to return true if a value is considered minimal or maximal. There can be multiple minimum and maximum values!  
 If you are supporting snapping also implement `IsValueSnappingEnabled()` or simply always return `false`.
 

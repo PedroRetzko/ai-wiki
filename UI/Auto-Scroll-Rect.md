@@ -9,6 +9,9 @@ Manages a set of MapPoints controlling the behavior of MapPoints during TP-Mode.
 
 For controlling what is shown when the player is present and what not, use a PlayerDetector on the MapPoints themselves.  
 
+**Attention:** Make sure that you correctly set the the height of your "Content"-GameObject so that it can fit everyting inside. If you don't do that, the scrolling will not work!  
+You can check it by disabling the "Mask"-Component of the Viewport-GameObject.
+
 ## Members
 
 ### Editor Properties

@@ -6,8 +6,8 @@
 ## Description
 
 This component allows automatically scrolling through a set of pictures automatically whilst presenting additional information like a title and description.  
-The scrolling can either be done via a [Slider](/Presentation/Pictures/ValueRangeInteractable.md) or automatically via code or buttons.
-The class [PictureData](/Presentation/Pictures/PictureData.md) along with the component [Picture Data Provider](/Presentation/Pictures/PictureDataProvider.md) allow associating data with a interactable, which can be put in a socket. Once receiving a picture data it gets automatically added or removed. 
+The scrolling can either be done via a [Slider](ValueRangeInteractable) or automatically via code or buttons.
+The class [PictureData](PictureData) along with the component [Picture Data Provider](PictureDataProvider) allow associating data with a interactable, which can be put in a socket. Once receiving a picture data it gets automatically added or removed. 
 
 The scrolling can be one of three behaviors: Either with a constant speed or time or snap to each picture individually.
 

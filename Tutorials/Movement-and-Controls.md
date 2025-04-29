@@ -37,11 +37,14 @@ Can be enabled on both controllers via the `ExPresS XR Rig`.
 
 *Tipp*: To be more accessible, you can combine UI and normal selection by adding the `triggerPressed` for the `XR [Left/Right] Hand Interaction/Select`-InputAction in the `ExPresS XR Default Input Actions.inputaction`-Asset. You can copy it from  `XR [Left/Right] Hand Interaction/Select UI` and make sure to select the correct InputAction for each hand.
 
+- **Hand Menu**: Press Buttons of a controller (A+B or X+Y) to open or close it. A HandMenu must be added and set up for the rig.
+
 ### UI Interaction
 
 Can be enabled on both controllers via the `ExPresS XR Rig`.
 
 - **Select**: Press the trigger button while pointing the controller towards a selectable UI element.
+- **Poke**: Use the index finger or it's position on a controller model to poke UI elements. Must be enabled for the rig.
 
 ### Teleportation
 
@@ -72,7 +75,6 @@ Active for the left controller when enabled via the `ExPresS XR Rig`.
 
 - **Continuous Turn Left**: Hold the joystick to the left.
 - **Continuous Turn Right**: Hold the joystick to the right.
-
 
 ### Climbing
 

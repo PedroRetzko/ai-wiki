@@ -13,7 +13,6 @@ If the socket does not hold an object, it will be disabled.
 
 The socket and `putBackPrefab` can be controlled by an Exhibition Display or any other component by setting `externallyControlled` to `true`. This will lock "PutBack" section of the sockets editor, as it is controlled elsewhere.
 
-
 ## Members
 
 ### Public Properties
@@ -23,7 +22,11 @@ Will reject prefabs without a `XRBaseInteractable`-Component and `allowNonIntera
 - `GameObject putBackInstance`: *(Readonly)* The current instance of the putBackPrefab. Can not be changed via the editor.
 - `XRBaseInteractable putBackInstance`: *(Readonly)* The current interactable of the putBackPrefab. Can not be changed via the editor. May be null if the `putBackPrefab` has no `XRBaseInteractable`-Component and `allowNonInteractables` is true.
 - `bool allowNonInteractables`: If enabled GameObjects without an `XRGrabInteractable`-Component will be allowed to be set as `putBackPrefab`. Otherwise those will be cleared.
+- `bool CompensateInteractableAttach`: Compensates the attach off set of the putback interactable. Makes placing interactables with an attach easier but requires an attach transform to be set.
+- `bool DisableRetainTransformParent`: Will set the 'Retain Parent Transform' property of the interactable to false to disable a warning regarding it. Default: `true`
 - `float putBackTime`: The duration in seconds how long the put back object can be unselected outside the socket until being snapped back to the socket. If less or equal to 0, the object will snap back instantaneous. Default: `1.0f`
+- `bool OmitInitialSelectEnterEvent`: Prevents emitting the initial OnSelectEnter event after the socket is activated. Default: `true`
+- `bool OmitInitialSelectExitEvent`: Prevents emitting the initial OnSelectExit event after the socket is activated. Default: `true`
 - `bool externallyControlled`: Hidden in the editor! Used to disable certain fields in the editor when controlled by an Exhibition Display.
 
 ### Public Methods
@@ -32,6 +35,10 @@ Will reject prefabs without a `XRBaseInteractable`-Component and `allowNonIntera
 Will be automatically called when setting `putBackPrefab`.
 - `bool ArePutBackReferencesValid()`: Checks if all references derived from the putBackPrefab are valid.
 - `bool ValidatePutBackPrefab()`: Checks if the putBackPrefab is valid with respect to the current configuration.
+
+### Events
+
+- `UnityEvent OnPutBack`: Emitted once an interactable has been put back automatically, but not by placing it back into the socket manually.
 
 ## Inherited Members
 
