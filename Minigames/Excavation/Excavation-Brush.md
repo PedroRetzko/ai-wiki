@@ -14,7 +14,7 @@ If it hits an excavation area, it will automatically draw on it with a strength 
 
 ### Editor Properties
 
-- `float _brushSize`: The size of the brush. Default: `0.1f`
+- `float _brushSize`: The size of the brush. Default: `10.0f`
 - `ColorChannel.Channels _drawChannel`: The color channel to be used to draw with this brush. Default: `ColorChannel.Channels.R`
 - `float _minDrawDistance`: Minimum distance to the target area to be able to draw. Default: `0.0f`
 - `float _maxDrawDistance`: Maximum distance to the target area to be able to draw. Default: `0.09f`
