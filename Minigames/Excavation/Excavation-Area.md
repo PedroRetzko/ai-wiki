@@ -12,7 +12,7 @@ Represents an model whos surface can be excavated (i.e. visually indented) using
 Collisions are translated to UV positions to be able to manipulate the texture. You need to make sure that you have properly UV mapped models without any overlaps.
 You also need to make sure that the mesh you are using is **NOT** convex and in the import settings of the meshes's model (fbx, gltf, ...) *"Read/Write"* is enabled! If you don't do it, it will work in the editor but not in the build. This is because Unity will internally change the model which breaks the UV mapping.  
 
-To test drawing you can create a camera and draw on the model using the mouse if the game is running in the editor. This does not work with the camera of an XR rig.  
+To test drawing you can create a camera and draw on the model using the mouse if the game is running in the editor. This does not work with the camera of an XR rig. Running Unity in stereoscopic mode will mess things up, so make sure to **disable SteamVR, ... during testing**.    
 You can also display what has been drawn by enabling `_debugDrawTexture`.
 
 ## Members
