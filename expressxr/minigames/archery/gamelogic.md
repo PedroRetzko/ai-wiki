@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes implementing the GameLogic of an archery game.
 
 
 ## Classes

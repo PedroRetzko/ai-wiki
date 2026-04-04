@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for the target throwing system of archery targets.
 
 
 ## Classes

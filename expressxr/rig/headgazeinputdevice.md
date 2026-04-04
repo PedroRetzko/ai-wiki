@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes regarding player input with head gaze controls.
 
 
 ## Classes

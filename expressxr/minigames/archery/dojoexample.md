@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for the dojo example scene of the archery minigame.
 
 
 ## Classes

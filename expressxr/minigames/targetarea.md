@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a minigame that requires the player to touch an area such as breaking objects with a pickaxe.
 
 
 ## Classes

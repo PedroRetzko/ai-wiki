@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for interactable objects.
 
 
 ## Classes

@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for the bow system of archery minigame.
 
 
 ## Classes

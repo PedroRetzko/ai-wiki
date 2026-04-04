@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for value range interactables, such as sliders and levers.
 
 
 ## Classes
@@ -53,6 +53,6 @@
 
 |Name|Description|
 |:---|:---|
-|[ExPresSXR.Interaction.ValueRangeInteractable.ValueCombiner](./expressxr.interaction.valuerangeinteractable.valuecombiner.md)||
-|[ExPresSXR.Interaction.ValueRangeInteractable.ValueModifier](./expressxr.interaction.valuerangeinteractable.valuemodifier.md)||
+|[ExPresSXR.Interaction.ValueRangeInteractable.ValueCombiner](./expressxr.interaction.valuerangeinteractable.valuecombiner.md)|Classes for creating composite values of value range interactables, such as a Vector2 from two sliders.|
+|[ExPresSXR.Interaction.ValueRangeInteractable.ValueModifier](./expressxr.interaction.valuerangeinteractable.valuemodifier.md)|Classes for modifying values and types of value range interactables.|
 

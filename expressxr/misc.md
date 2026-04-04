@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Miscellaneous classes used across the project.
 
 
 ## Classes
@@ -38,9 +38,9 @@
 
 |Name|Description|
 |:---|:---|
-|[ExPresSXR.Misc.Animations](./expressxr.misc.animations.md)||
-|[ExPresSXR.Misc.Audio](./expressxr.misc.audio.md)||
-|[ExPresSXR.Misc.ColorSwitching](./expressxr.misc.colorswitching.md)||
-|[ExPresSXR.Misc.Options](./expressxr.misc.options.md)||
-|[ExPresSXR.Misc.Timing](./expressxr.misc.timing.md)||
+|[ExPresSXR.Misc.Animations](./expressxr.misc.animations.md)|Classes for handling animations.|
+|[ExPresSXR.Misc.Audio](./expressxr.misc.audio.md)|Classes for audio utility.|
+|[ExPresSXR.Misc.ColorSwitching](./expressxr.misc.colorswitching.md)|Classes for switching colors of objects.|
+|[ExPresSXR.Misc.Options](./expressxr.misc.options.md)|Classes implementing a simple game options system.|
+|[ExPresSXR.Misc.Timing](./expressxr.misc.timing.md)|Classes for timing.|
 

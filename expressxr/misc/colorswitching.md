@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for switching colors of objects.
 
 
 ## Classes

@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for creating composite values of value range interactables, such as a Vector2 from two sliders.
 
 
 ## Classes

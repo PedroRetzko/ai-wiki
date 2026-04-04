@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for eye tracking support.
 
 
 ## Classes

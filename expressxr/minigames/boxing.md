@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a boxing minigame.
 
 
 ## Classes

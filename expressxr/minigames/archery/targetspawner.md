@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for spawning archery targets.
 
 
 ## Classes
@@ -17,6 +17,6 @@
 
 |Name|Description|
 |:---|:---|
-|[ExPresSXR.Minigames.Archery.TargetSpawner.Line](./expressxr.minigames.archery.targetspawner.line.md)||
-|[ExPresSXR.Minigames.Archery.TargetSpawner.Thrower](./expressxr.minigames.archery.targetspawner.thrower.md)||
+|[ExPresSXR.Minigames.Archery.TargetSpawner.Line](./expressxr.minigames.archery.targetspawner.line.md)|Classes for the target line system of archery targets.|
+|[ExPresSXR.Minigames.Archery.TargetSpawner.Thrower](./expressxr.minigames.archery.targetspawner.thrower.md)|Classes for the target throwing system of archery targets.|
 

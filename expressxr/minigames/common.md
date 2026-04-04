@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes used by across multiple minigames.
 
 
 ## Classes

@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for representing the player's body via inverse kinematics.
 
 
 ## Classes

@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for the arrow system of archery minigame.
 
 
 ## Classes

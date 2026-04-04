@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a minigame for throwing coins or other objects.
 
 
 ## Classes

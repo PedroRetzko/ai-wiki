@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for presenting objects.
 
 
 ## Classes
@@ -16,5 +16,5 @@
 
 |Name|Description|
 |:---|:---|
-|[ExPresSXR.Presentation.Pictures](./expressxr.presentation.pictures.md)||
+|[ExPresSXR.Presentation.Pictures](./expressxr.presentation.pictures.md)|Classes for presenting pictures.|
 

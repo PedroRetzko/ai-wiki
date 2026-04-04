@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a minigame for excavating objects using a bruhs.
 
 
 ## Classes

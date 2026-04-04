@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Added as temporary fix to allow modifying the 'InteractionAttachController'.
 
 
 ## Classes

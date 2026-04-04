@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes regarding the player's XR rig.
 
 
 ## Classes
@@ -37,6 +37,6 @@
 
 |Name|Description|
 |:---|:---|
-|[ExPresSXR.Rig.HeadGazeInputDevice](./expressxr.rig.headgazeinputdevice.md)||
-|[ExPresSXR.Rig.InverseKinematics](./expressxr.rig.inversekinematics.md)||
+|[ExPresSXR.Rig.HeadGazeInputDevice](./expressxr.rig.headgazeinputdevice.md)|Classes regarding player input with head gaze controls.|
+|[ExPresSXR.Rig.InverseKinematics](./expressxr.rig.inversekinematics.md)|Classes for representing the player's body via inverse kinematics.|
 

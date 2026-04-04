@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a socket based puzzle minigame.
 
 
 ## Classes

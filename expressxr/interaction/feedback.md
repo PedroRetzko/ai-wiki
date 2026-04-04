@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for player feedback, such as haptics and audio.
 
 
 ## Classes

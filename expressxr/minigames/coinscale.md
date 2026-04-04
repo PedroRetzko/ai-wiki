@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a minigame for weighing coins.
 
 
 ## Classes

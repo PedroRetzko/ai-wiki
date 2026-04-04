@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for XR focussed UI elements.
 
 
 ## Classes
@@ -29,5 +29,5 @@
 
 |Name|Description|
 |:---|:---|
-|[ExPresSXR.UI.Menu](./expressxr.ui.menu.md)||
+|[ExPresSXR.UI.Menu](./expressxr.ui.menu.md)|Classes for creating a start menu.|
 

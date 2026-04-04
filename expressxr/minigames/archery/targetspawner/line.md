@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for the target line system of archery targets.
 
 
 ## Classes

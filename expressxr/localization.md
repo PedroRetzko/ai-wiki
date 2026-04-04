@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for localization, i.e. translating the game's content.
 
 
 ## Classes

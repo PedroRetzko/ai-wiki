@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes implementing a simple game options system.
 
 
 ## Classes

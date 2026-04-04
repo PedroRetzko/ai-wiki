@@ -2,7 +2,7 @@
 
 ## Summary
 
-
+Classes for a tile-based minigame for creating large areas of the same type.
 
 
 ## Classes
